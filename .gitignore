@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sanal ortam
+venv/
+.venv/
+env/
+
+# Büyük dosyalar (veri seti ve eğitilmiş modeller)
+data/raw/
+data/processed/*/
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+# Uygulamanın çalışması için gereken model dosyası depoya girmeli (Streamlit Cloud buradan okur)
+!app/model/model.onnx
+
+# Ders belgesi (hocanın değerlendirme formu) herkese açık depoda paylaşılmasın
+paylaş.docx
+
+# Gizli anahtarlar / yerel araç ayarları
+.streamlit/secrets.toml
+.claude/
+
+# Editör / sistem
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*.docx

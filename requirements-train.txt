@@ -1,0 +1,13 @@
+# Kurulum (proje klasöründen):
+#   .venv\Scripts\python -m pip install -r requirements-train.txt
+# PyTorch'un GPU (CUDA 12.6) sürümü bu adresten iner:
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+pillow==13.0.0
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+matplotlib==3.11.2
+scikit-learn==1.9.1
+onnx==1.23.2
+onnxscript==0.7.2
+onnxruntime==1.32.0

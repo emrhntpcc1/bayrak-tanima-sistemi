@@ -1,0 +1,111 @@
+{
+  "model": "mobilenet_v3",
+  "test_images": 732,
+  "accuracy": 0.9727,
+  "top5_accuracy": 0.9918,
+  "macro_precision": 0.9777,
+  "macro_recall": 0.9699,
+  "macro_f1": 0.9718,
+  "micro_average_precision": 0.9855,
+  "errors": 20,
+  "mean_confidence_correct": 0.8465,
+  "mean_confidence_wrong": 0.3513,
+  "inference_ms_per_image_gpu": 6.81,
+  "inference_ms_per_image_cpu": 14.14,
+  "top_confusions": [
+    {
+      "true": "Poland",
+      "pred": "Czechia",
+      "count": 3
+    },
+    {
+      "true": "Albania",
+      "pred": "United States",
+      "count": 1
+    },
+    {
+      "true": "Belgium",
+      "pred": "Romania",
+      "count": 1
+    },
+    {
+      "true": "Brazil",
+      "pred": "Sweden",
+      "count": 1
+    },
+    {
+      "true": "Canada",
+      "pred": "Switzerland",
+      "count": 1
+    },
+    {
+      "true": "Chile",
+      "pred": "Georgia",
+      "count": 1
+    },
+    {
+      "true": "Czechia",
+      "pred": "United States",
+      "count": 1
+    },
+    {
+      "true": "Egypt",
+      "pred": "Pakistan",
+      "count": 1
+    },
+    {
+      "true": "Ethiopia",
+      "pred": "Iran",
+      "count": 1
+    },
+    {
+      "true": "France",
+      "pred": "Spain",
+      "count": 1
+    },
+    {
+      "true": "Iraq",
+      "pred": "Argentina",
+      "count": 1
+    },
+    {
+      "true": "Ireland",
+      "pred": "Italy",
+      "count": 1
+    }
+  ],
+  "worst_classes_by_f1": [
+    {
+      "country": "Czechia",
+      "f1": 0.8
+    },
+    {
+      "country": "Poland",
+      "f1": 0.8
+    },
+    {
+      "country": "Ireland",
+      "f1": 0.833
+    },
+    {
+      "country": "Georgia",
+      "f1": 0.909
+    },
+    {
+      "country": "France",
+      "f1": 0.923
+    },
+    {
+      "country": "United States",
+      "f1": 0.929
+    },
+    {
+      "country": "Peru",
+      "f1": 0.933
+    },
+    {
+      "country": "Belgium",
+      "f1": 0.933
+    }
+  ]
+}

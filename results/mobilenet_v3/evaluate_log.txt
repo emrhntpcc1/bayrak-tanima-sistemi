@@ -1,0 +1,19 @@
+Test görseli     : 732
+Accuracy         : 0.9727
+Top-5 accuracy   : 0.9918
+Macro F1         : 0.9718
+Hata sayısı      : 20
+Tahmin süresi    : GPU 6.8 ms | CPU 14.1 ms (tek görsel)
+En sık karışıklıklar:
+  Poland -> Czechia: 3
+  Albania -> United States: 1
+  Belgium -> Romania: 1
+  Brazil -> Sweden: 1
+  Canada -> Switzerland: 1
+  Chile -> Georgia: 1
+  Czechia -> United States: 1
+  Egypt -> Pakistan: 1
+  Ethiopia -> Iran: 1
+  France -> Spain: 1
+  Iraq -> Argentina: 1
+  Ireland -> Italy: 1

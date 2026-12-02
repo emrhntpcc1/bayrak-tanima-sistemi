@@ -1,0 +1,7 @@
+{
+  "onnx_size_mb": 16.68,
+  "val_images": 723,
+  "same_prediction_rate": 1.0,
+  "max_probability_difference": 3e-06,
+  "onnx_cpu_ms_per_image_with_preprocessing": 6.08
+}

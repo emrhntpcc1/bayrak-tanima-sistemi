@@ -1,0 +1,73 @@
+country,precision,recall,f1,support
+Czechia,0.714,0.909,0.8,11
+Poland,1.0,0.667,0.8,9
+Ireland,1.0,0.714,0.833,7
+Georgia,0.833,1.0,0.909,10
+France,1.0,0.857,0.923,7
+United States,0.867,1.0,0.929,13
+Belgium,1.0,0.875,0.933,8
+Peru,1.0,0.875,0.933,8
+Thailand,1.0,0.875,0.933,8
+Albania,1.0,0.889,0.941,9
+Chile,1.0,0.889,0.941,9
+Austria,0.9,1.0,0.947,9
+Brazil,1.0,0.9,0.947,10
+Egypt,1.0,0.9,0.947,10
+Romania,0.9,1.0,0.947,9
+Vietnam,1.0,0.9,0.947,10
+Argentina,0.909,1.0,0.952,10
+Iraq,1.0,0.909,0.952,11
+Serbia,1.0,0.909,0.952,11
+Sweden,0.909,1.0,0.952,10
+Denmark,0.917,1.0,0.957,11
+Ethiopia,1.0,0.917,0.957,12
+Iran,0.917,1.0,0.957,11
+Italy,0.917,1.0,0.957,11
+Switzerland,0.917,1.0,0.957,11
+Canada,1.0,0.923,0.96,13
+Mexico,0.923,1.0,0.96,12
+Pakistan,0.923,1.0,0.96,12
+Saudi Arabia,1.0,0.923,0.96,13
+Spain,0.923,1.0,0.96,12
+Mongolia,0.929,1.0,0.963,13
+Algeria,1.0,1.0,1.0,11
+Australia,1.0,1.0,1.0,9
+Azerbaijan,1.0,1.0,1.0,11
+Bangladesh,1.0,1.0,1.0,9
+China,1.0,1.0,1.0,11
+Colombia,1.0,1.0,1.0,8
+Croatia,1.0,1.0,1.0,12
+Cuba,1.0,1.0,1.0,11
+Finland,1.0,1.0,1.0,9
+Germany,1.0,1.0,1.0,8
+Ghana,1.0,1.0,1.0,9
+Greece,1.0,1.0,1.0,10
+Hungary,1.0,1.0,1.0,10
+India,1.0,1.0,1.0,10
+Indonesia,1.0,1.0,1.0,7
+Israel,1.0,1.0,1.0,11
+Jamaica,1.0,1.0,1.0,10
+Japan,1.0,1.0,1.0,9
+Kazakhstan,1.0,1.0,1.0,10
+Kenya,1.0,1.0,1.0,9
+Lebanon,1.0,1.0,1.0,13
+Malaysia,1.0,1.0,1.0,11
+Morocco,1.0,1.0,1.0,10
+Nepal,1.0,1.0,1.0,13
+Netherlands,1.0,1.0,1.0,8
+Nigeria,1.0,1.0,1.0,9
+Norway,1.0,1.0,1.0,9
+Panama,1.0,1.0,1.0,8
+Papua New Guinea,1.0,1.0,1.0,12
+Philippines,1.0,1.0,1.0,12
+Portugal,1.0,1.0,1.0,11
+Qatar,1.0,1.0,1.0,10
+Russia,1.0,1.0,1.0,10
+South Africa,1.0,1.0,1.0,9
+South Korea,1.0,1.0,1.0,11
+Sri Lanka,1.0,1.0,1.0,11
+Tanzania,1.0,1.0,1.0,9
+Turkey,1.0,1.0,1.0,11
+Uganda,1.0,1.0,1.0,12
+Ukraine,1.0,1.0,1.0,9
+United Kingdom,1.0,1.0,1.0,10
