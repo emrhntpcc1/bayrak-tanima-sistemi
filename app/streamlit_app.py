@@ -36,6 +36,15 @@ APP_DIR = Path(__file__).resolve().parent
 # (results/<model>/confidence_hist.png); %50 bu hataların çoğunu kullanıcıdan gizler.
 CONFIDENCE_THRESHOLD = 0.50
 
+# En yüksek olasılık bunun da altındaysa görüntüde bayrak olmadığını varsayarız.
+# Model "bayrak değil" diye bir sınıf bilmediği için bayrak olmayan görüntülerde
+# olasılığı ülkelere dağıtır ve en yüksek değer genelde düşük kalır.
+# Ölçüm: test kümesinde 680 doğru tahminin hiçbiri %20,7'nin altında değil;
+# bayrak olmayan 56 fotoğrafın (Windows duvar kağıtları) ~%60'ı %20'nin altında kaldı.
+# Sınırlılık: bazı bayrak olmayan fotoğraflar (ör. mavi gökyüzü -> "Arjantin" %75)
+# yüksek güven alıyor; bunları ancak "bayrak değil" sınıfıyla yeniden eğitim çözer.
+NOT_FLAG_THRESHOLD = 0.20
+
 
 # st.cache_resource: Model her etkileşimde değil, sunucu açılırken yalnızca bir kez yüklenir
 @st.cache_resource
@@ -100,6 +109,7 @@ st.markdown("""
 .result-card .sub { font-size: 15px; opacity: 0.8; margin-top: 6px; }
 .result-card.ok { background: rgba(34, 197, 94, 0.12); border: 2px solid rgba(34, 197, 94, 0.5); }
 .result-card.unsure { background: rgba(234, 179, 8, 0.12); border: 2px solid rgba(234, 179, 8, 0.5); }
+.result-card.noflag { background: rgba(148, 163, 184, 0.14); border: 2px solid rgba(148, 163, 184, 0.5); }
 </style>
 """, unsafe_allow_html=True)
 
@@ -168,6 +178,15 @@ if image is not None:
           <div class="sub">%{best_prob * 100:.0f} eminim · {c.get('continent', '')}</div>
         </div>
         """, unsafe_allow_html=True)
+    elif best_prob < NOT_FLAG_THRESHOLD:
+        st.markdown("""
+        <div class="result-card noflag">
+          <div class="big">🚫</div>
+          <div class="title">Bayrak bulamadım</div>
+          <div class="sub">Bu görüntü tanıdığım bayraklardan hiçbirine benzemiyor.<br>
+          Bir bayrak çekiyorsan, bayrağı çerçeveye tam oturtup tekrar dene.</div>
+        </div>
+        """, unsafe_allow_html=True)
     else:
         guesses = ", ".join(display_name(n) for n, _ in top5[:3])
         st.markdown(f"""
@@ -184,10 +203,18 @@ if image is not None:
     with col_img:
         sharp_preview(image, "Modelin baktığı görsel")
     with col_top:
-        st.markdown("**En olası 5 tahmin**")
-        for name, prob in top5:
-            st.progress(prob, text=f"{display_name(name)} — %{prob * 100:.1f}")
-        st.caption(f"⏱️ Tahmin süresi: {ms:.0f} ms")
+        def show_top5():
+            for name, prob in top5:
+                st.progress(prob, text=f"{display_name(name)} — %{prob * 100:.1f}")
+            st.caption(f"⏱️ Tahmin süresi: {ms:.0f} ms")
+
+        if best_prob < NOT_FLAG_THRESHOLD:
+            # Bayrak yoksa ülke listesi yanıltıcı olur; merak edene kapalı kutuda gösteriyoruz
+            with st.expander("Yine de en çok neye benzetti?"):
+                show_top5()
+        else:
+            st.markdown("**En olası 5 tahmin**")
+            show_top5()
 
 # ------------------------------------------------------------- Bilgi
 with st.expander("Hangi ülkeleri tanıyabilirim?"):
@@ -204,7 +231,8 @@ with st.expander("Nasıl çalışıyor?"):
         f"- Model: **{predictor.info['model_name']}** (transfer learning ile eğitilmiş CNN)\n"
         f"- Girdi: {predictor.size}×{predictor.size} piksel RGB görüntü\n"
         "- Fotoğraf sunucuda yalnızca bellekte işlenir, diske kaydedilmez.\n"
-        f"- Modelin güveni %{CONFIDENCE_THRESHOLD * 100:.0f}'nin altındaysa tahmin yerine uyarı gösterilir.\n"
+        f"- Modelin güveni %{CONFIDENCE_THRESHOLD * 100:.0f}'nin altındaysa tahmin yerine uyarı gösterilir; "
+        f"%{NOT_FLAG_THRESHOLD * 100:.0f}'nin de altındaysa görüntüde bayrak olmadığı söylenir.\n"
         "- Sınırlılık: Model yalnızca listedeki ülkeleri bilir; başka bir bayrak gösterilirse "
         "en çok benzeyen ülkeyi söyler."
     )
