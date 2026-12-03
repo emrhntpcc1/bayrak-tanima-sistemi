@@ -11,6 +11,13 @@ env/
 # Büyük dosyalar (veri seti ve eğitilmiş modeller)
 data/raw/
 data/processed/*/
+# Etiket temizliğinde çıkarılan görseller (liste: data/label_issues.csv)
+data/removed_label_issues/
+# Gözle kontrol sayfaları (src/review_sheets.py ile yeniden üretilebilir)
+results/label_issues/
+# Temizlik öncesi modelin yerel yedekleri (eski sonuçlar git geçmişinde)
+models/mobilenet_v3_eski_veri/
+results/mobilenet_v3_eski_veri/
 *.h5
 *.keras
 *.pt

@@ -97,5 +97,5 @@
     "Vietnam"
   ],
   "trained_epoch": 30,
-  "val_acc": 0.9751
+  "val_acc": 0.9911
 }

@@ -1,31 +1,21 @@
 {
   "model": "mobilenet_v3",
-  "test_images": 732,
-  "accuracy": 0.9727,
-  "top5_accuracy": 0.9918,
-  "macro_precision": 0.9777,
-  "macro_recall": 0.9699,
-  "macro_f1": 0.9718,
-  "micro_average_precision": 0.9855,
-  "errors": 20,
-  "mean_confidence_correct": 0.8465,
-  "mean_confidence_wrong": 0.3513,
-  "inference_ms_per_image_gpu": 6.81,
-  "inference_ms_per_image_cpu": 14.14,
+  "test_images": 691,
+  "accuracy": 0.9841,
+  "top5_accuracy": 0.9986,
+  "macro_precision": 0.9856,
+  "macro_recall": 0.9827,
+  "macro_f1": 0.9832,
+  "micro_average_precision": 0.9954,
+  "errors": 11,
+  "mean_confidence_correct": 0.8589,
+  "mean_confidence_wrong": 0.3131,
+  "inference_ms_per_image_gpu": 5.95,
+  "inference_ms_per_image_cpu": 13.46,
   "top_confusions": [
-    {
-      "true": "Poland",
-      "pred": "Czechia",
-      "count": 3
-    },
     {
       "true": "Albania",
       "pred": "United States",
-      "count": 1
-    },
-    {
-      "true": "Belgium",
-      "pred": "Romania",
       "count": 1
     },
     {
@@ -44,68 +34,73 @@
       "count": 1
     },
     {
-      "true": "Czechia",
-      "pred": "United States",
+      "true": "Colombia",
+      "pred": "Serbia",
       "count": 1
     },
     {
-      "true": "Egypt",
-      "pred": "Pakistan",
+      "true": "Norway",
+      "pred": "Greece",
       "count": 1
     },
     {
-      "true": "Ethiopia",
-      "pred": "Iran",
+      "true": "Pakistan",
+      "pred": "Finland",
       "count": 1
     },
     {
-      "true": "France",
-      "pred": "Spain",
+      "true": "Peru",
+      "pred": "Mexico",
       "count": 1
     },
     {
-      "true": "Iraq",
-      "pred": "Argentina",
+      "true": "Russia",
+      "pred": "Switzerland",
       "count": 1
     },
     {
-      "true": "Ireland",
-      "pred": "Italy",
+      "true": "Thailand",
+      "pred": "Austria",
+      "count": 1
+    },
+    {
+      "true": "Vietnam",
+      "pred": "Sri Lanka",
       "count": 1
     }
   ],
   "worst_classes_by_f1": [
     {
-      "country": "Czechia",
-      "f1": 0.8
-    },
-    {
-      "country": "Poland",
-      "f1": 0.8
-    },
-    {
-      "country": "Ireland",
-      "f1": 0.833
-    },
-    {
       "country": "Georgia",
       "f1": 0.909
     },
     {
-      "country": "France",
-      "f1": 0.923
-    },
-    {
-      "country": "United States",
-      "f1": 0.929
+      "country": "Switzerland",
+      "f1": 0.917
     },
     {
       "country": "Peru",
+      "f1": 0.923
+    },
+    {
+      "country": "Albania",
       "f1": 0.933
     },
     {
-      "country": "Belgium",
+      "country": "Colombia",
       "f1": 0.933
+    },
+    {
+      "country": "Thailand",
+      "f1": 0.933
+    },
+    {
+      "country": "Vietnam",
+      "f1": 0.933
+    },
+    {
+      "country": "Norway",
+      "f1": 0.941
     }
   ]
 }

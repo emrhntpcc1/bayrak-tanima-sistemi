@@ -4,9 +4,9 @@
   "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
   "epochs_run": 30,
   "best_epoch": 30,
-  "best_val_loss": 0.9144,
-  "best_val_acc": 0.9751,
-  "training_minutes": 7.1,
+  "best_val_loss": 0.8585,
+  "best_val_acc": 0.9911,
+  "training_minutes": 6.9,
   "hyperparameters": {
     "model": "mobilenet_v3",
     "epochs_head": 5,
