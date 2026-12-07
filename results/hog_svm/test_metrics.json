@@ -1,0 +1,64 @@
+{
+  "model": "hog_svm",
+  "test_images": 691,
+  "accuracy": 0.7178,
+  "top5_accuracy": 0.8307,
+  "macro_precision": 0.7656,
+  "macro_recall": 0.7136,
+  "macro_f1": 0.7191,
+  "errors": 195,
+  "inference_ms_per_image_gpu": null,
+  "inference_ms_per_image_cpu": 14.03,
+  "top_confusions": [
+    {
+      "true": "Italy",
+      "pred": "Nigeria",
+      "count": 3
+    },
+    {
+      "true": "Spain",
+      "pred": "Lebanon",
+      "count": 3
+    },
+    {
+      "true": "Australia",
+      "pred": "Switzerland",
+      "count": 2
+    },
+    {
+      "true": "Canada",
+      "pred": "China",
+      "count": 2
+    },
+    {
+      "true": "Chile",
+      "pred": "Denmark",
+      "count": 2
+    },
+    {
+      "true": "China",
+      "pred": "Morocco",
+      "count": 2
+    },
+    {
+      "true": "Croatia",
+      "pred": "Nepal",
+      "count": 2
+    },
+    {
+      "true": "Croatia",
+      "pred": "Canada",
+      "count": 2
+    },
+    {
+      "true": "Cuba",
+      "pred": "Croatia",
+      "count": 2
+    },
+    {
+      "true": "Greece",
+      "pred": "Argentina",
+      "count": 2
+    }
+  ]
+}

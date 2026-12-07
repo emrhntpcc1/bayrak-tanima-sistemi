@@ -1,0 +1,39 @@
+{
+  "model": "hog_svm",
+  "method": "classical",
+  "description": "HOG + HSV histogramı + 12x8 renk haritası, RBF SVM",
+  "feature_dim": 3316,
+  "support_vectors": 2977,
+  "parameters_million": null,
+  "device": "CPU",
+  "best_epoch": null,
+  "best_val_acc": 0.7285,
+  "training_minutes": 10.7,
+  "hyperparameters": {
+    "C": 30,
+    "C_grid": [
+      1,
+      3,
+      10,
+      30,
+      100
+    ],
+    "kernel": "rbf",
+    "gamma": "scale",
+    "hog_size": [
+      96,
+      64
+    ],
+    "cell": 8,
+    "bins": 9,
+    "hsv_bins": [
+      16,
+      4,
+      4
+    ],
+    "tiny_size": [
+      12,
+      8
+    ]
+  }
+}

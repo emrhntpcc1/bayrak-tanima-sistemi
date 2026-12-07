@@ -1,0 +1,21 @@
+{
+  "model": "efficientnet_b0",
+  "parameters_million": 4.1,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epochs_run": 30,
+  "best_epoch": 28,
+  "best_val_loss": 0.83,
+  "best_val_acc": 0.9911,
+  "training_minutes": 15.6,
+  "hyperparameters": {
+    "model": "efficientnet_b0",
+    "epochs_head": 5,
+    "epochs_finetune": 25,
+    "batch_size": 16,
+    "lr_head": 0.001,
+    "lr_finetune": 0.0001,
+    "patience": 5,
+    "workers": 4,
+    "seed": 42
+  }
+}

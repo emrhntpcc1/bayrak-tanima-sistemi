@@ -1,0 +1,692 @@
+image,true,pred,confidence,correct,top5
+test\Albania\train_13613.png,Albania,Albania,0.7605,True,Albania|India|Panama|Pakistan|Qatar
+test\Albania\train_13616.png,Albania,Albania,0.949,True,Albania|Austria|Chile|Germany|India
+test\Albania\train_13623.png,Albania,Albania,0.9831,True,Albania|Morocco|Argentina|Kazakhstan|Switzerland
+test\Albania\train_13624.png,Albania,Albania,0.9273,True,Albania|Austria|Germany|Mexico|Chile
+test\Albania\train_13651.png,Albania,Albania,0.9732,True,Albania|Qatar|Austria|Argentina|India
+test\Albania\train_13655.png,Albania,United States,0.3113,False,United States|Morocco|Croatia|Poland|Denmark
+test\Albania\train_13666.png,Albania,Albania,0.9554,True,Albania|Mexico|Argentina|Ethiopia|Austria
+test\Albania\train_13680.png,Albania,Albania,0.9536,True,Albania|Argentina|United Kingdom|Qatar|Canada
+test\Algeria\test_12703.png,Algeria,Algeria,0.6037,True,Algeria|Pakistan|Thailand|Malaysia|Turkey
+test\Algeria\train_12645.png,Algeria,Algeria,0.9355,True,Algeria|Portugal|Bangladesh|Italy|Switzerland
+test\Algeria\train_12647.png,Algeria,Algeria,0.9433,True,Algeria|Serbia|Turkey|Uganda|Ireland
+test\Algeria\train_12649.png,Algeria,Algeria,0.92,True,Algeria|Serbia|Iran|Italy|Russia
+test\Algeria\train_12650.png,Algeria,Algeria,0.9566,True,Algeria|Turkey|Sweden|Portugal|Ireland
+test\Algeria\train_12664.png,Algeria,Algeria,0.9179,True,Algeria|Uganda|Serbia|Sweden|Turkey
+test\Algeria\train_12669.png,Algeria,Algeria,0.8649,True,Algeria|Uganda|Iran|Serbia|Panama
+test\Algeria\train_12673.png,Algeria,Algeria,0.9309,True,Algeria|Turkey|Serbia|Sweden|Ethiopia
+test\Algeria\train_12675.png,Algeria,Algeria,0.8303,True,Algeria|Bangladesh|Italy|Nigeria|Morocco
+test\Algeria\train_12686.png,Algeria,Algeria,0.8989,True,Algeria|Turkey|Serbia|Georgia|Lebanon
+test\Algeria\train_12738.png,Algeria,Algeria,0.9269,True,Algeria|Turkey|Serbia|Portugal|Ethiopia
+test\Argentina\test_1134.png,Argentina,Argentina,0.9166,True,Argentina|United Kingdom|India|Austria|Egypt
+test\Argentina\train_1082.png,Argentina,Argentina,0.9842,True,Argentina|India|Pakistan|Philippines|Greece
+test\Argentina\train_1083.png,Argentina,Argentina,0.9348,True,Argentina|United Kingdom|India|Poland|Albania
+test\Argentina\train_1084.png,Argentina,Argentina,0.9559,True,Argentina|Lebanon|Malaysia|United Kingdom|Kenya
+test\Argentina\train_1104.png,Argentina,Argentina,0.9091,True,Argentina|Cuba|Mexico|India|Philippines
+test\Argentina\train_1113.png,Argentina,Argentina,0.9293,True,Argentina|Philippines|United Kingdom|India|Egypt
+test\Argentina\train_1117.png,Argentina,Argentina,0.9219,True,Argentina|Philippines|Lebanon|India|Ethiopia
+test\Argentina\train_1130.png,Argentina,Argentina,0.9472,True,Argentina|Egypt|Greece|Finland|Sweden
+test\Argentina\train_1133.png,Argentina,Argentina,0.879,True,Argentina|India|United Kingdom|Philippines|Egypt
+test\Argentina\train_1173.png,Argentina,Argentina,0.9485,True,Argentina|Philippines|Lebanon|Azerbaijan|Bangladesh
+test\Australia\test_8710.png,Australia,Australia,0.8999,True,Australia|Nepal|Georgia|Papua New Guinea|Israel
+test\Australia\test_8716.png,Australia,Australia,0.8892,True,Australia|Papua New Guinea|Morocco|Portugal|Qatar
+test\Australia\test_8740.png,Australia,Australia,0.893,True,Australia|United Kingdom|Qatar|Ethiopia|Nepal
+test\Australia\train_8677.png,Australia,Australia,0.8787,True,Australia|Papua New Guinea|France|Saudi Arabia|Panama
+test\Australia\train_8681.png,Australia,Australia,0.8949,True,Australia|Panama|Switzerland|Qatar|France
+test\Australia\train_8691.png,Australia,Australia,0.8742,True,Australia|China|Netherlands|France|Papua New Guinea
+test\Australia\train_8695.png,Australia,Australia,0.8546,True,Australia|Kenya|Tanzania|Papua New Guinea|Belgium
+test\Australia\train_8721.png,Australia,Australia,0.9741,True,Australia|Papua New Guinea|Switzerland|Germany|Netherlands
+test\Australia\train_8743.png,Australia,Australia,0.9432,True,Australia|Georgia|Argentina|Switzerland|Papua New Guinea
+test\Austria\test_8935.png,Austria,Austria,0.8253,True,Austria|Denmark|Netherlands|Indonesia|Poland
+test\Austria\train_8864.png,Austria,Austria,0.9549,True,Austria|Netherlands|Denmark|United States|Thailand
+test\Austria\train_8865.png,Austria,Austria,0.9284,True,Austria|Denmark|Netherlands|Hungary|United States
+test\Austria\train_8887.png,Austria,Austria,0.9921,True,Austria|Poland|Uganda|Hungary|Lebanon
+test\Austria\train_8893.png,Austria,Austria,0.9556,True,Austria|Denmark|Hungary|United States|Netherlands
+test\Austria\train_8897.png,Austria,Austria,0.944,True,Austria|Poland|Netherlands|Denmark|Cuba
+test\Austria\train_8898.png,Austria,Austria,0.9748,True,Austria|Denmark|Cuba|United States|Greece
+test\Austria\train_8912.png,Austria,Austria,0.9263,True,Austria|Uganda|Panama|South Africa|Belgium
+test\Austria\train_8958.png,Austria,Austria,0.9603,True,Austria|Denmark|Netherlands|Greece|United States
+test\Azerbaijan\test_14278.png,Azerbaijan,Azerbaijan,0.9222,True,Azerbaijan|Russia|Uganda|Ukraine|Croatia
+test\Azerbaijan\train_14207.png,Azerbaijan,Azerbaijan,0.9162,True,Azerbaijan|Ukraine|Hungary|Ethiopia|Russia
+test\Azerbaijan\train_14209.png,Azerbaijan,Azerbaijan,0.8846,True,Azerbaijan|Czechia|Iran|Papua New Guinea|Hungary
+test\Azerbaijan\train_14214.png,Azerbaijan,Azerbaijan,0.9335,True,Azerbaijan|Ethiopia|Hungary|Russia|Vietnam
+test\Azerbaijan\train_14216.png,Azerbaijan,Azerbaijan,0.9732,True,Azerbaijan|Iran|Turkey|Chile|Serbia
+test\Azerbaijan\train_14242.png,Azerbaijan,Azerbaijan,0.9103,True,Azerbaijan|Mongolia|Serbia|Ethiopia|Russia
+test\Azerbaijan\train_14253.png,Azerbaijan,Azerbaijan,0.6824,True,Azerbaijan|Croatia|Serbia|Kenya|Portugal
+test\Azerbaijan\train_14266.png,Azerbaijan,Azerbaijan,0.9565,True,Azerbaijan|Nepal|Turkey|Kazakhstan|Bangladesh
+test\Azerbaijan\train_14284.png,Azerbaijan,Azerbaijan,0.4755,True,Azerbaijan|Nepal|Papua New Guinea|Bangladesh|Brazil
+test\Azerbaijan\train_14301.png,Azerbaijan,Azerbaijan,0.9499,True,Azerbaijan|Ukraine|Russia|Ethiopia|Hungary
+test\Bangladesh\test_24529.png,Bangladesh,Bangladesh,0.9266,True,Bangladesh|Azerbaijan|Kazakhstan|South Korea|Ethiopia
+test\Bangladesh\train_24533.png,Bangladesh,Bangladesh,0.8633,True,Bangladesh|Hungary|Germany|Portugal|Italy
+test\Bangladesh\train_24548.png,Bangladesh,Bangladesh,0.8699,True,Bangladesh|Algeria|Azerbaijan|Japan|Morocco
+test\Bangladesh\train_24549.png,Bangladesh,Bangladesh,0.8528,True,Bangladesh|Japan|Germany|Albania|South Korea
+test\Bangladesh\train_24558.png,Bangladesh,Bangladesh,0.9437,True,Bangladesh|Hungary|Russia|Algeria|Nigeria
+test\Bangladesh\train_24578.png,Bangladesh,Bangladesh,0.4753,True,Bangladesh|Japan|Switzerland|South Korea|Argentina
+test\Bangladesh\train_24598.png,Bangladesh,Bangladesh,0.8829,True,Bangladesh|Norway|Algeria|Italy|Kenya
+test\Bangladesh\train_24616.png,Bangladesh,Bangladesh,0.8821,True,Bangladesh|Japan|Russia|Morocco|Hungary
+test\Belgium\test_813.png,Belgium,Belgium,0.76,True,Belgium|Romania|Tanzania|Ireland|Italy
+test\Belgium\test_843.png,Belgium,Belgium,0.9527,True,Belgium|Germany|Jamaica|Mexico|Pakistan
+test\Belgium\train_790.png,Belgium,Belgium,0.9375,True,Belgium|Germany|Mexico|Egypt|Jamaica
+test\Belgium\train_808.png,Belgium,Belgium,0.9732,True,Belgium|Romania|Italy|Ethiopia|Ghana
+test\Belgium\train_836.png,Belgium,Belgium,0.9418,True,Belgium|Italy|Romania|Uganda|Germany
+test\Belgium\train_867.png,Belgium,Belgium,0.9153,True,Belgium|Germany|Romania|Italy|Iraq
+test\Belgium\train_872.png,Belgium,Belgium,0.9273,True,Belgium|Germany|Jamaica|Kenya|Ireland
+test\Brazil\test_16321.png,Brazil,Brazil,0.9298,True,Brazil|Sri Lanka|Portugal|Israel|India
+test\Brazil\test_16335.png,Brazil,Brazil,0.9362,True,Brazil|Czechia|Germany|Azerbaijan|Mexico
+test\Brazil\train_16316.png,Brazil,Brazil,0.9241,True,Brazil|Canada|Albania|India|Australia
+test\Brazil\train_16331.png,Brazil,Brazil,0.425,True,Brazil|Sweden|Pakistan|Azerbaijan|Malaysia
+test\Brazil\train_16341.png,Brazil,Brazil,0.9445,True,Brazil|United States|Australia|Canada|Pakistan
+test\Brazil\train_16342.png,Brazil,Brazil,0.8146,True,Brazil|Thailand|India|South Korea|Pakistan
+test\Brazil\train_16365.png,Brazil,Brazil,0.8862,True,Brazil|Azerbaijan|Pakistan|Ethiopia|India
+test\Brazil\train_16366.png,Brazil,Brazil,0.9173,True,Brazil|Thailand|Australia|Netherlands|Indonesia
+test\Brazil\train_16372.png,Brazil,Brazil,0.8495,True,Brazil|Australia|Portugal|Georgia|Albania
+test\Brazil\train_16379.png,Brazil,Brazil,0.8764,True,Brazil|Netherlands|South Korea|Thailand|Finland
+test\Canada\test_17920.png,Canada,Canada,0.9253,True,Canada|Kenya|Panama|Ghana|South Korea
+test\Canada\test_17968.png,Canada,Canada,0.8125,True,Canada|Malaysia|Ukraine|Argentina|Ethiopia
+test\Canada\train_17911.png,Canada,Canada,0.7596,True,Canada|Qatar|Turkey|Switzerland|Tanzania
+test\Canada\train_17921.png,Canada,Canada,0.8709,True,Canada|Brazil|Ukraine|Iran|Kenya
+test\Canada\train_17925.png,Canada,Canada,0.9619,True,Canada|United Kingdom|Peru|Indonesia|Mexico
+test\Canada\train_17940.png,Canada,Canada,0.9458,True,Canada|Qatar|Romania|Israel|Peru
+test\Canada\train_17945.png,Canada,Canada,0.9201,True,Canada|United Kingdom|Georgia|Nepal|Panama
+test\Canada\train_17949.png,Canada,Switzerland,0.4418,False,Switzerland|Canada|Cuba|Denmark|France
+test\Canada\train_17960.png,Canada,Canada,0.9728,True,Canada|Vietnam|Kenya|Lebanon|Panama
+test\Canada\train_17971.png,Canada,Canada,0.6583,True,Canada|Japan|Indonesia|United States|Poland
+test\Canada\train_17983.png,Canada,Canada,0.858,True,Canada|Ukraine|Brazil|Qatar|Kazakhstan
+test\Canada\train_17986.png,Canada,Canada,0.9389,True,Canada|Malaysia|Ethiopia|Kenya|South Korea
+test\Canada\train_17987.png,Canada,Canada,0.9071,True,Canada|Malaysia|Lebanon|Italy|Indonesia
+test\Chile\test_17529.png,Chile,Chile,0.8181,True,Chile|Czechia|Cuba|Ethiopia|Israel
+test\Chile\test_17593.png,Chile,Chile,0.9552,True,Chile|Cuba|Switzerland|Austria|Kenya
+test\Chile\train_17513.png,Chile,Chile,0.8533,True,Chile|Pakistan|Poland|Cuba|Ghana
+test\Chile\train_17531.png,Chile,Chile,0.8732,True,Chile|Cuba|Ghana|Panama|Malaysia
+test\Chile\train_17535.png,Chile,Chile,0.9464,True,Chile|Switzerland|Germany|Cuba|Panama
+test\Chile\train_17541.png,Chile,Chile,0.9446,True,Chile|Panama|Pakistan|Russia|Poland
+test\Chile\train_17546.png,Chile,Canada,0.7787,False,Canada|United Kingdom|Chile|Georgia|Norway
+test\Chile\train_17574.png,Chile,Chile,0.8876,True,Chile|Russia|Cuba|Kenya|India
+test\Chile\train_17598.png,Chile,Chile,0.9403,True,Chile|Panama|Switzerland|Uganda|Cuba
+test\China\test_23194.png,China,China,0.7912,True,China|Mongolia|Papua New Guinea|Sri Lanka|Tanzania
+test\China\train_23144.png,China,China,0.89,True,China|Lebanon|Nigeria|Mongolia|Turkey
+test\China\train_23145.png,China,China,0.7763,True,China|Finland|Nigeria|Israel|Ireland
+test\China\train_23150.png,China,China,0.8664,True,China|Vietnam|Morocco|Mongolia|Iraq
+test\China\train_23160.png,China,China,0.9633,True,China|Netherlands|United States|Nigeria|Tanzania
+test\China\train_23164.png,China,China,0.8821,True,China|Iraq|Nigeria|Mongolia|Ireland
+test\China\train_23171.png,China,China,0.8016,True,China|Turkey|Mongolia|Malaysia|United States
+test\China\train_23191.png,China,China,0.8612,True,China|Turkey|Mongolia|Papua New Guinea|Bangladesh
+test\China\train_23198.png,China,China,0.7989,True,China|Nigeria|Mongolia|Tanzania|Iraq
+test\China\train_23199.png,China,China,0.8866,True,China|Australia|Morocco|Lebanon|Turkey
+test\China\train_23209.png,China,China,0.8771,True,China|Nigeria|Argentina|Japan|Turkey
+test\Colombia\test_5820.png,Colombia,Colombia,0.9419,True,Colombia|Russia|Japan|Ethiopia|Germany
+test\Colombia\test_5827.png,Colombia,Colombia,0.755,True,Colombia|Russia|Mongolia|Thailand|Germany
+test\Colombia\test_5829.png,Colombia,Colombia,0.9313,True,Colombia|Russia|Sweden|Germany|Thailand
+test\Colombia\train_5738.png,Colombia,Colombia,0.9125,True,Colombia|Russia|Uganda|Sweden|Ethiopia
+test\Colombia\train_5751.png,Colombia,Colombia,0.8825,True,Colombia|Russia|Romania|Ukraine|Sweden
+test\Colombia\train_5779.png,Colombia,Colombia,0.8272,True,Colombia|Russia|Thailand|Austria|Ethiopia
+test\Colombia\train_5789.png,Colombia,Colombia,0.8508,True,Colombia|Russia|Romania|Netherlands|Thailand
+test\Colombia\train_5796.png,Colombia,Russia,0.4161,False,Russia|Colombia|Uganda|Serbia|Morocco
+test\Croatia\test_14984.png,Croatia,Croatia,0.8982,True,Croatia|Qatar|Netherlands|Portugal|Morocco
+test\Croatia\test_14986.png,Croatia,Croatia,0.1892,True,Croatia|Nepal|Tanzania|Denmark|Malaysia
+test\Croatia\train_14909.png,Croatia,Croatia,0.9106,True,Croatia|Portugal|India|Qatar|Czechia
+test\Croatia\train_14915.png,Croatia,Croatia,0.8754,True,Croatia|United States|Portugal|India|Czechia
+test\Croatia\train_14946.png,Croatia,Croatia,0.9301,True,Croatia|Ethiopia|Switzerland|Lebanon|Peru
+test\Croatia\train_14952.png,Croatia,Croatia,0.9512,True,Croatia|Qatar|Tanzania|United States|Lebanon
+test\Croatia\train_14968.png,Croatia,Croatia,0.9115,True,Croatia|Portugal|Hungary|India|United States
+test\Croatia\train_14975.png,Croatia,Croatia,0.8517,True,Croatia|Switzerland|Norway|Serbia|South Africa
+test\Croatia\train_14979.png,Croatia,Croatia,0.6403,True,Croatia|Netherlands|Iraq|Canada|Panama
+test\Cuba\test_5870.png,Cuba,Cuba,0.8995,True,Cuba|Czechia|Netherlands|Austria|Panama
+test\Cuba\train_5878.png,Cuba,Cuba,0.9403,True,Cuba|Nepal|Morocco|Kenya|Turkey
+test\Cuba\train_5879.png,Cuba,Cuba,0.9341,True,Cuba|Switzerland|Nepal|Vietnam|Greece
+test\Cuba\train_5885.png,Cuba,Cuba,0.9344,True,Cuba|Nepal|Austria|United States|Brazil
+test\Cuba\train_5890.png,Cuba,Cuba,0.9162,True,Cuba|Nepal|Switzerland|Vietnam|Austria
+test\Cuba\train_5900.png,Cuba,Cuba,0.9527,True,Cuba|Nepal|Austria|Switzerland|Czechia
+test\Cuba\train_5921.png,Cuba,Cuba,0.8767,True,Cuba|Switzerland|Turkey|Greece|Netherlands
+test\Cuba\train_5932.png,Cuba,Cuba,0.937,True,Cuba|Vietnam|Ethiopia|Nepal|Turkey
+test\Cuba\train_5941.png,Cuba,Cuba,0.9566,True,Cuba|Nepal|Vietnam|Morocco|Indonesia
+test\Cuba\train_5952.png,Cuba,Cuba,0.9632,True,Cuba|Turkey|Vietnam|Nepal|Switzerland
+test\Cuba\train_5964.png,Cuba,Cuba,0.9776,True,Cuba|Nepal|Greece|Papua New Guinea|Vietnam
+test\Czechia\test_12057.png,Czechia,Czechia,0.9103,True,Czechia|South Africa|Cuba|Jamaica|Philippines
+test\Czechia\test_12061.png,Czechia,Czechia,0.9228,True,Czechia|Cuba|South Africa|Philippines|Portugal
+test\Czechia\train_12049.png,Czechia,Czechia,0.9301,True,Czechia|Cuba|South Africa|Philippines|Portugal
+test\Czechia\train_12053.png,Czechia,Czechia,0.9246,True,Czechia|Poland|South Africa|France|Cuba
+test\Czechia\train_12056.png,Czechia,Czechia,0.9298,True,Czechia|Philippines|Cuba|Portugal|South Africa
+test\Czechia\train_12072.png,Czechia,Czechia,0.9122,True,Czechia|Cuba|South Africa|Albania|Mongolia
+test\Czechia\train_12093.png,Czechia,Czechia,0.9329,True,Czechia|Cuba|South Africa|Philippines|Peru
+test\Czechia\train_12094.png,Czechia,Czechia,0.9057,True,Czechia|Morocco|Albania|Cuba|United Kingdom
+test\Czechia\train_12109.png,Czechia,Czechia,0.8824,True,Czechia|Japan|South Africa|Italy|Philippines
+test\Czechia\train_12133.png,Czechia,Czechia,0.9106,True,Czechia|Cuba|Nepal|France|Philippines
+test\Denmark\test_3885.png,Denmark,Denmark,0.9227,True,Denmark|Greece|Czechia|Turkey|Pakistan
+test\Denmark\test_3891.png,Denmark,Denmark,0.8183,True,Denmark|Peru|South Korea|Turkey|Kenya
+test\Denmark\train_3881.png,Denmark,Denmark,0.7981,True,Denmark|Switzerland|Sweden|Jamaica|Norway
+test\Denmark\train_3884.png,Denmark,Denmark,0.9578,True,Denmark|Greece|Norway|United Kingdom|Austria
+test\Denmark\train_3894.png,Denmark,Denmark,0.9466,True,Denmark|Austria|Norway|Croatia|Turkey
+test\Denmark\train_3901.png,Denmark,Denmark,0.9409,True,Denmark|Turkey|Peru|Kenya|Sweden
+test\Denmark\train_3910.png,Denmark,Denmark,0.8951,True,Denmark|Austria|Turkey|Peru|Japan
+test\Denmark\train_3920.png,Denmark,Denmark,0.8113,True,Denmark|Peru|Kenya|South Korea|Japan
+test\Denmark\train_3929.png,Denmark,Denmark,0.923,True,Denmark|Turkey|Austria|Norway|Czechia
+test\Denmark\train_3976.png,Denmark,Denmark,0.8792,True,Denmark|Peru|Turkey|Kenya|Japan
+test\Egypt\train_22747.png,Egypt,Egypt,0.917,True,Egypt|Philippines|Argentina|Vietnam|Hungary
+test\Egypt\train_22750.png,Egypt,Egypt,0.8948,True,Egypt|Iraq|Philippines|Hungary|Serbia
+test\Egypt\train_22753.png,Egypt,Egypt,0.9248,True,Egypt|Philippines|Spain|Iraq|Argentina
+test\Egypt\train_22781.png,Egypt,Egypt,0.8132,True,Egypt|Iraq|Serbia|Philippines|Iran
+test\Egypt\train_22801.png,Egypt,Egypt,0.8666,True,Egypt|Philippines|Poland|Argentina|Denmark
+test\Egypt\train_22804.png,Egypt,Egypt,0.9632,True,Egypt|Argentina|Poland|Philippines|Iraq
+test\Egypt\train_22810.png,Egypt,Egypt,0.7752,True,Egypt|Iraq|Panama|Serbia|Uganda
+test\Egypt\train_22817.png,Egypt,Egypt,0.9724,True,Egypt|Philippines|Belgium|Iraq|Jamaica
+test\Egypt\train_22822.png,Egypt,Egypt,0.9831,True,Egypt|Serbia|Spain|Sri Lanka|Indonesia
+test\Ethiopia\test_2081.png,Ethiopia,Ethiopia,0.9785,True,Ethiopia|Italy|Lebanon|Bangladesh|Philippines
+test\Ethiopia\test_2110.png,Ethiopia,Ethiopia,0.9627,True,Ethiopia|Morocco|Uganda|United Kingdom|Croatia
+test\Ethiopia\train_2079.png,Ethiopia,Ethiopia,0.9438,True,Ethiopia|India|Ukraine|Vietnam|Lebanon
+test\Ethiopia\train_2099.png,Ethiopia,Ethiopia,0.9544,True,Ethiopia|Portugal|Ukraine|Morocco|Italy
+test\Ethiopia\train_2126.png,Ethiopia,Ethiopia,0.9412,True,Ethiopia|India|South Korea|Ukraine|Italy
+test\Ethiopia\train_2133.png,Ethiopia,Ethiopia,0.9377,True,Ethiopia|India|Ukraine|Uganda|Argentina
+test\Ethiopia\train_2155.png,Ethiopia,Ethiopia,0.6719,True,Ethiopia|Peru|Malaysia|Azerbaijan|Croatia
+test\Ethiopia\train_2169.png,Ethiopia,Ethiopia,0.9532,True,Ethiopia|Brazil|Cuba|Portugal|South Korea
+test\Finland\train_20700.png,Finland,Finland,0.752,True,Finland|Norway|Sweden|Georgia|Czechia
+test\Finland\train_20707.png,Finland,Finland,0.9215,True,Finland|Norway|Sweden|Georgia|Czechia
+test\Finland\train_20709.png,Finland,Finland,0.8836,True,Finland|Norway|Czechia|Sweden|Nigeria
+test\Finland\train_20711.png,Finland,Finland,0.8173,True,Finland|United Kingdom|Norway|Jamaica|Czechia
+test\Finland\train_20713.png,Finland,Finland,0.7655,True,Finland|Norway|Lebanon|Georgia|Kazakhstan
+test\Finland\train_20715.png,Finland,Argentina,0.225,False,Argentina|Panama|Finland|Nigeria|Sweden
+test\Finland\train_20727.png,Finland,Finland,0.8176,True,Finland|Norway|Sweden|Georgia|Jamaica
+test\Finland\train_20750.png,Finland,Finland,0.7576,True,Finland|Norway|Sweden|Czechia|Georgia
+test\Finland\train_20755.png,Finland,Finland,0.8965,True,Finland|Norway|Ghana|Germany|Czechia
+test\France\test_24087.png,France,France,0.8654,True,France|Romania|Peru|Ireland|Panama
+test\France\train_24041.png,France,France,0.8336,True,France|Peru|Panama|Romania|Azerbaijan
+test\France\train_24056.png,France,France,0.897,True,France|United Kingdom|Peru|United States|Romania
+test\France\train_24057.png,France,France,0.9626,True,France|United States|Romania|Peru|Panama
+test\France\train_24090.png,France,France,0.9772,True,France|Romania|Italy|Czechia|Serbia
+test\France\train_24123.png,France,France,0.7034,True,France|Romania|Czechia|Finland|Mongolia
+test\Georgia\test_5298.png,Georgia,Georgia,0.9551,True,Georgia|Switzerland|Panama|Spain|Croatia
+test\Georgia\train_5259.png,Georgia,Georgia,0.8554,True,Georgia|Greece|Croatia|Panama|Papua New Guinea
+test\Georgia\train_5269.png,Georgia,Georgia,0.9014,True,Georgia|Panama|Greece|Papua New Guinea|Israel
+test\Georgia\train_5313.png,Georgia,Georgia,0.9019,True,Georgia|Greece|Panama|Ghana|Germany
+test\Georgia\train_5324.png,Georgia,Georgia,0.8781,True,Georgia|Panama|Israel|Algeria|United States
+test\Germany\train_13014.png,Germany,Germany,0.9659,True,Germany|Russia|Ukraine|Ireland|Indonesia
+test\Germany\train_13045.png,Germany,Germany,0.9843,True,Germany|Indonesia|Uganda|Kenya|Belgium
+test\Germany\train_13049.png,Germany,Germany,0.9635,True,Germany|Belgium|Spain|Brazil|Indonesia
+test\Germany\train_13091.png,Germany,Germany,0.7402,True,Germany|Ukraine|Uganda|Spain|Ethiopia
+test\Germany\train_13096.png,Germany,Germany,0.4287,True,Germany|Papua New Guinea|Canada|Belgium|Albania
+test\Germany\train_13098.png,Germany,Germany,0.9787,True,Germany|Belgium|Spain|Greece|United States
+test\Germany\train_13100.png,Germany,Germany,0.862,True,Germany|Ukraine|Belgium|Kenya|Russia
+test\Germany\train_13102.png,Germany,Germany,0.9901,True,Germany|Indonesia|Iraq|Spain|Egypt
+test\Ghana\test_19855.png,Ghana,Ghana,0.8932,True,Ghana|Panama|Hungary|Chile|Colombia
+test\Ghana\train_19781.png,Ghana,Ghana,0.9197,True,Ghana|India|Jamaica|Hungary|South Africa
+test\Ghana\train_19785.png,Ghana,Ghana,0.8914,True,Ghana|Hungary|Colombia|India|Panama
+test\Ghana\train_19801.png,Ghana,Ghana,0.8956,True,Ghana|Panama|Hungary|Israel|Germany
+test\Ghana\train_19807.png,Ghana,Ghana,0.9373,True,Ghana|Hungary|Panama|Chile|Morocco
+test\Ghana\train_19839.png,Ghana,Ghana,0.9131,True,Ghana|Algeria|India|Bangladesh|Hungary
+test\Ghana\train_19841.png,Ghana,Ghana,0.9266,True,Ghana|Panama|Vietnam|Canada|Belgium
+test\Ghana\train_19856.png,Ghana,Ghana,0.926,True,Ghana|Hungary|Nigeria|India|Panama
+test\Ghana\train_19860.png,Ghana,Ghana,0.9655,True,Ghana|India|Hungary|Uganda|Panama
+test\Greece\test_16869.png,Greece,Greece,0.9336,True,Greece|Cuba|Argentina|United Kingdom|United States
+test\Greece\train_16811.png,Greece,Greece,0.754,True,Greece|United States|United Kingdom|Cuba|South Korea
+test\Greece\train_16814.png,Greece,Greece,0.9745,True,Greece|Germany|Cuba|United States|Malaysia
+test\Greece\train_16820.png,Greece,Greece,0.8209,True,Greece|Ukraine|Argentina|Cuba|Kazakhstan
+test\Greece\train_16824.png,Greece,Greece,0.9626,True,Greece|Saudi Arabia|Sweden|South Korea|Denmark
+test\Greece\train_16830.png,Greece,Greece,0.9406,True,Greece|United States|Morocco|Qatar|Albania
+test\Greece\train_16853.png,Greece,Greece,0.9295,True,Greece|United States|Sweden|Cuba|Azerbaijan
+test\Greece\train_16856.png,Greece,Greece,0.9592,True,Greece|Denmark|Saudi Arabia|South Korea|United States
+test\Greece\train_16862.png,Greece,Greece,0.9403,True,Greece|Denmark|Saudi Arabia|Morocco|United States
+test\Greece\train_16893.png,Greece,Greece,0.8603,True,Greece|United States|Malaysia|Cuba|Israel
+test\Hungary\train_6075.png,Hungary,Hungary,0.7958,True,Hungary|Pakistan|Saudi Arabia|India|Indonesia
+test\Hungary\train_6076.png,Hungary,Hungary,0.7572,True,Hungary|India|Saudi Arabia|Ghana|South Africa
+test\Hungary\train_6077.png,Hungary,Hungary,0.922,True,Hungary|Nigeria|Austria|Ukraine|Bangladesh
+test\Hungary\train_6083.png,Hungary,Hungary,0.9211,True,Hungary|Italy|Nigeria|Portugal|Ghana
+test\Hungary\train_6084.png,Hungary,Hungary,0.9772,True,Hungary|Ghana|Nigeria|Pakistan|India
+test\Hungary\train_6085.png,Hungary,Hungary,0.9019,True,Hungary|India|Nigeria|Georgia|Pakistan
+test\Hungary\train_6128.png,Hungary,Hungary,0.9292,True,Hungary|Ukraine|India|Pakistan|South Africa
+test\Hungary\train_6130.png,Hungary,Hungary,0.9586,True,Hungary|India|Azerbaijan|Nigeria|Saudi Arabia
+test\Hungary\train_6159.png,Hungary,Hungary,0.9274,True,Hungary|India|Egypt|Georgia|Italy
+test\India\test_6975.png,India,India,0.8701,True,India|Uganda|Ethiopia|Brazil|Albania
+test\India\train_6979.png,India,India,0.8621,True,India|Albania|Saudi Arabia|United States|Portugal
+test\India\train_6980.png,India,India,0.9613,True,India|Uganda|Albania|Ghana|Indonesia
+test\India\train_6988.png,India,India,0.9807,True,India|Portugal|Hungary|Uganda|Ireland
+test\India\train_6993.png,India,India,0.9345,True,India|Uganda|Qatar|Switzerland|Saudi Arabia
+test\India\train_7004.png,India,India,0.9054,True,India|Hungary|Saudi Arabia|Uganda|Portugal
+test\India\train_7005.png,India,India,0.9292,True,India|Brazil|Iran|Saudi Arabia|Portugal
+test\India\train_7009.png,India,India,0.9305,True,India|Serbia|Uganda|Argentina|Hungary
+test\India\train_7014.png,India,India,0.4045,True,India|Nepal|Hungary|Ghana|Ireland
+test\India\train_7056.png,India,India,0.9571,True,India|Uganda|Ethiopia|Indonesia|Pakistan
+test\Indonesia\test_16653.png,Indonesia,Indonesia,0.839,True,Indonesia|Poland|Morocco|Japan|Austria
+test\Indonesia\train_16619.png,Indonesia,Indonesia,0.9583,True,Indonesia|Morocco|Serbia|Qatar|Italy
+test\Indonesia\train_16652.png,Indonesia,Indonesia,0.9593,True,Indonesia|Netherlands|Japan|Ukraine|Serbia
+test\Indonesia\train_16664.png,Indonesia,Indonesia,0.968,True,Indonesia|Ukraine|Netherlands|Morocco|Serbia
+test\Indonesia\train_16669.png,Indonesia,Indonesia,0.8909,True,Indonesia|Hungary|Germany|Finland|Ukraine
+test\Indonesia\train_16677.png,Indonesia,Indonesia,0.9733,True,Indonesia|Poland|Japan|Netherlands|Hungary
+test\Indonesia\train_16685.png,Indonesia,Indonesia,0.9661,True,Indonesia|Japan|Poland|Austria|Qatar
+test\Iran\test_967.png,Iran,Iran,0.961,True,Iran|Poland|Algeria|United Kingdom|Malaysia
+test\Iran\train_916.png,Iran,Iran,0.9561,True,Iran|Kenya|Qatar|Malaysia|Algeria
+test\Iran\train_924.png,Iran,Iran,0.8155,True,Iran|Peru|Nigeria|Georgia|Poland
+test\Iran\train_931.png,Iran,Iran,0.9711,True,Iran|Nigeria|Indonesia|Qatar|Italy
+test\Iran\train_932.png,Iran,Iran,0.9398,True,Iran|Malaysia|Algeria|Egypt|Iraq
+test\Iran\train_941.png,Iran,Iran,0.9627,True,Iran|Iraq|India|Ethiopia|Algeria
+test\Iran\train_943.png,Iran,Iran,0.8127,True,Iran|Saudi Arabia|Azerbaijan|Poland|Serbia
+test\Iran\train_947.png,Iran,Iran,0.9755,True,Iran|Algeria|Malaysia|India|Poland
+test\Iran\train_957.png,Iran,Iran,0.3031,True,Iran|Poland|Chile|Algeria|Philippines
+test\Iran\train_958.png,Iran,Iran,0.9391,True,Iran|Nigeria|Algeria|Italy|India
+test\Iraq\train_1013.png,Iraq,Iraq,0.9793,True,Iraq|Egypt|South Korea|Iran|Saudi Arabia
+test\Iraq\train_1057.png,Iraq,Iraq,0.9613,True,Iraq|Iran|South Korea|Saudi Arabia|Egypt
+test\Iraq\train_1073.png,Iraq,Iraq,0.9638,True,Iraq|Ukraine|Morocco|Bangladesh|Nigeria
+test\Iraq\train_1075.png,Iraq,Iraq,0.9638,True,Iraq|Pakistan|South Korea|Israel|South Africa
+test\Iraq\train_1076.png,Iraq,Iraq,0.9084,True,Iraq|South Korea|Czechia|Papua New Guinea|Greece
+test\Iraq\train_985.png,Iraq,Iraq,0.9656,True,Iraq|Israel|Egypt|Ukraine|Morocco
+test\Iraq\train_987.png,Iraq,Iraq,0.9466,True,Iraq|South Korea|Egypt|Kenya|United Kingdom
+test\Iraq\train_999.png,Iraq,Iraq,0.9363,True,Iraq|South Africa|Iran|Saudi Arabia|Morocco
+test\Ireland\test_15255.png,Ireland,Ireland,0.4552,True,Ireland|Nigeria|Romania|Ukraine|Belgium
+test\Ireland\train_15218.png,Ireland,Ireland,0.9469,True,Ireland|India|Indonesia|Chile|Greece
+test\Ireland\train_15225.png,Ireland,Ireland,0.9803,True,Ireland|India|Mongolia|Morocco|Sri Lanka
+test\Ireland\train_15227.png,Ireland,Ireland,0.9856,True,Ireland|Argentina|Chile|India|United Kingdom
+test\Ireland\train_15248.png,Ireland,Ireland,0.8981,True,Ireland|Italy|India|Chile|Argentina
+test\Israel\test_21392.png,Israel,Israel,0.8878,True,Israel|Morocco|Panama|Japan|Brazil
+test\Israel\test_21468.png,Israel,Israel,0.9272,True,Israel|Morocco|Ethiopia|Japan|Algeria
+test\Israel\train_21376.png,Israel,Israel,0.8881,True,Israel|Morocco|Iran|Croatia|United Kingdom
+test\Israel\train_21379.png,Israel,Israel,0.8847,True,Israel|Morocco|Ethiopia|Turkey|Iraq
+test\Israel\train_21383.png,Israel,Israel,0.9172,True,Israel|Morocco|United Kingdom|Iran|Ethiopia
+test\Israel\train_21400.png,Israel,Israel,0.7956,True,Israel|Ethiopia|Morocco|Japan|Algeria
+test\Israel\train_21409.png,Israel,Israel,0.8249,True,Israel|Morocco|Croatia|Portugal|Japan
+test\Israel\train_21423.png,Israel,Israel,0.8779,True,Israel|Morocco|Ukraine|United Kingdom|Algeria
+test\Israel\train_21434.png,Israel,Israel,0.9276,True,Israel|Morocco|Ethiopia|Japan|Portugal
+test\Israel\train_21452.png,Israel,Israel,0.9416,True,Israel|Morocco|Serbia|Poland|Algeria
+test\Israel\train_21466.png,Israel,Israel,0.9664,True,Israel|Ethiopia|Morocco|Japan|Greece
+test\Italy\test_2231.png,Italy,Italy,0.3967,True,Italy|Nigeria|Denmark|Hungary|Jamaica
+test\Italy\test_2246.png,Italy,Italy,0.9582,True,Italy|Hungary|Mexico|Iran|France
+test\Italy\test_2264.png,Italy,Italy,0.9286,True,Italy|Hungary|France|Morocco|Nepal
+test\Italy\test_2272.png,Italy,Italy,0.4282,True,Italy|Qatar|Saudi Arabia|Iraq|Indonesia
+test\Italy\train_2188.png,Italy,Italy,0.8542,True,Italy|France|Nigeria|Hungary|Algeria
+test\Italy\train_2189.png,Italy,Italy,0.9685,True,Italy|Qatar|Romania|France|Denmark
+test\Italy\train_2193.png,Italy,Italy,0.9527,True,Italy|Nigeria|Hungary|France|Belgium
+test\Italy\train_2208.png,Italy,Italy,0.9717,True,Italy|France|Mexico|Belgium|Hungary
+test\Italy\train_2237.png,Italy,Italy,0.905,True,Italy|Nigeria|Ireland|France|Belgium
+test\Italy\train_2243.png,Italy,Italy,0.784,True,Italy|France|Algeria|Hungary|Iran
+test\Italy\train_2255.png,Italy,Italy,0.9456,True,Italy|Hungary|France|Ethiopia|Mongolia
+test\Jamaica\test_11349.png,Jamaica,Jamaica,0.9591,True,Jamaica|Morocco|United Kingdom|South Korea|Philippines
+test\Jamaica\test_11379.png,Jamaica,Jamaica,0.9134,True,Jamaica|United Kingdom|Czechia|Brazil|Portugal
+test\Jamaica\train_11348.png,Jamaica,Jamaica,0.9722,True,Jamaica|Morocco|Hungary|Kenya|Nigeria
+test\Jamaica\train_11361.png,Jamaica,Jamaica,0.9173,True,Jamaica|Czechia|United Kingdom|Portugal|Brazil
+test\Jamaica\train_11364.png,Jamaica,Jamaica,0.9479,True,Jamaica|Morocco|Kenya|Vietnam|Nigeria
+test\Jamaica\train_11382.png,Jamaica,Jamaica,0.9655,True,Jamaica|Morocco|Brazil|Philippines|Czechia
+test\Jamaica\train_11388.png,Jamaica,Jamaica,0.9446,True,Jamaica|Czechia|Morocco|Brazil|Philippines
+test\Jamaica\train_11417.png,Jamaica,Jamaica,0.9377,True,Jamaica|Morocco|Czechia|Brazil|South Korea
+test\Jamaica\train_11426.png,Jamaica,Jamaica,0.9515,True,Jamaica|Philippines|United Kingdom|Morocco|Australia
+test\Jamaica\train_11428.png,Jamaica,Jamaica,0.9443,True,Jamaica|Vietnam|United Kingdom|Kenya|Nigeria
+test\Japan\test_23383.png,Japan,Japan,0.9182,True,Japan|Bangladesh|China|Philippines|Greece
+test\Japan\train_23331.png,Japan,Japan,0.8811,True,Japan|South Korea|Turkey|Belgium|Indonesia
+test\Japan\train_23334.png,Japan,Japan,0.8955,True,Japan|Denmark|South Korea|Indonesia|Kenya
+test\Japan\train_23337.png,Japan,Japan,0.9296,True,Japan|Turkey|Qatar|Poland|Algeria
+test\Japan\train_23363.png,Japan,Japan,0.9572,True,Japan|China|Poland|Philippines|Belgium
+test\Japan\train_23398.png,Japan,Japan,0.9474,True,Japan|Italy|Poland|Belgium|China
+test\Japan\train_23417.png,Japan,Japan,0.8543,True,Japan|South Korea|Denmark|Indonesia|Poland
+test\Japan\train_23420.png,Japan,Japan,0.9452,True,Japan|South Korea|Turkey|Ukraine|Bangladesh
+test\Kazakhstan\test_20812.png,Kazakhstan,Kazakhstan,0.9507,True,Kazakhstan|Albania|Morocco|Russia|Turkey
+test\Kazakhstan\test_20866.png,Kazakhstan,Kazakhstan,0.9241,True,Kazakhstan|Ukraine|Argentina|Portugal|Malaysia
+test\Kazakhstan\train_20773.png,Kazakhstan,Kazakhstan,0.9279,True,Kazakhstan|Nepal|Portugal|India|Albania
+test\Kazakhstan\train_20780.png,Kazakhstan,Kazakhstan,0.9155,True,Kazakhstan|Lebanon|Albania|South Korea|Tanzania
+test\Kazakhstan\train_20820.png,Kazakhstan,Kazakhstan,0.9678,True,Kazakhstan|Turkey|Nepal|Argentina|Albania
+test\Kazakhstan\train_20826.png,Kazakhstan,Kazakhstan,0.9073,True,Kazakhstan|Albania|Morocco|Nepal|Uganda
+test\Kazakhstan\train_20833.png,Kazakhstan,Kazakhstan,0.9247,True,Kazakhstan|Morocco|Nepal|Albania|Peru
+test\Kazakhstan\train_20846.png,Kazakhstan,Kazakhstan,0.8685,True,Kazakhstan|Albania|Nepal|Bangladesh|Morocco
+test\Kazakhstan\train_20852.png,Kazakhstan,Kazakhstan,0.9444,True,Kazakhstan|Saudi Arabia|Finland|Portugal|Turkey
+test\Kenya\train_8766.png,Kenya,Kenya,0.9417,True,Kenya|Azerbaijan|Ukraine|Tanzania|South Korea
+test\Kenya\train_8769.png,Kenya,Kenya,0.8684,True,Kenya|Pakistan|Finland|Germany|Azerbaijan
+test\Kenya\train_8783.png,Kenya,Kenya,0.9749,True,Kenya|Cuba|Pakistan|Azerbaijan|Canada
+test\Kenya\train_8802.png,Kenya,Kenya,0.7462,True,Kenya|Serbia|Hungary|Italy|Papua New Guinea
+test\Kenya\train_8812.png,Kenya,Kenya,0.8786,True,Kenya|Azerbaijan|Norway|Uganda|Jamaica
+test\Kenya\train_8823.png,Kenya,Kenya,0.924,True,Kenya|Cuba|Canada|Serbia|Papua New Guinea
+test\Kenya\train_8826.png,Kenya,Kenya,0.9017,True,Kenya|Pakistan|Azerbaijan|Cuba|Canada
+test\Kenya\train_8832.png,Kenya,Kenya,0.9389,True,Kenya|Cuba|Serbia|Pakistan|Poland
+test\Kenya\train_8857.png,Kenya,Kenya,0.8962,True,Kenya|Ethiopia|Japan|Cuba|Canada
+test\Lebanon\test_17888.png,Lebanon,Lebanon,0.7901,True,Lebanon|Argentina|Malaysia|Greece|Pakistan
+test\Lebanon\train_17807.png,Lebanon,Lebanon,0.857,True,Lebanon|Argentina|Ukraine|Finland|United States
+test\Lebanon\train_17815.png,Lebanon,Lebanon,0.8508,True,Lebanon|Peru|Argentina|Russia|Cuba
+test\Lebanon\train_17818.png,Lebanon,Lebanon,0.8369,True,Lebanon|Argentina|Russia|Egypt|Chile
+test\Lebanon\train_17819.png,Lebanon,Lebanon,0.8267,True,Lebanon|Russia|Argentina|Chile|South Korea
+test\Lebanon\train_17831.png,Lebanon,Lebanon,0.8094,True,Lebanon|Argentina|Peru|United States|Finland
+test\Lebanon\train_17858.png,Lebanon,Lebanon,0.7797,True,Lebanon|Argentina|Russia|Peru|United States
+test\Lebanon\train_17869.png,Lebanon,Lebanon,0.9228,True,Lebanon|Russia|China|Chile|Argentina
+test\Lebanon\train_17873.png,Lebanon,Lebanon,0.8537,True,Lebanon|Argentina|Russia|Peru|Philippines
+test\Lebanon\train_17878.png,Lebanon,Lebanon,0.9223,True,Lebanon|Iraq|China|Hungary|Iran
+test\Lebanon\train_17892.png,Lebanon,Lebanon,0.9117,True,Lebanon|Iraq|Hungary|South Korea|Greece
+test\Lebanon\train_17896.png,Lebanon,Lebanon,0.8754,True,Lebanon|Italy|Qatar|Finland|China
+test\Lebanon\train_OIP.XbERPjatcIrmdWdR1S0UbwHaE0.png,Lebanon,Lebanon,0.7968,True,Lebanon|Argentina|Russia|Peru|Colombia
+test\Malaysia\test_10379.png,Malaysia,Malaysia,0.9792,True,Malaysia|Colombia|Tanzania|Australia|Chile
+test\Malaysia\test_10428.png,Malaysia,Malaysia,0.9697,True,Malaysia|United Kingdom|Ethiopia|Algeria|Pakistan
+test\Malaysia\test_10429.png,Malaysia,Malaysia,0.9227,True,Malaysia|Pakistan|Ethiopia|Serbia|Argentina
+test\Malaysia\train_10366.png,Malaysia,Malaysia,0.9759,True,Malaysia|United States|Pakistan|Ethiopia|Azerbaijan
+test\Malaysia\train_10374.png,Malaysia,Malaysia,0.962,True,Malaysia|Chile|Ethiopia|Argentina|Tanzania
+test\Malaysia\train_10388.png,Malaysia,Malaysia,0.945,True,Malaysia|Argentina|United States|Ethiopia|Portugal
+test\Malaysia\train_10390.png,Malaysia,Malaysia,0.9608,True,Malaysia|Ethiopia|Algeria|United States|Portugal
+test\Malaysia\train_10402.png,Malaysia,Malaysia,0.9632,True,Malaysia|Turkey|Chile|Pakistan|Tanzania
+test\Malaysia\train_10414.png,Malaysia,Malaysia,0.9454,True,Malaysia|Tanzania|Australia|Ethiopia|Iran
+test\Malaysia\train_10433.png,Malaysia,Malaysia,0.9515,True,Malaysia|Tanzania|Belgium|Ethiopia|United States
+test\Mexico\test_11480.png,Mexico,Mexico,0.9293,True,Mexico|Italy|Canada|Nepal|Albania
+test\Mexico\test_11502.png,Mexico,Mexico,0.9254,True,Mexico|Egypt|Saudi Arabia|South Korea|Portugal
+test\Mexico\test_11507.png,Mexico,Mexico,0.9647,True,Mexico|Egypt|Turkey|Thailand|South Korea
+test\Mexico\test_11538.png,Mexico,Mexico,0.9224,True,Mexico|Peru|Brazil|Portugal|India
+test\Mexico\train_11449.png,Mexico,Mexico,0.8544,True,Mexico|Peru|Italy|Panama|Romania
+test\Mexico\train_11452.png,Mexico,Mexico,0.9004,True,Mexico|Egypt|Austria|Poland|South Korea
+test\Mexico\train_11453.png,Mexico,Mexico,0.9809,True,Mexico|Italy|Portugal|Peru|South Korea
+test\Mexico\train_11460.png,Mexico,Mexico,0.9558,True,Mexico|Italy|Nigeria|Egypt|Albania
+test\Mexico\train_11465.png,Mexico,Mexico,0.9723,True,Mexico|South Korea|Albania|Portugal|Greece
+test\Mexico\train_11504.png,Mexico,Mexico,0.9746,True,Mexico|Portugal|Greece|Nigeria|United Kingdom
+test\Mexico\train_11536.png,Mexico,Mexico,0.9037,True,Mexico|Denmark|Egypt|Ethiopia|Azerbaijan
+test\Mexico\train_11542.png,Mexico,Mexico,0.9873,True,Mexico|Portugal|Nigeria|Egypt|Ethiopia
+test\Mongolia\test_1745.png,Mongolia,Mongolia,0.9443,True,Mongolia|Czechia|Finland|Morocco|Malaysia
+test\Mongolia\train_1687.png,Mongolia,Mongolia,0.8949,True,Mongolia|Norway|Romania|Kazakhstan|Azerbaijan
+test\Mongolia\train_1688.png,Mongolia,Mongolia,0.9582,True,Mongolia|Portugal|Malaysia|China|Czechia
+test\Mongolia\train_1689.png,Mongolia,Mongolia,0.9409,True,Mongolia|Switzerland|Finland|Kazakhstan|Philippines
+test\Mongolia\train_1701.png,Mongolia,Mongolia,0.9028,True,Mongolia|United States|Norway|Iraq|Iran
+test\Mongolia\train_1711.png,Mongolia,Mongolia,0.9255,True,Mongolia|Finland|Malaysia|France|Switzerland
+test\Mongolia\train_1714.png,Mongolia,Mongolia,0.9514,True,Mongolia|Romania|Morocco|Czechia|Sri Lanka
+test\Mongolia\train_1716.png,Mongolia,Mongolia,0.7697,True,Mongolia|Cuba|Czechia|Philippines|Serbia
+test\Mongolia\train_1747.png,Mongolia,Mongolia,0.9187,True,Mongolia|Morocco|France|Russia|Norway
+test\Mongolia\train_1754.png,Mongolia,Mongolia,0.9118,True,Mongolia|Serbia|Peru|Uganda|Mexico
+test\Mongolia\train_1755.png,Mongolia,Mongolia,0.9459,True,Mongolia|Morocco|Serbia|Norway|South Korea
+test\Mongolia\train_1769.png,Mongolia,Mongolia,0.945,True,Mongolia|South Korea|Romania|Panama|Finland
+test\Mongolia\train_1775.png,Mongolia,Mongolia,0.9321,True,Mongolia|Czechia|Switzerland|Panama|Philippines
+test\Morocco\test_8478.png,Morocco,Morocco,0.9008,True,Morocco|Israel|Peru|Lebanon|Iran
+test\Morocco\train_8477.png,Morocco,Morocco,0.9428,True,Morocco|Albania|Indonesia|Israel|Turkey
+test\Morocco\train_8479.png,Morocco,Morocco,0.9176,True,Morocco|Israel|Peru|Indonesia|Jamaica
+test\Morocco\train_8487.png,Morocco,Morocco,0.9867,True,Morocco|Iraq|United Kingdom|Argentina|Peru
+test\Morocco\train_8503.png,Morocco,Morocco,0.9306,True,Morocco|Argentina|Iraq|Lebanon|Kazakhstan
+test\Morocco\train_8505.png,Morocco,Morocco,0.9266,True,Morocco|Jamaica|Israel|Peru|Australia
+test\Morocco\train_8513.png,Morocco,Morocco,0.9612,True,Morocco|Albania|Peru|Iraq|Russia
+test\Morocco\train_8522.png,Morocco,Morocco,0.8051,True,Morocco|Iraq|Jamaica|Saudi Arabia|Ethiopia
+test\Morocco\train_8533.png,Morocco,Morocco,0.9644,True,Morocco|Israel|Indonesia|Peru|Albania
+test\Morocco\train_8539.png,Morocco,Morocco,0.5997,True,Morocco|Argentina|United Kingdom|Panama|Cuba
+test\Nepal\test_22863.png,Nepal,Nepal,0.8361,True,Nepal|Switzerland|Morocco|Cuba|Uganda
+test\Nepal\test_22877.png,Nepal,Nepal,0.767,True,Nepal|Austria|Qatar|Cuba|Japan
+test\Nepal\test_22882.png,Nepal,Nepal,0.7266,True,Nepal|Philippines|Tanzania|Finland|Portugal
+test\Nepal\test_22928.png,Nepal,Nepal,0.8613,True,Nepal|Israel|United Kingdom|Qatar|Sri Lanka
+test\Nepal\train_22832.png,Nepal,Nepal,0.8416,True,Nepal|Finland|Turkey|Cuba|Israel
+test\Nepal\train_22839.png,Nepal,Nepal,0.8479,True,Nepal|Cuba|United Kingdom|Pakistan|Georgia
+test\Nepal\train_22844.png,Nepal,Nepal,0.946,True,Nepal|Cuba|Turkey|Spain|Peru
+test\Nepal\train_22869.png,Nepal,Nepal,0.8768,True,Nepal|Ethiopia|Israel|Jamaica|Panama
+test\Nepal\train_22872.png,Nepal,Nepal,0.8538,True,Nepal|Finland|Israel|Uganda|United Kingdom
+test\Nepal\train_22873.png,Nepal,Nepal,0.703,True,Nepal|Morocco|Czechia|Switzerland|Bangladesh
+test\Nepal\train_22890.png,Nepal,Nepal,0.7899,True,Nepal|Cuba|Georgia|Finland|Sri Lanka
+test\Nepal\train_22900.png,Nepal,Nepal,0.8898,True,Nepal|Turkey|Algeria|Japan|Qatar
+test\Nepal\train_22926.png,Nepal,Nepal,0.9674,True,Nepal|Cuba|Turkey|Peru|Qatar
+test\Netherlands\test_22091.png,Netherlands,Netherlands,0.9099,True,Netherlands|Indonesia|Israel|Cuba|Greece
+test\Netherlands\test_22107.png,Netherlands,Netherlands,0.8843,True,Netherlands|Croatia|South Africa|India|Panama
+test\Netherlands\train_22096.png,Netherlands,Netherlands,0.9744,True,Netherlands|Cuba|Thailand|Russia|France
+test\Netherlands\train_22113.png,Netherlands,Netherlands,0.931,True,Netherlands|Indonesia|Croatia|Panama|Cuba
+test\Netherlands\train_22117.png,Netherlands,Netherlands,0.922,True,Netherlands|France|Russia|Egypt|Panama
+test\Netherlands\train_22118.png,Netherlands,Netherlands,0.9119,True,Netherlands|Russia|Finland|France|Tanzania
+test\Netherlands\train_22147.png,Netherlands,Netherlands,0.946,True,Netherlands|Croatia|Cuba|Russia|Panama
+test\Nigeria\test_5041.png,Nigeria,Nigeria,0.9112,True,Nigeria|Pakistan|Italy|Hungary|Peru
+test\Nigeria\train_4979.png,Nigeria,Nigeria,0.9219,True,Nigeria|Peru|Argentina|Israel|Serbia
+test\Nigeria\train_4985.png,Nigeria,Nigeria,0.9155,True,Nigeria|Finland|Iran|Peru|Israel
+test\Nigeria\train_4999.png,Nigeria,Nigeria,0.9113,True,Nigeria|Greece|Israel|Serbia|Peru
+test\Nigeria\train_5017.png,Nigeria,Nigeria,0.9624,True,Nigeria|Italy|Hungary|Peru|Ukraine
+test\Nigeria\train_5046.png,Nigeria,Nigeria,0.9448,True,Nigeria|Italy|Saudi Arabia|Jamaica|Serbia
+test\Nigeria\train_5068.png,Nigeria,Nigeria,0.892,True,Nigeria|Argentina|Peru|Italy|Hungary
+test\Nigeria\train_5070.png,Nigeria,Nigeria,0.9616,True,Nigeria|Hungary|Italy|Peru|Greece
+test\Nigeria\train_5076.png,Nigeria,Nigeria,0.8697,True,Nigeria|Finland|Pakistan|Jamaica|Bangladesh
+test\Norway\train_16706.png,Norway,Norway,0.975,True,Norway|Morocco|Colombia|Chile|Azerbaijan
+test\Norway\train_16717.png,Norway,Norway,0.9746,True,Norway|Azerbaijan|Colombia|Netherlands|South Korea
+test\Norway\train_16720.png,Norway,Norway,0.9026,True,Norway|Finland|Colombia|Sweden|Netherlands
+test\Norway\train_16724.png,Norway,Norway,0.9548,True,Norway|Colombia|Sweden|United Kingdom|Finland
+test\Norway\train_16730.png,Norway,Norway,0.9288,True,Norway|South Korea|Japan|Bangladesh|Netherlands
+test\Norway\train_16731.png,Norway,Norway,0.7542,True,Norway|Greece|Netherlands|Ethiopia|Malaysia
+test\Norway\train_16739.png,Norway,Norway,0.9342,True,Norway|Japan|South Korea|France|Brazil
+test\Norway\train_16769.png,Norway,Norway,0.9225,True,Norway|Colombia|France|Japan|Albania
+test\Norway\train_16800.png,Norway,Norway,0.9031,True,Norway|Romania|Japan|South Korea|France
+test\Pakistan\test_103.png,Pakistan,Pakistan,0.8288,True,Pakistan|Malaysia|United Kingdom|Poland|Turkey
+test\Pakistan\test_110.png,Pakistan,Pakistan,0.7828,True,Pakistan|Malaysia|United Kingdom|Turkey|Austria
+test\Pakistan\test_151.png,Pakistan,Pakistan,0.7643,True,Pakistan|United Kingdom|United States|Malaysia|Georgia
+test\Pakistan\test_173.png,Pakistan,Pakistan,0.8435,True,Pakistan|Malaysia|Turkey|Papua New Guinea|United Kingdom
+test\Pakistan\train_100.png,Pakistan,Pakistan,0.7753,True,Pakistan|United Kingdom|Poland|Malaysia|Turkey
+test\Pakistan\train_104.png,Pakistan,Pakistan,0.8591,True,Pakistan|Malaysia|Turkey|United Kingdom|United States
+test\Pakistan\train_124.png,Pakistan,Greece,0.3514,False,Greece|Ukraine|Israel|Pakistan|Saudi Arabia
+test\Pakistan\train_137.png,Pakistan,Pakistan,0.7738,True,Pakistan|United Kingdom|Georgia|Papua New Guinea|Panama
+test\Pakistan\train_169.png,Pakistan,Pakistan,0.8232,True,Pakistan|United Kingdom|Malaysia|Georgia|Turkey
+test\Pakistan\train_180.png,Pakistan,Pakistan,0.751,True,Pakistan|Malaysia|United Kingdom|United States|Georgia
+test\Pakistan\train_182.png,Pakistan,Pakistan,0.7873,True,Pakistan|Malaysia|United Kingdom|Turkey|Thailand
+test\Panama\test_1588.png,Panama,Panama,0.9438,True,Panama|Georgia|Iraq|Finland|Algeria
+test\Panama\test_1593.png,Panama,Panama,0.5471,True,Panama|Canada|Georgia|Chile|Australia
+test\Panama\train_1584.png,Panama,Panama,0.92,True,Panama|Morocco|Georgia|Netherlands|Israel
+test\Panama\train_1605.png,Panama,Panama,0.872,True,Panama|Ghana|Vietnam|Georgia|Algeria
+test\Panama\train_1608.png,Panama,Panama,0.8545,True,Panama|Ghana|Georgia|Morocco|Vietnam
+test\Panama\train_1648.png,Panama,Panama,0.9631,True,Panama|Georgia|Algeria|Israel|Ghana
+test\Panama\train_1668.png,Panama,Panama,0.7962,True,Panama|Vietnam|Morocco|Georgia|Ghana
+test\Panama\train_1679.png,Panama,Panama,0.9242,True,Panama|Malaysia|Australia|Nepal|Switzerland
+test\Papua New Guinea\test_10666.png,Papua New Guinea,Papua New Guinea,0.9066,True,Papua New Guinea|Philippines|Japan|Czechia|Pakistan
+test\Papua New Guinea\train_10647.png,Papua New Guinea,Papua New Guinea,0.8908,True,Papua New Guinea|Belgium|China|Vietnam|Cuba
+test\Papua New Guinea\train_10651.png,Papua New Guinea,Papua New Guinea,0.937,True,Papua New Guinea|Azerbaijan|Mexico|Albania|United States
+test\Papua New Guinea\train_10654.png,Papua New Guinea,Papua New Guinea,0.9419,True,Papua New Guinea|Belgium|Azerbaijan|Tanzania|Philippines
+test\Papua New Guinea\train_10662.png,Papua New Guinea,Papua New Guinea,0.9357,True,Papua New Guinea|Japan|Pakistan|South Korea|Turkey
+test\Papua New Guinea\train_10680.png,Papua New Guinea,Papua New Guinea,0.9895,True,Papua New Guinea|Nepal|China|Belgium|Philippines
+test\Papua New Guinea\train_10688.png,Papua New Guinea,Papua New Guinea,0.8921,True,Papua New Guinea|Tanzania|United States|Azerbaijan|Philippines
+test\Papua New Guinea\train_10702.png,Papua New Guinea,Papua New Guinea,0.8906,True,Papua New Guinea|Pakistan|United States|Nigeria|Mexico
+test\Papua New Guinea\train_10721.png,Papua New Guinea,Papua New Guinea,0.8712,True,Papua New Guinea|Croatia|Pakistan|Mexico|Tanzania
+test\Papua New Guinea\train_10729.png,Papua New Guinea,Papua New Guinea,0.9293,True,Papua New Guinea|Azerbaijan|Mexico|Pakistan|Turkey
+test\Papua New Guinea\train_10739.png,Papua New Guinea,Papua New Guinea,0.9112,True,Papua New Guinea|Azerbaijan|Croatia|Pakistan|Uganda
+test\Papua New Guinea\train_10740.png,Papua New Guinea,Papua New Guinea,0.9083,True,Papua New Guinea|United States|Jamaica|Iraq|Belgium
+test\Peru\test_6577.png,Peru,Peru,0.9859,True,Peru|Portugal|Mexico|Serbia|Denmark
+test\Peru\train_6573.png,Peru,Peru,0.9724,True,Peru|Nigeria|Spain|Sri Lanka|Canada
+test\Peru\train_6581.png,Peru,Peru,0.9364,True,Peru|Nigeria|Serbia|Morocco|Mexico
+test\Peru\train_6588.png,Peru,Peru,0.933,True,Peru|Mexico|Nigeria|Israel|Italy
+test\Peru\train_6593.png,Peru,Peru,0.9582,True,Peru|Nigeria|Serbia|Morocco|Israel
+test\Peru\train_6633.png,Peru,Peru,0.8769,True,Peru|Italy|Nigeria|Mexico|Indonesia
+test\Peru\train_6637.png,Peru,Peru,0.5105,True,Peru|Mexico|Portugal|Canada|Austria
+test\Philippines\test_9169.png,Philippines,Philippines,0.8847,True,Philippines|Nepal|Papua New Guinea|Jamaica|Cuba
+test\Philippines\test_9171.png,Philippines,Philippines,0.9473,True,Philippines|United States|Peru|Japan|Argentina
+test\Philippines\train_9178.png,Philippines,Philippines,0.9731,True,Philippines|United States|Peru|Lebanon|Pakistan
+test\Philippines\train_9179.png,Philippines,Philippines,0.946,True,Philippines|Papua New Guinea|United States|Nepal|Jamaica
+test\Philippines\train_9185.png,Philippines,Philippines,0.8334,True,Philippines|Cuba|Czechia|Lebanon|Papua New Guinea
+test\Philippines\train_9190.png,Philippines,Philippines,0.9504,True,Philippines|Ukraine|Egypt|Ethiopia|Belgium
+test\Philippines\train_9192.png,Philippines,Philippines,0.8592,True,Philippines|Czechia|Peru|Jamaica|Papua New Guinea
+test\Philippines\train_9197.png,Philippines,Philippines,0.9185,True,Philippines|Czechia|Nepal|Papua New Guinea|Cuba
+test\Philippines\train_9207.png,Philippines,Philippines,0.8753,True,Philippines|Czechia|Cuba|Mongolia|Papua New Guinea
+test\Philippines\train_9212.png,Philippines,Philippines,0.9289,True,Philippines|United States|Papua New Guinea|Nepal|Lebanon
+test\Philippines\train_9218.png,Philippines,Philippines,0.9325,True,Philippines|Czechia|Egypt|Peru|Iraq
+test\Philippines\train_9260.png,Philippines,Philippines,0.9642,True,Philippines|Cuba|Azerbaijan|Thailand|Papua New Guinea
+test\Poland\test_285.png,Poland,Poland,0.9685,True,Poland|Serbia|Argentina|Uganda|Austria
+test\Poland\train_206.png,Poland,Poland,0.9685,True,Poland|Austria|Chile|Czechia|Egypt
+test\Poland\train_209.png,Poland,Poland,0.9646,True,Poland|Serbia|Uganda|Switzerland|Chile
+test\Poland\train_238.png,Poland,Poland,0.9255,True,Poland|Indonesia|Austria|Czechia|Morocco
+test\Poland\train_246.png,Poland,Poland,0.9607,True,Poland|Chile|Austria|Russia|Czechia
+test\Poland\train_279.png,Poland,Poland,0.7943,True,Poland|Indonesia|Austria|Czechia|Turkey
+test\Poland\train_282.png,Poland,Poland,0.9812,True,Poland|Serbia|Chile|Austria|Uganda
+test\Poland\train_286.png,Poland,Poland,0.9575,True,Poland|Austria|Chile|Egypt|Czechia
+test\Poland\train_289.png,Poland,Poland,0.9453,True,Poland|Egypt|Chile|Austria|Czechia
+test\Portugal\test_20476.png,Portugal,Portugal,0.9292,True,Portugal|India|Greece|Croatia|Indonesia
+test\Portugal\test_20489.png,Portugal,Portugal,0.9677,True,Portugal|India|Indonesia|Qatar|Nigeria
+test\Portugal\test_20537.png,Portugal,Portugal,0.9653,True,Portugal|Hungary|India|Uganda|Morocco
+test\Portugal\train_20482.png,Portugal,Portugal,0.9539,True,Portugal|India|Hungary|Indonesia|Uganda
+test\Portugal\train_20498.png,Portugal,Portugal,0.9465,True,Portugal|Uganda|India|Qatar|Russia
+test\Portugal\train_20514.png,Portugal,Portugal,0.9565,True,Portugal|India|Greece|Russia|Finland
+test\Portugal\train_20518.png,Portugal,Portugal,0.962,True,Portugal|Greece|Indonesia|Hungary|Croatia
+test\Portugal\train_20523.png,Portugal,Portugal,0.9613,True,Portugal|Qatar|Poland|Indonesia|Finland
+test\Portugal\train_20524.png,Portugal,Portugal,0.9798,True,Portugal|India|Hungary|Uganda|Indonesia
+test\Portugal\train_20541.png,Portugal,Portugal,0.9336,True,Portugal|Philippines|Uganda|South Africa|Ethiopia
+test\Portugal\train_20566.png,Portugal,Portugal,0.9597,True,Portugal|India|Uganda|Peru|Indonesia
+test\Qatar\test_17338.png,Qatar,Qatar,0.9483,True,Qatar|Greece|Albania|Italy|Nigeria
+test\Qatar\train_17306.png,Qatar,Qatar,0.9522,True,Qatar|Greece|Albania|Nepal|Switzerland
+test\Qatar\train_17312.png,Qatar,Qatar,0.9385,True,Qatar|Argentina|Greece|Albania|Iran
+test\Qatar\train_17316.png,Qatar,Qatar,0.949,True,Qatar|Argentina|Albania|Greece|Malaysia
+test\Qatar\train_17318.png,Qatar,Qatar,0.9304,True,Qatar|Nepal|Albania|Greece|Italy
+test\Qatar\train_17324.png,Qatar,Qatar,0.9695,True,Qatar|Argentina|Greece|Albania|Italy
+test\Qatar\train_17350.png,Qatar,Qatar,0.8546,True,Qatar|Argentina|Japan|Nepal|United Kingdom
+test\Qatar\train_17380.png,Qatar,Qatar,0.9777,True,Qatar|Greece|Israel|Nepal|Finland
+test\Qatar\train_17393.png,Qatar,Qatar,0.9497,True,Qatar|Greece|Saudi Arabia|Italy|Belgium
+test\Qatar\train_17402.png,Qatar,Qatar,0.9176,True,Qatar|Vietnam|Nepal|Indonesia|Argentina
+test\Romania\test_19981.png,Romania,Romania,0.8947,True,Romania|Belgium|France|Ukraine|Colombia
+test\Romania\test_20013.png,Romania,Romania,0.7926,True,Romania|Belgium|Ethiopia|Ukraine|France
+test\Romania\test_20019.png,Romania,Romania,0.8144,True,Romania|Belgium|France|Vietnam|Ethiopia
+test\Romania\test_20044.png,Romania,Romania,0.9304,True,Romania|France|Ukraine|Colombia|Ethiopia
+test\Romania\train_20001.png,Romania,Romania,0.9041,True,Romania|France|Ukraine|Czechia|Belgium
+test\Romania\train_20007.png,Romania,Romania,0.8809,True,Romania|France|Azerbaijan|Ukraine|Ethiopia
+test\Romania\train_20008.png,Romania,Romania,0.8701,True,Romania|France|Ukraine|Belgium|Colombia
+test\Romania\train_20022.png,Romania,Romania,0.8568,True,Romania|Belgium|Italy|France|Philippines
+test\Romania\train_20050.png,Romania,Romania,0.7477,True,Romania|France|United Kingdom|Panama|Kazakhstan
+test\Russia\test_22220.png,Russia,Russia,0.9855,True,Russia|Poland|Chile|Czechia|Colombia
+test\Russia\test_22249.png,Russia,Russia,0.945,True,Russia|Azerbaijan|Chile|Morocco|Colombia
+test\Russia\train_22187.png,Russia,Russia,0.9639,True,Russia|Colombia|Azerbaijan|Thailand|Czechia
+test\Russia\train_22197.png,Russia,Russia,0.97,True,Russia|Colombia|Argentina|Serbia|Albania
+test\Russia\train_22231.png,Russia,Russia,0.9159,True,Russia|Colombia|Czechia|Thailand|Netherlands
+test\Russia\train_22234.png,Russia,Russia,0.2036,True,Russia|Switzerland|Poland|Azerbaijan|Iran
+test\Russia\train_22255.png,Russia,Russia,0.8583,True,Russia|Philippines|Thailand|Australia|Colombia
+test\Russia\train_22260.png,Russia,Russia,0.9441,True,Russia|Colombia|Thailand|Morocco|France
+test\Russia\train_22261.png,Russia,Russia,0.7346,True,Russia|Colombia|Azerbaijan|Thailand|Chile
+test\Saudi Arabia\test_13555.png,Saudi Arabia,Saudi Arabia,0.8992,True,Saudi Arabia|Hungary|Sri Lanka|Pakistan|Azerbaijan
+test\Saudi Arabia\test_13557.png,Saudi Arabia,Saudi Arabia,0.9394,True,Saudi Arabia|United States|Iran|Azerbaijan|India
+test\Saudi Arabia\test_13591.png,Saudi Arabia,Saudi Arabia,0.952,True,Saudi Arabia|Jamaica|United States|Brazil|Serbia
+test\Saudi Arabia\train_13530.png,Saudi Arabia,Saudi Arabia,0.9361,True,Saudi Arabia|Switzerland|Denmark|Russia|Iraq
+test\Saudi Arabia\train_13532.png,Saudi Arabia,Saudi Arabia,0.9289,True,Saudi Arabia|Iran|Ukraine|Morocco|Nigeria
+test\Saudi Arabia\train_13533.png,Saudi Arabia,Saudi Arabia,0.9655,True,Saudi Arabia|Spain|Pakistan|Switzerland|Hungary
+test\Saudi Arabia\train_13560.png,Saudi Arabia,Saudi Arabia,0.9505,True,Saudi Arabia|United States|Mexico|Pakistan|Poland
+test\Saudi Arabia\train_13562.png,Saudi Arabia,Saudi Arabia,0.9664,True,Saudi Arabia|United States|Switzerland|Mexico|Jamaica
+test\Saudi Arabia\train_13566.png,Saudi Arabia,Saudi Arabia,0.9381,True,Saudi Arabia|Papua New Guinea|Pakistan|France|Jamaica
+test\Saudi Arabia\train_13575.png,Saudi Arabia,Saudi Arabia,0.9723,True,Saudi Arabia|South Africa|France|Jamaica|Switzerland
+test\Saudi Arabia\train_13598.png,Saudi Arabia,Saudi Arabia,0.9731,True,Saudi Arabia|Morocco|Italy|France|Kazakhstan
+test\Saudi Arabia\train_13599.png,Saudi Arabia,Saudi Arabia,0.9633,True,Saudi Arabia|Jamaica|Switzerland|Czechia|France
+test\Serbia\test_1908.png,Serbia,Serbia,0.8284,True,Serbia|Uganda|Qatar|Algeria|Nepal
+test\Serbia\test_1923.png,Serbia,Serbia,0.9872,True,Serbia|Croatia|Algeria|China|Netherlands
+test\Serbia\test_1977.png,Serbia,Serbia,0.866,True,Serbia|Mongolia|Finland|Croatia|Uganda
+test\Serbia\test_1978.png,Serbia,Serbia,0.9385,True,Serbia|Azerbaijan|Ukraine|Saudi Arabia|Panama
+test\Serbia\train_1897.png,Serbia,Serbia,0.948,True,Serbia|Ukraine|Azerbaijan|Panama|Finland
+test\Serbia\train_1914.png,Serbia,Serbia,0.9718,True,Serbia|South Africa|Morocco|Portugal|Czechia
+test\Serbia\train_1931.png,Serbia,Serbia,0.9308,True,Serbia|Nepal|Ethiopia|Egypt|Kenya
+test\Serbia\train_1949.png,Serbia,Serbia,0.9002,True,Serbia|Portugal|Morocco|Croatia|Finland
+test\Serbia\train_1971.png,Serbia,Serbia,0.8495,True,Serbia|Azerbaijan|Saudi Arabia|Uganda|Kenya
+test\Serbia\train_1973.png,Serbia,Serbia,0.9219,True,Serbia|Nepal|Morocco|Qatar|Uganda
+test\South Africa\test_9802.png,South Africa,South Africa,0.9426,True,South Africa|Hungary|Ethiopia|Algeria|Italy
+test\South Africa\test_9815.png,South Africa,South Africa,0.9418,True,South Africa|Thailand|Iraq|Pakistan|Mexico
+test\South Africa\test_9848.png,South Africa,South Africa,0.8688,True,South Africa|Czechia|Norway|United Kingdom|Jamaica
+test\South Africa\test_9862.png,South Africa,South Africa,0.9491,True,South Africa|Norway|Jamaica|Sri Lanka|Ghana
+test\South Africa\train_9772.png,South Africa,South Africa,0.9418,True,South Africa|Czechia|Portugal|Norway|Jamaica
+test\South Africa\train_9809.png,South Africa,South Africa,0.9311,True,South Africa|Portugal|Czechia|Denmark|Canada
+test\South Africa\train_9819.png,South Africa,South Africa,0.8105,True,South Africa|Portugal|Saudi Arabia|Czechia|Brazil
+test\South Africa\train_9827.png,South Africa,South Africa,0.9561,True,South Africa|Jamaica|Portugal|United Kingdom|Croatia
+test\South Africa\train_9834.png,South Africa,South Africa,0.9342,True,South Africa|Czechia|United Kingdom|Portugal|Norway
+test\South Korea\test_1399.png,South Korea,South Korea,0.8257,True,South Korea|Malaysia|Brazil|Indonesia|Ethiopia
+test\South Korea\test_1464.png,South Korea,South Korea,0.9037,True,South Korea|Brazil|Malaysia|Croatia|Japan
+test\South Korea\train_1383.png,South Korea,South Korea,0.8825,True,South Korea|Croatia|India|Belgium|Portugal
+test\South Korea\train_1410.png,South Korea,South Korea,0.8848,True,South Korea|Malaysia|Vietnam|Croatia|Iraq
+test\South Korea\train_1411.png,South Korea,South Korea,0.9541,True,South Korea|Iran|Greece|Colombia|Malaysia
+test\South Korea\train_1414.png,South Korea,South Korea,0.9158,True,South Korea|Indonesia|Switzerland|Belgium|Hungary
+test\South Korea\train_1437.png,South Korea,South Korea,0.7949,True,South Korea|Brazil|Netherlands|South Africa|Japan
+test\South Korea\train_1446.png,South Korea,South Korea,0.9712,True,South Korea|Belgium|Malaysia|India|Vietnam
+test\South Korea\train_1449.png,South Korea,South Korea,0.9416,True,South Korea|Croatia|Jamaica|United Kingdom|Sweden
+test\South Korea\train_1479.png,South Korea,South Korea,0.8055,True,South Korea|Qatar|United Kingdom|Vietnam|Kenya
+test\Spain\test_10472.png,Spain,Spain,0.9001,True,Spain|Ukraine|Israel|Portugal|Saudi Arabia
+test\Spain\train_10468.png,Spain,Spain,0.9209,True,Spain|Ghana|Ethiopia|Sri Lanka|Portugal
+test\Spain\train_10470.png,Spain,Spain,0.9874,True,Spain|Papua New Guinea|Philippines|India|Poland
+test\Spain\train_10476.png,Spain,Spain,0.9182,True,Spain|Romania|Ukraine|Portugal|Poland
+test\Spain\train_10477.png,Spain,Spain,0.9173,True,Spain|Poland|Austria|Saudi Arabia|Uganda
+test\Spain\train_10505.png,Spain,Spain,0.8718,True,Spain|Sri Lanka|Saudi Arabia|Portugal|Ethiopia
+test\Spain\train_10523.png,Spain,Spain,0.4193,True,Spain|Germany|Austria|Colombia|Ukraine
+test\Spain\train_10526.png,Spain,Spain,0.934,True,Spain|Israel|Ukraine|Colombia|Portugal
+test\Spain\train_10534.png,Spain,Spain,0.7097,True,Spain|Portugal|Uganda|Poland|Ukraine
+test\Spain\train_10535.png,Spain,Spain,0.897,True,Spain|Romania|Uganda|Austria|Ghana
+test\Spain\train_10539.png,Spain,Spain,0.2007,True,Spain|Nepal|Papua New Guinea|Switzerland|Sri Lanka
+test\Spain\train_10540.png,Spain,Spain,0.3456,True,Spain|Argentina|Romania|Ukraine|Germany
+test\Sri Lanka\test_6474.png,Sri Lanka,Sri Lanka,0.7852,True,Sri Lanka|Saudi Arabia|Nigeria|Albania|Russia
+test\Sri Lanka\train_6476.png,Sri Lanka,Sri Lanka,0.9687,True,Sri Lanka|Saudi Arabia|Turkey|Greece|Lebanon
+test\Sri Lanka\train_6489.png,Sri Lanka,Sri Lanka,0.9817,True,Sri Lanka|Saudi Arabia|Mongolia|Lebanon|Spain
+test\Sri Lanka\train_6494.png,Sri Lanka,Sri Lanka,0.9327,True,Sri Lanka|Saudi Arabia|Greece|Turkey|Kazakhstan
+test\Sri Lanka\train_6514.png,Sri Lanka,Sri Lanka,0.943,True,Sri Lanka|Saudi Arabia|Mexico|Peru|United States
+test\Sri Lanka\train_6516.png,Sri Lanka,Sri Lanka,0.922,True,Sri Lanka|Saudi Arabia|Albania|Lebanon|Canada
+test\Sri Lanka\train_6523.png,Sri Lanka,Sri Lanka,0.9758,True,Sri Lanka|Saudi Arabia|Tanzania|Russia|Chile
+test\Sri Lanka\train_6524.png,Sri Lanka,Sri Lanka,0.9823,True,Sri Lanka|Chile|Saudi Arabia|Russia|Mongolia
+test\Sri Lanka\train_6547.png,Sri Lanka,Sri Lanka,0.8292,True,Sri Lanka|Saudi Arabia|Mongolia|Albania|Brazil
+test\Sri Lanka\train_6550.png,Sri Lanka,Sri Lanka,0.9481,True,Sri Lanka|Mongolia|Saudi Arabia|Romania|Ireland
+test\Sri Lanka\train_6555.png,Sri Lanka,Sri Lanka,0.9441,True,Sri Lanka|Saudi Arabia|South Africa|Brazil|Mongolia
+test\Sweden\test_11715.png,Sweden,Sweden,0.8763,True,Sweden|Tanzania|Denmark|Greece|Pakistan
+test\Sweden\test_11716.png,Sweden,Sweden,0.8307,True,Sweden|Finland|Switzerland|Pakistan|Ethiopia
+test\Sweden\train_11660.png,Sweden,Sweden,0.9048,True,Sweden|Tanzania|Brazil|Greece|Ukraine
+test\Sweden\train_11664.png,Sweden,Sweden,0.9421,True,Sweden|Jamaica|Ukraine|Egypt|Romania
+test\Sweden\train_11665.png,Sweden,Sweden,0.9249,True,Sweden|Tanzania|Finland|Denmark|Ukraine
+test\Sweden\train_11669.png,Sweden,Sweden,0.9462,True,Sweden|Jamaica|Denmark|Uganda|Romania
+test\Sweden\train_11673.png,Sweden,Sweden,0.9441,True,Sweden|Jamaica|Vietnam|Ethiopia|Egypt
+test\Sweden\train_11674.png,Sweden,Sweden,0.8281,True,Sweden|Greece|Belgium|Ukraine|South Korea
+test\Sweden\train_11710.png,Sweden,Sweden,0.9388,True,Sweden|Denmark|Finland|Norway|Romania
+test\Sweden\train_11732.png,Sweden,Sweden,0.8654,True,Sweden|Greece|Ukraine|South Korea|Brazil
+test\Switzerland\test_9582.png,Switzerland,Switzerland,0.4192,True,Switzerland|Denmark|Turkey|Italy|Romania
+test\Switzerland\test_9633.png,Switzerland,Switzerland,0.8962,True,Switzerland|Indonesia|Denmark|Georgia|Norway
+test\Switzerland\train_9568.png,Switzerland,Switzerland,0.8744,True,Switzerland|Vietnam|Turkey|Ireland|India
+test\Switzerland\train_9584.png,Switzerland,Switzerland,0.8656,True,Switzerland|Turkey|Vietnam|Algeria|Indonesia
+test\Switzerland\train_9585.png,Switzerland,Switzerland,0.8025,True,Switzerland|Turkey|Morocco|Vietnam|Georgia
+test\Switzerland\train_9597.png,Switzerland,Switzerland,0.943,True,Switzerland|Turkey|Vietnam|Ethiopia|Georgia
+test\Switzerland\train_9607.png,Switzerland,Switzerland,0.9436,True,Switzerland|Turkey|Vietnam|Australia|Kazakhstan
+test\Switzerland\train_9620.png,Switzerland,Switzerland,0.9608,True,Switzerland|Ireland|Vietnam|France|Mongolia
+test\Switzerland\train_9628.png,Switzerland,Switzerland,0.9662,True,Switzerland|Ethiopia|Indonesia|Mongolia|Turkey
+test\Switzerland\train_9640.png,Switzerland,Switzerland,0.9731,True,Switzerland|Turkey|Vietnam|Mongolia|Chile
+test\Switzerland\train_9650.png,Switzerland,Switzerland,0.756,True,Switzerland|Turkey|Chile|South Korea|Peru
+test\Tanzania\test_7826.png,Tanzania,Tanzania,0.9237,True,Tanzania|Nigeria|Netherlands|Qatar|Malaysia
+test\Tanzania\train_7765.png,Tanzania,Tanzania,0.8753,True,Tanzania|Morocco|Turkey|Albania|Ireland
+test\Tanzania\train_7777.png,Tanzania,Tanzania,0.8421,True,Tanzania|Morocco|Turkey|Nigeria|Ireland
+test\Tanzania\train_7797.png,Tanzania,Tanzania,0.8232,True,Tanzania|Morocco|Turkey|Pakistan|Nigeria
+test\Tanzania\train_7817.png,Tanzania,Tanzania,0.87,True,Tanzania|Morocco|Turkey|Nepal|Indonesia
+test\Tanzania\train_7818.png,Tanzania,Tanzania,0.5951,True,Tanzania|Morocco|Nigeria|Papua New Guinea|Turkey
+test\Tanzania\train_7838.png,Tanzania,Tanzania,0.6796,True,Tanzania|Colombia|Nepal|Cuba|Belgium
+test\Tanzania\train_7844.png,Tanzania,Tanzania,0.8225,True,Tanzania|Morocco|Nigeria|Indonesia|Mongolia
+test\Tanzania\train_7863.png,Tanzania,Tanzania,0.8276,True,Tanzania|Israel|Sri Lanka|Netherlands|Ireland
+test\Thailand\test_4003.png,Thailand,Thailand,0.8894,True,Thailand|Russia|Brazil|South Africa|Argentina
+test\Thailand\train_3980.png,Thailand,Thailand,0.7897,True,Thailand|Netherlands|Austria|Russia|Norway
+test\Thailand\train_3996.png,Thailand,Thailand,0.9114,True,Thailand|South Africa|Philippines|Serbia|Russia
+test\Thailand\train_3997.png,Thailand,Thailand,0.9084,True,Thailand|Russia|Netherlands|France|Azerbaijan
+test\Thailand\train_4021.png,Thailand,Thailand,0.9614,True,Thailand|Netherlands|South Africa|Russia|Cuba
+test\Thailand\train_4036.png,Thailand,Thailand,0.9544,True,Thailand|Russia|Netherlands|Serbia|Germany
+test\Thailand\train_4067.png,Thailand,Denmark,0.2967,False,Denmark|Sweden|United Kingdom|Austria|Hungary
+test\Thailand\train_4077.png,Thailand,Thailand,0.89,True,Thailand|Austria|Netherlands|Russia|South Africa
+test\Turkey\train_22633.png,Turkey,Turkey,0.9379,True,Turkey|Azerbaijan|Germany|Indonesia|Czechia
+test\Turkey\train_22636.png,Turkey,Turkey,0.9142,True,Turkey|Azerbaijan|Serbia|Pakistan|Switzerland
+test\Turkey\train_22637.png,Turkey,Turkey,0.9051,True,Turkey|Azerbaijan|Canada|Switzerland|Japan
+test\Turkey\train_22647.png,Turkey,Turkey,0.9775,True,Turkey|Azerbaijan|Algeria|Pakistan|Cuba
+test\Turkey\train_22651.png,Turkey,Turkey,0.8383,True,Turkey|Denmark|Switzerland|Kenya|Austria
+test\Turkey\train_22652.png,Turkey,Turkey,0.9233,True,Turkey|Pakistan|Israel|Azerbaijan|Cuba
+test\Turkey\train_22658.png,Turkey,Turkey,0.9653,True,Turkey|Pakistan|Azerbaijan|Malaysia|Tanzania
+test\Turkey\train_22673.png,Turkey,Turkey,0.9542,True,Turkey|Cuba|Pakistan|Israel|Azerbaijan
+test\Turkey\train_22680.png,Turkey,Turkey,0.9431,True,Turkey|Pakistan|Azerbaijan|Malaysia|Serbia
+test\Turkey\train_22685.png,Turkey,Turkey,0.8853,True,Turkey|Azerbaijan|Switzerland|Denmark|Sweden
+test\Turkey\train_22723.png,Turkey,Turkey,0.9812,True,Turkey|Azerbaijan|Denmark|Japan|Pakistan
+test\Uganda\test_19037.png,Uganda,Uganda,0.9284,True,Uganda|Tanzania|Morocco|Poland|Qatar
+test\Uganda\test_19039.png,Uganda,Uganda,0.9241,True,Uganda|India|Pakistan|Brazil|Portugal
+test\Uganda\test_19045.png,Uganda,Uganda,0.8299,True,Uganda|Serbia|Germany|Iran|Iraq
+test\Uganda\train_19008.png,Uganda,Uganda,0.9429,True,Uganda|Tanzania|Philippines|Poland|Czechia
+test\Uganda\train_19011.png,Uganda,Uganda,0.9349,True,Uganda|Tanzania|Kenya|Thailand|Germany
+test\Uganda\train_19013.png,Uganda,Uganda,0.9119,True,Uganda|Tanzania|Peru|Qatar|Kenya
+test\Uganda\train_19021.png,Uganda,Uganda,0.8716,True,Uganda|Germany|Belgium|Iraq|Kenya
+test\Uganda\train_19022.png,Uganda,Uganda,0.88,True,Uganda|Belgium|Papua New Guinea|Philippines|Cuba
+test\Uganda\train_19023.png,Uganda,Uganda,0.8521,True,Uganda|Tanzania|Algeria|Nigeria|Ethiopia
+test\Uganda\train_19049.png,Uganda,Uganda,0.95,True,Uganda|India|Algeria|Pakistan|Ethiopia
+test\Uganda\train_19068.png,Uganda,Uganda,0.9605,True,Uganda|Peru|India|Nepal|United Kingdom
+test\Uganda\train_19073.png,Uganda,Uganda,0.9335,True,Uganda|Serbia|Peru|Belgium|Turkey
+test\Ukraine\test_2795.png,Ukraine,Ukraine,0.9649,True,Ukraine|Kazakhstan|Azerbaijan|Germany|Russia
+test\Ukraine\train_2819.png,Ukraine,Ukraine,0.9254,True,Ukraine|Saudi Arabia|Australia|Finland|Kazakhstan
+test\Ukraine\train_2822.png,Ukraine,Ukraine,0.9442,True,Ukraine|Romania|Colombia|Azerbaijan|Sweden
+test\Ukraine\train_2823.png,Ukraine,Ukraine,0.9357,True,Ukraine|Germany|Saudi Arabia|Russia|Romania
+test\Ukraine\train_2831.png,Ukraine,Ukraine,0.9351,True,Ukraine|Azerbaijan|Russia|Germany|Romania
+test\Ukraine\train_2836.png,Ukraine,Ukraine,0.982,True,Ukraine|Germany|Romania|Argentina|Saudi Arabia
+test\Ukraine\train_2839.png,Ukraine,Ukraine,0.91,True,Ukraine|Azerbaijan|Romania|Germany|Sweden
+test\Ukraine\train_2853.png,Ukraine,Ukraine,0.8195,True,Ukraine|Germany|Sweden|Argentina|Spain
+test\Ukraine\train_2867.png,Ukraine,Ukraine,0.9445,True,Ukraine|Romania|Colombia|Spain|Russia
+test\United Kingdom\test_5204.png,United Kingdom,United Kingdom,0.9007,True,United Kingdom|Tanzania|Czechia|Denmark|South Africa
+test\United Kingdom\train_5146.png,United Kingdom,United Kingdom,0.9297,True,United Kingdom|United States|Greece|Thailand|Canada
+test\United Kingdom\train_5148.png,United Kingdom,United Kingdom,0.7632,True,United Kingdom|Tanzania|Australia|Czechia|South Africa
+test\United Kingdom\train_5158.png,United Kingdom,United Kingdom,0.839,True,United Kingdom|Australia|United States|Greece|Canada
+test\United Kingdom\train_5173.png,United Kingdom,United Kingdom,0.9054,True,United Kingdom|Argentina|Australia|Thailand|Tanzania
+test\United Kingdom\train_5178.png,United Kingdom,United Kingdom,0.5247,True,United Kingdom|Jamaica|Morocco|Australia|Lebanon
+test\United Kingdom\train_5196.png,United Kingdom,United Kingdom,0.8465,True,United Kingdom|Tanzania|France|Czechia|South Africa
+test\United Kingdom\train_5211.png,United Kingdom,United Kingdom,0.7971,True,United Kingdom|Nepal|Philippines|Australia|Canada
+test\United Kingdom\train_5231.png,United Kingdom,United Kingdom,0.7315,True,United Kingdom|Tanzania|Czechia|France|Philippines
+test\United Kingdom\train_OIP.XbERPjatcIrmdWdR1S0UbwHaE0.png,United Kingdom,United Kingdom,0.8175,True,United Kingdom|Tanzania|Philippines|Czechia|South Africa
+test\United States\test_2316.png,United States,United States,0.9353,True,United States|Brazil|France|Czechia|Canada
+test\United States\test_2346.png,United States,United States,0.9255,True,United States|China|Belgium|Morocco|Peru
+test\United States\train_2293.png,United States,United States,0.9282,True,United States|Brazil|Turkey|Denmark|China
+test\United States\train_2299.png,United States,United States,0.8519,True,United States|Malaysia|Greece|Georgia|Belgium
+test\United States\train_2300.png,United States,United States,0.9028,True,United States|France|Czechia|Brazil|Netherlands
+test\United States\train_2302.png,United States,United States,0.9311,True,United States|Saudi Arabia|Thailand|Greece|Denmark
+test\United States\train_2304.png,United States,United States,0.9196,True,United States|Australia|France|Brazil|Turkey
+test\United States\train_2310.png,United States,United States,0.8827,True,United States|Thailand|Brazil|France|Greece
+test\United States\train_2320.png,United States,United States,0.9564,True,United States|France|Papua New Guinea|Australia|Greece
+test\United States\train_2330.png,United States,United States,0.9343,True,United States|France|Italy|Romania|Finland
+test\United States\train_2342.png,United States,United States,0.919,True,United States|Greece|Australia|Croatia|Germany
+test\Vietnam\test_21219.png,Vietnam,Vietnam,0.4908,True,Vietnam|Sri Lanka|Turkey|Kenya|South Africa
+test\Vietnam\train_21183.png,Vietnam,Vietnam,0.9386,True,Vietnam|Morocco|Ghana|Jamaica|Qatar
+test\Vietnam\train_21186.png,Vietnam,Vietnam,0.9354,True,Vietnam|Morocco|Ethiopia|Switzerland|China
+test\Vietnam\train_21197.png,Vietnam,Vietnam,0.9384,True,Vietnam|Switzerland|Morocco|Ghana|Jamaica
+test\Vietnam\train_21230.png,Vietnam,Vietnam,0.9438,True,Vietnam|Turkey|Morocco|China|Cuba
+test\Vietnam\train_21231.png,Vietnam,Vietnam,0.9488,True,Vietnam|Switzerland|Jamaica|Morocco|Sweden
+test\Vietnam\train_21235.png,Vietnam,Vietnam,0.8822,True,Vietnam|Morocco|Qatar|Portugal|Jamaica
+test\Vietnam\train_21248.png,Vietnam,Vietnam,0.8916,True,Vietnam|Jamaica|Morocco|Portugal|Italy

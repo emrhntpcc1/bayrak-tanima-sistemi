@@ -1,0 +1,692 @@
+image,true,pred,correct,confidence,blur,brightness,contrast,saturation
+test\Albania\train_13613.png,Albania,Albania,True,0.7871,132.28,62.76,26.12,218.39
+test\Albania\train_13616.png,Albania,Albania,True,0.9107,83.16,61.81,28.09,243.28
+test\Albania\train_13623.png,Albania,Albania,True,0.8841,59.81,64.12,7.92,240.02
+test\Albania\train_13624.png,Albania,Albania,True,0.9262,147.42,61.24,28.8,240.26
+test\Albania\train_13651.png,Albania,Albania,True,0.9359,655.75,162.01,99.08,111.62
+test\Albania\train_13655.png,Albania,United States,False,0.4148,510.28,118.49,27.39,146.4
+test\Albania\train_13666.png,Albania,Albania,True,0.8675,455.18,56.55,61.63,218.64
+test\Albania\train_13680.png,Albania,Albania,True,0.9518,1461.42,117.52,68.97,137.62
+test\Algeria\test_12703.png,Algeria,Algeria,True,0.772,613.04,128.89,88.12,164.62
+test\Algeria\train_12645.png,Algeria,Algeria,True,0.3992,441.86,172.27,50.96,102.1
+test\Algeria\train_12647.png,Algeria,Algeria,True,0.9391,355.0,146.31,69.57,121.1
+test\Algeria\train_12649.png,Algeria,Algeria,True,0.9129,232.28,132.95,64.83,129.8
+test\Algeria\train_12650.png,Algeria,Algeria,True,0.9307,391.27,128.1,89.58,127.5
+test\Algeria\train_12664.png,Algeria,Algeria,True,0.9536,318.52,155.85,94.71,130.4
+test\Algeria\train_12669.png,Algeria,Algeria,True,0.7912,292.04,133.08,42.52,116.89
+test\Algeria\train_12673.png,Algeria,Algeria,True,0.9432,321.62,135.1,87.76,122.2
+test\Algeria\train_12675.png,Algeria,Algeria,True,0.6884,295.87,229.87,47.14,31.35
+test\Algeria\train_12686.png,Algeria,Algeria,True,0.8464,2600.18,182.21,72.71,89.08
+test\Algeria\train_12738.png,Algeria,Algeria,True,0.9625,407.84,133.38,81.59,121.64
+test\Argentina\test_1134.png,Argentina,Argentina,True,0.9264,288.7,189.49,41.95,83.68
+test\Argentina\train_1082.png,Argentina,Argentina,True,0.9466,802.64,115.16,35.88,155.29
+test\Argentina\train_1083.png,Argentina,Argentina,True,0.9071,500.58,188.52,43.71,82.09
+test\Argentina\train_1084.png,Argentina,Argentina,True,0.8616,632.18,156.03,64.4,156.76
+test\Argentina\train_1104.png,Argentina,Argentina,True,0.9243,462.5,106.07,76.48,191.64
+test\Argentina\train_1113.png,Argentina,Argentina,True,0.8198,261.79,160.98,55.65,116.9
+test\Argentina\train_1117.png,Argentina,Argentina,True,0.8345,995.31,122.1,50.34,155.35
+test\Argentina\train_1130.png,Argentina,Argentina,True,0.8004,268.5,234.1,47.95,29.48
+test\Argentina\train_1133.png,Argentina,Argentina,True,0.8878,198.89,173.44,49.95,99.87
+test\Argentina\train_1173.png,Argentina,Argentina,True,0.5693,1282.11,120.27,45.36,125.04
+test\Australia\test_8710.png,Australia,Australia,True,0.8302,3943.34,142.0,114.45,121.89
+test\Australia\test_8716.png,Australia,Australia,True,0.8731,1061.32,73.68,63.73,162.96
+test\Australia\test_8740.png,Australia,Australia,True,0.8762,1739.41,106.73,108.72,163.82
+test\Australia\train_8677.png,Australia,Australia,True,0.8745,1748.52,58.76,73.52,173.7
+test\Australia\train_8681.png,Australia,Australia,True,0.9068,1063.32,66.98,76.83,154.66
+test\Australia\train_8691.png,Australia,Australia,True,0.7371,943.4,123.15,68.72,69.46
+test\Australia\train_8695.png,Australia,Australia,True,0.7419,795.31,125.37,38.53,129.5
+test\Australia\train_8721.png,Australia,Australia,True,0.9352,703.17,120.51,39.75,166.39
+test\Australia\train_8743.png,Australia,Australia,True,0.8896,1114.1,105.24,69.42,126.85
+test\Austria\test_8935.png,Austria,Austria,True,0.5765,213.32,166.28,88.45,126.14
+test\Austria\train_8864.png,Austria,Austria,True,0.9781,651.42,144.45,43.42,109.8
+test\Austria\train_8865.png,Austria,Austria,True,0.9189,59.01,151.81,71.58,141.17
+test\Austria\train_8887.png,Austria,Austria,True,0.9608,1995.17,129.69,77.44,136.69
+test\Austria\train_8893.png,Austria,Austria,True,0.9374,74.59,166.68,61.49,138.19
+test\Austria\train_8897.png,Austria,Austria,True,0.87,482.83,98.34,56.39,114.69
+test\Austria\train_8898.png,Austria,Austria,True,0.9247,106.12,123.1,86.55,161.65
+test\Austria\train_8912.png,Austria,Austria,True,0.9243,2923.61,78.71,64.33,167.57
+test\Austria\train_8958.png,Austria,Austria,True,0.7637,295.83,193.22,73.79,84.64
+test\Azerbaijan\test_14278.png,Azerbaijan,Azerbaijan,True,0.9665,261.03,191.23,68.16,96.28
+test\Azerbaijan\train_14207.png,Azerbaijan,Azerbaijan,True,0.9378,110.63,120.61,22.37,205.49
+test\Azerbaijan\train_14209.png,Azerbaijan,Azerbaijan,True,0.6174,69.19,58.68,30.2,225.52
+test\Azerbaijan\train_14214.png,Azerbaijan,Azerbaijan,True,0.9142,168.13,102.38,27.3,245.97
+test\Azerbaijan\train_14216.png,Azerbaijan,Azerbaijan,True,0.8505,56.21,88.06,25.6,214.9
+test\Azerbaijan\train_14242.png,Azerbaijan,Azerbaijan,True,0.9008,121.1,113.97,21.95,213.18
+test\Azerbaijan\train_14253.png,Azerbaijan,Azerbaijan,True,0.5688,513.56,209.83,71.9,58.5
+test\Azerbaijan\train_14266.png,Azerbaijan,Azerbaijan,True,0.85,246.85,150.18,42.46,144.99
+test\Azerbaijan\train_14284.png,Azerbaijan,Azerbaijan,True,0.4612,786.21,183.38,79.86,81.29
+test\Azerbaijan\train_14301.png,Azerbaijan,Azerbaijan,True,0.9458,152.26,109.68,23.48,235.26
+test\Bangladesh\test_24529.png,Bangladesh,Bangladesh,True,0.9122,23.46,88.83,20.51,235.2
+test\Bangladesh\train_24533.png,Bangladesh,Bangladesh,True,0.9749,218.39,116.61,73.45,175.88
+test\Bangladesh\train_24548.png,Bangladesh,Bangladesh,True,0.7413,241.09,199.1,81.23,76.67
+test\Bangladesh\train_24549.png,Bangladesh,Bangladesh,True,0.9215,20.82,52.33,22.58,202.52
+test\Bangladesh\train_24558.png,Bangladesh,Bangladesh,True,0.9528,215.68,130.96,79.18,170.88
+test\Bangladesh\train_24578.png,Bangladesh,Bangladesh,True,0.4046,192.05,77.72,55.88,183.89
+test\Bangladesh\train_24598.png,Bangladesh,Bangladesh,True,0.8397,381.42,143.59,59.42,128.42
+test\Bangladesh\train_24616.png,Bangladesh,Bangladesh,True,0.9232,12.34,83.53,15.7,237.76
+test\Belgium\test_813.png,Belgium,Belgium,True,0.7269,425.06,111.79,34.45,177.08
+test\Belgium\test_843.png,Belgium,Belgium,True,0.8982,185.22,99.48,79.37,161.93
+test\Belgium\train_790.png,Belgium,Belgium,True,0.9321,181.88,105.08,87.31,139.96
+test\Belgium\train_808.png,Belgium,Belgium,True,0.8952,507.72,122.12,42.1,105.52
+test\Belgium\train_836.png,Belgium,Belgium,True,0.8555,747.81,80.17,55.69,181.69
+test\Belgium\train_867.png,Belgium,Belgium,True,0.886,168.87,85.39,78.07,171.45
+test\Belgium\train_872.png,Belgium,Belgium,True,0.8893,225.31,90.03,75.85,199.86
+test\Brazil\test_16321.png,Brazil,Brazil,True,0.9273,106.6,77.3,47.61,235.09
+test\Brazil\test_16335.png,Brazil,Brazil,True,0.7279,506.1,104.07,54.11,210.68
+test\Brazil\train_16316.png,Brazil,Brazil,True,0.8797,431.44,107.08,59.54,136.81
+test\Brazil\train_16331.png,Brazil,Sweden,False,0.2241,119.79,160.86,54.42,125.72
+test\Brazil\train_16341.png,Brazil,Brazil,True,0.7748,1068.96,169.02,82.86,131.88
+test\Brazil\train_16342.png,Brazil,Brazil,True,0.4348,404.64,117.08,60.88,238.67
+test\Brazil\train_16365.png,Brazil,Brazil,True,0.8969,287.57,131.72,27.81,142.82
+test\Brazil\train_16366.png,Brazil,Brazil,True,0.8624,774.53,102.93,54.63,236.17
+test\Brazil\train_16372.png,Brazil,Brazil,True,0.894,558.06,89.1,48.7,233.13
+test\Brazil\train_16379.png,Brazil,Brazil,True,0.9147,711.86,37.97,64.44,88.14
+test\Canada\test_17920.png,Canada,Canada,True,0.9089,660.0,133.32,87.94,131.54
+test\Canada\test_17968.png,Canada,Canada,True,0.8948,442.95,167.04,86.86,99.96
+test\Canada\train_17911.png,Canada,Canada,True,0.8395,401.51,128.0,70.01,132.81
+test\Canada\train_17921.png,Canada,Canada,True,0.8803,656.64,83.98,75.19,162.45
+test\Canada\train_17925.png,Canada,Canada,True,0.924,423.21,96.14,40.85,179.92
+test\Canada\train_17940.png,Canada,Canada,True,0.9329,427.29,105.73,51.98,153.52
+test\Canada\train_17945.png,Canada,Canada,True,0.6689,944.46,158.7,55.51,92.67
+test\Canada\train_17949.png,Canada,Switzerland,False,0.9426,1761.29,135.35,75.01,89.37
+test\Canada\train_17960.png,Canada,Canada,True,0.9365,316.38,165.16,41.03,117.34
+test\Canada\train_17971.png,Canada,Canada,True,0.3146,4456.12,195.35,89.37,58.06
+test\Canada\train_17983.png,Canada,Canada,True,0.8848,540.24,120.5,82.45,160.65
+test\Canada\train_17986.png,Canada,Canada,True,0.9456,302.35,163.93,67.52,124.72
+test\Canada\train_17987.png,Canada,Canada,True,0.8833,373.88,198.24,80.5,72.69
+test\Chile\test_17529.png,Chile,Chile,True,0.8645,247.46,106.45,79.43,152.57
+test\Chile\test_17593.png,Chile,Chile,True,0.8736,427.45,133.36,93.97,161.42
+test\Chile\train_17513.png,Chile,Chile,True,0.9356,218.68,126.27,39.74,162.75
+test\Chile\train_17531.png,Chile,Chile,True,0.8396,1619.6,171.87,92.2,109.07
+test\Chile\train_17535.png,Chile,Chile,True,0.9213,193.69,128.82,91.61,166.32
+test\Chile\train_17541.png,Chile,Chile,True,0.8657,234.6,130.56,78.34,131.1
+test\Chile\train_17546.png,Chile,Georgia,False,0.3162,424.93,133.97,36.15,119.62
+test\Chile\train_17574.png,Chile,Chile,True,0.826,178.65,172.59,72.67,62.98
+test\Chile\train_17598.png,Chile,Chile,True,0.9465,266.04,129.44,89.64,167.42
+test\China\test_23194.png,China,China,True,0.9764,196.49,225.93,59.9,34.55
+test\China\train_23144.png,China,China,True,0.9602,358.75,191.32,79.46,83.91
+test\China\train_23145.png,China,China,True,0.8913,94.41,91.86,27.53,206.08
+test\China\train_23150.png,China,China,True,0.9748,789.92,181.37,85.15,99.93
+test\China\train_23160.png,China,China,True,0.9309,161.0,81.33,36.51,200.1
+test\China\train_23164.png,China,China,True,0.905,607.72,135.12,84.66,164.4
+test\China\train_23171.png,China,China,True,0.9127,515.59,192.31,80.9,78.57
+test\China\train_23191.png,China,China,True,0.9086,70.89,98.61,33.84,175.26
+test\China\train_23198.png,China,China,True,0.8581,549.92,191.24,84.82,84.95
+test\China\train_23199.png,China,China,True,0.9603,27.16,56.58,34.53,251.71
+test\China\train_23209.png,China,China,True,0.7817,23.99,178.34,64.08,95.35
+test\Colombia\test_5820.png,Colombia,Colombia,True,0.7488,29.25,110.31,75.07,194.72
+test\Colombia\test_5827.png,Colombia,Colombia,True,0.9218,62.87,135.49,88.65,238.02
+test\Colombia\test_5829.png,Colombia,Colombia,True,0.9128,133.03,131.83,74.21,218.92
+test\Colombia\train_5738.png,Colombia,Colombia,True,0.6058,592.38,116.62,60.93,145.77
+test\Colombia\train_5751.png,Colombia,Colombia,True,0.8272,210.55,163.91,41.34,150.11
+test\Colombia\train_5779.png,Colombia,Colombia,True,0.4274,290.97,110.17,51.49,135.23
+test\Colombia\train_5789.png,Colombia,Colombia,True,0.9319,322.45,177.88,80.18,145.95
+test\Colombia\train_5796.png,Colombia,Serbia,False,0.1939,1423.63,105.9,65.46,236.74
+test\Croatia\test_14984.png,Croatia,Croatia,True,0.7883,485.3,123.74,87.75,166.59
+test\Croatia\test_14986.png,Croatia,Croatia,True,0.333,2953.8,206.66,81.41,42.47
+test\Croatia\train_14909.png,Croatia,Croatia,True,0.9602,735.31,110.28,77.07,149.48
+test\Croatia\train_14915.png,Croatia,Croatia,True,0.8806,540.63,113.92,69.63,165.42
+test\Croatia\train_14946.png,Croatia,Croatia,True,0.8887,760.31,106.71,41.68,45.61
+test\Croatia\train_14952.png,Croatia,Croatia,True,0.9663,616.32,149.44,96.53,108.13
+test\Croatia\train_14968.png,Croatia,Croatia,True,0.9583,678.03,94.14,74.56,172.55
+test\Croatia\train_14975.png,Croatia,Croatia,True,0.3094,2184.95,102.24,68.06,118.99
+test\Croatia\train_14979.png,Croatia,Croatia,True,0.6995,166.52,155.28,28.91,41.16
+test\Cuba\test_5870.png,Cuba,Cuba,True,0.8867,314.11,123.13,84.48,124.24
+test\Cuba\train_5878.png,Cuba,Cuba,True,0.857,359.61,122.29,49.17,126.77
+test\Cuba\train_5879.png,Cuba,Cuba,True,0.9682,729.2,160.34,96.66,110.92
+test\Cuba\train_5885.png,Cuba,Cuba,True,0.9277,412.36,142.51,39.44,126.0
+test\Cuba\train_5890.png,Cuba,Cuba,True,0.9608,693.72,100.78,55.7,170.54
+test\Cuba\train_5900.png,Cuba,Cuba,True,0.848,792.27,148.01,64.49,130.08
+test\Cuba\train_5921.png,Cuba,Cuba,True,0.835,516.3,132.26,66.45,104.94
+test\Cuba\train_5932.png,Cuba,Cuba,True,0.944,834.44,175.61,96.8,97.37
+test\Cuba\train_5941.png,Cuba,Cuba,True,0.9618,1456.52,194.87,85.07,54.72
+test\Cuba\train_5952.png,Cuba,Cuba,True,0.9216,397.41,126.53,82.58,130.28
+test\Cuba\train_5964.png,Cuba,Cuba,True,0.9268,999.45,192.95,90.46,76.05
+test\Czechia\test_12057.png,Czechia,Czechia,True,0.7584,790.17,80.16,56.24,187.17
+test\Czechia\test_12061.png,Czechia,Czechia,True,0.7863,172.94,71.93,67.74,140.37
+test\Czechia\train_12049.png,Czechia,Czechia,True,0.9224,116.27,143.25,89.5,140.87
+test\Czechia\train_12053.png,Czechia,Czechia,True,0.8937,98.8,98.48,83.46,143.31
+test\Czechia\train_12056.png,Czechia,Czechia,True,0.9593,184.24,129.97,96.71,157.55
+test\Czechia\train_12072.png,Czechia,Czechia,True,0.9024,356.41,168.21,103.84,106.11
+test\Czechia\train_12093.png,Czechia,Czechia,True,0.9623,77.36,153.59,78.14,127.61
+test\Czechia\train_12094.png,Czechia,Czechia,True,0.8942,395.18,180.39,90.31,85.79
+test\Czechia\train_12109.png,Czechia,Czechia,True,0.8513,518.87,104.79,92.84,111.33
+test\Czechia\train_12133.png,Czechia,Czechia,True,0.6209,1055.88,200.06,83.61,47.66
+test\Denmark\test_3885.png,Denmark,Denmark,True,0.977,578.22,166.02,91.33,104.94
+test\Denmark\test_3891.png,Denmark,Denmark,True,0.9396,116.14,154.54,54.63,133.42
+test\Denmark\train_3881.png,Denmark,Denmark,True,0.5454,562.73,82.46,53.62,203.9
+test\Denmark\train_3884.png,Denmark,Denmark,True,0.9017,283.92,111.26,43.91,192.11
+test\Denmark\train_3894.png,Denmark,Denmark,True,0.8001,364.9,96.51,32.76,187.59
+test\Denmark\train_3901.png,Denmark,Denmark,True,0.9035,128.15,113.89,63.02,170.94
+test\Denmark\train_3910.png,Denmark,Denmark,True,0.8968,227.67,90.09,66.03,172.78
+test\Denmark\train_3920.png,Denmark,Denmark,True,0.9107,199.86,132.42,67.12,173.73
+test\Denmark\train_3929.png,Denmark,Denmark,True,0.9241,206.63,83.97,57.0,200.33
+test\Denmark\train_3976.png,Denmark,Denmark,True,0.7765,272.72,114.95,81.22,189.43
+test\Egypt\train_22747.png,Egypt,Egypt,True,0.8255,134.19,91.79,81.71,87.04
+test\Egypt\train_22750.png,Egypt,Egypt,True,0.745,193.93,108.29,104.56,89.06
+test\Egypt\train_22753.png,Egypt,Egypt,True,0.9038,297.09,110.19,94.64,73.08
+test\Egypt\train_22781.png,Egypt,Egypt,True,0.8592,1245.82,187.76,93.03,35.24
+test\Egypt\train_22801.png,Egypt,Egypt,True,0.9354,547.02,157.92,100.82,50.32
+test\Egypt\train_22804.png,Egypt,Egypt,True,0.8147,140.39,115.46,86.07,104.34
+test\Egypt\train_22810.png,Egypt,Egypt,True,0.6017,515.47,162.68,77.91,52.78
+test\Egypt\train_22817.png,Egypt,Egypt,True,0.8258,233.39,98.9,91.45,86.04
+test\Egypt\train_22822.png,Egypt,Egypt,True,0.9265,1096.56,165.93,106.21,56.64
+test\Ethiopia\test_2081.png,Ethiopia,Ethiopia,True,0.9607,1244.65,76.03,48.16,239.9
+test\Ethiopia\test_2110.png,Ethiopia,Ethiopia,True,0.9274,858.18,89.04,51.68,221.6
+test\Ethiopia\train_2079.png,Ethiopia,Ethiopia,True,0.9204,327.28,136.19,49.8,232.82
+test\Ethiopia\train_2099.png,Ethiopia,Ethiopia,True,0.8938,376.58,111.51,43.43,232.12
+test\Ethiopia\train_2126.png,Ethiopia,Ethiopia,True,0.896,199.28,118.59,67.72,246.18
+test\Ethiopia\train_2133.png,Ethiopia,Ethiopia,True,0.9033,103.84,123.69,51.66,233.35
+test\Ethiopia\train_2155.png,Ethiopia,Ethiopia,True,0.5778,257.62,228.33,50.99,48.73
+test\Ethiopia\train_2169.png,Ethiopia,Ethiopia,True,0.8468,502.46,149.03,62.55,78.83
+test\Finland\train_20700.png,Finland,Finland,True,0.8572,288.8,180.48,87.6,98.97
+test\Finland\train_20707.png,Finland,Finland,True,0.9223,454.87,165.72,108.5,90.5
+test\Finland\train_20709.png,Finland,Finland,True,0.9136,833.86,160.25,103.62,100.14
+test\Finland\train_20711.png,Finland,Finland,True,0.9279,268.65,178.23,87.33,78.94
+test\Finland\train_20713.png,Finland,Finland,True,0.8718,320.94,200.41,80.22,79.52
+test\Finland\train_20715.png,Finland,Finland,True,0.282,363.5,125.71,36.25,177.47
+test\Finland\train_20727.png,Finland,Finland,True,0.879,263.68,154.93,71.62,70.45
+test\Finland\train_20750.png,Finland,Finland,True,0.7869,185.39,187.03,83.62,100.12
+test\Finland\train_20755.png,Finland,Finland,True,0.9512,400.37,206.17,81.47,47.99
+test\France\test_24087.png,France,France,True,0.7143,958.8,143.2,94.11,147.03
+test\France\train_24041.png,France,France,True,0.8794,241.1,146.58,78.79,150.71
+test\France\train_24056.png,France,France,True,0.8947,316.98,114.81,101.84,170.04
+test\France\train_24057.png,France,France,True,0.8252,281.12,116.77,100.3,156.58
+test\France\train_24090.png,France,France,True,0.8736,338.89,142.87,47.17,88.46
+test\France\train_24123.png,France,France,True,0.8236,326.51,177.89,92.81,96.38
+test\Georgia\test_5298.png,Georgia,Georgia,True,0.7942,1544.39,116.14,56.66,150.75
+test\Georgia\train_5259.png,Georgia,Georgia,True,0.9139,421.71,193.5,80.95,84.6
+test\Georgia\train_5269.png,Georgia,Georgia,True,0.9216,435.19,194.68,78.45,80.57
+test\Georgia\train_5313.png,Georgia,Georgia,True,0.845,463.66,195.87,79.6,79.91
+test\Georgia\train_5324.png,Georgia,Georgia,True,0.9134,897.11,178.03,90.91,85.56
+test\Germany\train_13014.png,Germany,Germany,True,0.9289,314.05,120.58,93.59,132.27
+test\Germany\train_13045.png,Germany,Germany,True,0.9097,27.49,114.71,71.82,158.08
+test\Germany\train_13049.png,Germany,Germany,True,0.9518,26.21,96.61,85.84,193.78
+test\Germany\train_13091.png,Germany,Germany,True,0.7197,294.83,126.42,32.07,154.61
+test\Germany\train_13096.png,Germany,Germany,True,0.2113,1106.67,175.21,99.87,83.34
+test\Germany\train_13098.png,Germany,Germany,True,0.9513,39.58,97.48,96.84,157.1
+test\Germany\train_13100.png,Germany,Germany,True,0.8671,7448.7,136.62,69.83,72.35
+test\Germany\train_13102.png,Germany,Germany,True,0.8835,44.16,83.86,77.41,136.47
+test\Ghana\test_19855.png,Ghana,Ghana,True,0.8611,145.47,103.09,61.56,219.71
+test\Ghana\train_19781.png,Ghana,Ghana,True,0.6325,447.84,169.38,63.8,93.74
+test\Ghana\train_19785.png,Ghana,Ghana,True,0.6168,89.46,80.75,53.69,229.96
+test\Ghana\train_19801.png,Ghana,Ghana,True,0.9241,232.34,119.38,68.89,238.88
+test\Ghana\train_19807.png,Ghana,Ghana,True,0.9383,157.1,114.03,51.92,226.97
+test\Ghana\train_19839.png,Ghana,Ghana,True,0.9069,1058.54,211.95,81.06,50.44
+test\Ghana\train_19841.png,Ghana,Ghana,True,0.8752,334.22,112.84,58.19,216.15
+test\Ghana\train_19856.png,Ghana,Ghana,True,0.858,493.96,166.88,82.99,138.77
+test\Ghana\train_19860.png,Ghana,Ghana,True,0.929,295.74,196.26,75.47,96.62
+test\Greece\test_16869.png,Greece,Greece,True,0.8691,341.84,128.02,45.94,115.41
+test\Greece\train_16811.png,Greece,Greece,True,0.8975,1026.41,143.96,70.8,80.87
+test\Greece\train_16814.png,Greece,Greece,True,0.8128,364.67,137.88,45.52,137.79
+test\Greece\train_16820.png,Greece,Greece,True,0.8575,95.2,146.14,36.6,124.16
+test\Greece\train_16824.png,Greece,Greece,True,0.8756,462.08,130.74,47.56,117.09
+test\Greece\train_16830.png,Greece,Greece,True,0.8142,623.44,134.98,76.09,136.45
+test\Greece\train_16853.png,Greece,Greece,True,0.9218,269.01,176.81,74.83,92.97
+test\Greece\train_16856.png,Greece,Greece,True,0.9358,566.05,119.42,53.05,126.82
+test\Greece\train_16862.png,Greece,Greece,True,0.8926,704.56,96.38,87.71,130.29
+test\Greece\train_16893.png,Greece,Greece,True,0.7153,576.15,230.65,45.12,29.35
+test\Hungary\train_6075.png,Hungary,Hungary,True,0.6472,216.89,116.03,39.96,111.11
+test\Hungary\train_6076.png,Hungary,Hungary,True,0.7091,630.08,155.06,53.18,72.1
+test\Hungary\train_6077.png,Hungary,Hungary,True,0.942,244.79,132.76,63.42,154.22
+test\Hungary\train_6083.png,Hungary,Hungary,True,0.8056,80.53,135.36,68.35,145.56
+test\Hungary\train_6084.png,Hungary,Hungary,True,0.8793,671.43,177.51,86.26,106.43
+test\Hungary\train_6085.png,Hungary,Hungary,True,0.941,34.66,141.89,77.71,156.02
+test\Hungary\train_6128.png,Hungary,Hungary,True,0.9336,343.05,107.99,46.64,123.4
+test\Hungary\train_6130.png,Hungary,Hungary,True,0.8051,528.22,193.28,78.89,85.17
+test\Hungary\train_6159.png,Hungary,Hungary,True,0.9478,138.72,142.4,79.5,165.89
+test\India\test_6975.png,India,India,True,0.9018,928.27,110.99,53.81,153.86
+test\India\train_6979.png,India,India,True,0.8924,644.73,100.23,63.4,151.85
+test\India\train_6980.png,India,India,True,0.9115,708.85,157.05,49.02,134.08
+test\India\train_6988.png,India,India,True,0.9431,390.12,180.65,43.46,50.41
+test\India\train_6993.png,India,India,True,0.9524,714.98,174.39,62.49,164.48
+test\India\train_7004.png,India,India,True,0.858,297.7,115.9,57.47,127.63
+test\India\train_7005.png,India,India,True,0.91,1022.76,189.55,58.59,132.49
+test\India\train_7009.png,India,India,True,0.878,1088.21,153.33,66.55,174.87
+test\India\train_7014.png,India,India,True,0.4866,1589.31,209.12,74.21,47.93
+test\India\train_7056.png,India,India,True,0.9538,644.04,123.16,48.16,129.23
+test\Indonesia\test_16653.png,Indonesia,Indonesia,True,0.7936,189.94,231.72,45.94,27.85
+test\Indonesia\train_16619.png,Indonesia,Indonesia,True,0.96,92.33,172.37,82.38,113.59
+test\Indonesia\train_16652.png,Indonesia,Indonesia,True,0.9093,478.6,112.06,73.18,117.05
+test\Indonesia\train_16664.png,Indonesia,Indonesia,True,0.9105,232.11,162.36,89.74,114.64
+test\Indonesia\train_16669.png,Indonesia,Indonesia,True,0.9738,85.68,145.78,87.02,126.99
+test\Indonesia\train_16677.png,Indonesia,Indonesia,True,0.8283,59.8,142.04,73.07,111.89
+test\Indonesia\train_16685.png,Indonesia,Indonesia,True,0.9653,266.3,181.79,85.15,91.73
+test\Iran\test_967.png,Iran,Iran,True,0.9126,787.76,132.62,70.07,96.12
+test\Iran\train_916.png,Iran,Iran,True,0.9155,1065.86,150.02,79.49,150.99
+test\Iran\train_924.png,Iran,Iran,True,0.9672,2344.84,150.28,65.84,86.52
+test\Iran\train_931.png,Iran,Iran,True,0.9713,916.13,110.86,55.41,102.92
+test\Iran\train_932.png,Iran,Iran,True,0.8885,1544.98,157.88,74.29,130.03
+test\Iran\train_941.png,Iran,Iran,True,0.9638,538.85,127.72,35.87,88.71
+test\Iran\train_943.png,Iran,Iran,True,0.9448,941.79,111.23,63.32,104.72
+test\Iran\train_947.png,Iran,Iran,True,0.9445,1193.2,122.2,63.06,115.16
+test\Iran\train_957.png,Iran,Iran,True,0.5293,356.3,143.08,79.96,151.64
+test\Iran\train_958.png,Iran,Iran,True,0.9498,1524.45,150.71,80.05,128.71
+test\Iraq\train_1013.png,Iraq,Iraq,True,0.8746,203.29,130.96,75.07,56.43
+test\Iraq\train_1057.png,Iraq,Iraq,True,0.9298,524.68,127.58,88.57,65.19
+test\Iraq\train_1073.png,Iraq,Iraq,True,0.9334,407.96,112.68,106.14,78.22
+test\Iraq\train_1075.png,Iraq,Iraq,True,0.9412,494.83,149.71,103.89,23.62
+test\Iraq\train_1076.png,Iraq,Iraq,True,0.8703,881.07,180.61,91.1,68.6
+test\Iraq\train_985.png,Iraq,Iraq,True,0.9237,624.27,95.89,88.57,82.13
+test\Iraq\train_987.png,Iraq,Iraq,True,0.8652,310.72,81.83,77.41,81.6
+test\Iraq\train_999.png,Iraq,Iraq,True,0.8794,3744.75,47.96,43.78,77.06
+test\Ireland\test_15255.png,Ireland,Ireland,True,0.8004,137.89,185.59,57.22,166.41
+test\Ireland\train_15218.png,Ireland,Ireland,True,0.911,85.21,149.73,54.35,145.1
+test\Ireland\train_15225.png,Ireland,Ireland,True,0.9697,381.48,200.63,62.98,101.44
+test\Ireland\train_15227.png,Ireland,Ireland,True,0.9701,624.82,187.48,63.66,125.51
+test\Ireland\train_15248.png,Ireland,Ireland,True,0.9281,68.51,160.17,63.04,134.15
+test\Israel\test_21392.png,Israel,Israel,True,0.9304,447.27,123.14,34.09,79.21
+test\Israel\test_21468.png,Israel,Israel,True,0.852,934.14,184.6,104.61,77.2
+test\Israel\train_21376.png,Israel,Israel,True,0.8054,431.98,151.09,79.19,101.27
+test\Israel\train_21379.png,Israel,Israel,True,0.9082,729.89,200.78,78.4,51.3
+test\Israel\train_21383.png,Israel,Israel,True,0.8122,593.24,166.98,94.52,93.86
+test\Israel\train_21400.png,Israel,Israel,True,0.8701,537.45,134.69,50.71,110.04
+test\Israel\train_21409.png,Israel,Israel,True,0.8732,872.82,59.45,53.04,135.01
+test\Israel\train_21423.png,Israel,Israel,True,0.8867,420.46,171.89,95.87,102.16
+test\Israel\train_21434.png,Israel,Israel,True,0.8561,850.43,191.63,85.65,64.25
+test\Israel\train_21452.png,Israel,Israel,True,0.8435,263.19,111.97,70.42,89.15
+test\Israel\train_21466.png,Israel,Israel,True,0.8466,754.43,225.38,58.26,23.86
+test\Italy\test_2231.png,Italy,Italy,True,0.4223,614.09,184.91,83.89,86.11
+test\Italy\test_2246.png,Italy,Italy,True,0.7891,105.84,81.48,60.62,168.13
+test\Italy\test_2264.png,Italy,Italy,True,0.9557,87.24,112.73,65.98,122.89
+test\Italy\test_2272.png,Italy,Italy,True,0.2985,1850.9,100.96,61.69,201.41
+test\Italy\train_2188.png,Italy,Italy,True,0.9563,340.6,128.92,88.3,168.0
+test\Italy\train_2189.png,Italy,Italy,True,0.912,285.05,116.35,28.93,172.2
+test\Italy\train_2193.png,Italy,Italy,True,0.7031,172.77,103.29,47.65,209.56
+test\Italy\train_2208.png,Italy,Italy,True,0.5877,508.82,97.3,38.16,167.19
+test\Italy\train_2237.png,Italy,Italy,True,0.4455,1817.93,221.06,72.27,41.37
+test\Italy\train_2243.png,Italy,Italy,True,0.7539,236.19,140.24,57.01,113.4
+test\Italy\train_2255.png,Italy,Italy,True,0.9052,151.55,146.04,77.17,150.32
+test\Jamaica\test_11349.png,Jamaica,Jamaica,True,0.8859,489.72,114.51,79.18,195.36
+test\Jamaica\test_11379.png,Jamaica,Jamaica,True,0.8974,276.3,94.45,45.28,176.8
+test\Jamaica\train_11348.png,Jamaica,Jamaica,True,0.8634,251.14,65.83,63.71,178.96
+test\Jamaica\train_11361.png,Jamaica,Jamaica,True,0.8839,618.53,68.14,59.13,170.88
+test\Jamaica\train_11364.png,Jamaica,Jamaica,True,0.8603,96.98,94.82,65.71,189.93
+test\Jamaica\train_11382.png,Jamaica,Jamaica,True,0.8963,259.2,111.7,67.1,178.35
+test\Jamaica\train_11388.png,Jamaica,Jamaica,True,0.9243,384.8,98.94,87.3,173.82
+test\Jamaica\train_11417.png,Jamaica,Jamaica,True,0.9028,306.44,99.11,86.01,157.97
+test\Jamaica\train_11426.png,Jamaica,Jamaica,True,0.9265,548.22,102.93,87.18,167.87
+test\Jamaica\train_11428.png,Jamaica,Jamaica,True,0.8198,371.67,99.17,65.06,225.89
+test\Japan\test_23383.png,Japan,Japan,True,0.8829,73.24,237.26,44.73,23.63
+test\Japan\train_23331.png,Japan,Japan,True,0.88,322.9,134.44,50.2,122.19
+test\Japan\train_23334.png,Japan,Japan,True,0.8118,375.39,106.92,31.98,187.94
+test\Japan\train_23337.png,Japan,Japan,True,0.8608,152.35,184.0,62.24,47.48
+test\Japan\train_23363.png,Japan,Japan,True,0.8994,198.09,201.63,67.67,48.88
+test\Japan\train_23398.png,Japan,Japan,True,0.8852,397.26,240.76,43.97,17.34
+test\Japan\train_23417.png,Japan,Japan,True,0.8971,314.69,169.58,30.36,87.74
+test\Japan\train_23420.png,Japan,Japan,True,0.8439,956.36,208.36,60.79,34.94
+test\Kazakhstan\test_20812.png,Kazakhstan,Kazakhstan,True,0.8074,227.69,172.64,53.16,158.45
+test\Kazakhstan\test_20866.png,Kazakhstan,Kazakhstan,True,0.7275,369.19,115.91,24.83,136.04
+test\Kazakhstan\train_20773.png,Kazakhstan,Kazakhstan,True,0.9183,446.98,168.75,61.79,160.74
+test\Kazakhstan\train_20780.png,Kazakhstan,Kazakhstan,True,0.8918,225.24,96.83,33.26,236.62
+test\Kazakhstan\train_20820.png,Kazakhstan,Kazakhstan,True,0.8936,261.61,119.8,32.82,230.75
+test\Kazakhstan\train_20826.png,Kazakhstan,Kazakhstan,True,0.909,248.67,132.99,18.08,241.62
+test\Kazakhstan\train_20833.png,Kazakhstan,Kazakhstan,True,0.9166,657.35,97.69,30.9,241.97
+test\Kazakhstan\train_20846.png,Kazakhstan,Kazakhstan,True,0.8974,388.8,115.87,28.5,236.76
+test\Kazakhstan\train_20852.png,Kazakhstan,Kazakhstan,True,0.9318,800.62,171.33,76.4,94.22
+test\Kenya\train_8766.png,Kenya,Kenya,True,0.9171,784.7,53.33,61.66,151.03
+test\Kenya\train_8769.png,Kenya,Kenya,True,0.8977,1171.29,79.6,80.23,120.0
+test\Kenya\train_8783.png,Kenya,Kenya,True,0.8752,1977.92,135.55,106.62,86.32
+test\Kenya\train_8802.png,Kenya,Kenya,True,0.8624,1015.65,73.02,71.25,159.33
+test\Kenya\train_8812.png,Kenya,Kenya,True,0.8666,851.61,211.57,71.96,33.19
+test\Kenya\train_8823.png,Kenya,Kenya,True,0.9469,765.44,90.26,75.59,158.04
+test\Kenya\train_8826.png,Kenya,Kenya,True,0.9327,1060.02,126.01,98.32,93.18
+test\Kenya\train_8832.png,Kenya,Kenya,True,0.9575,777.41,77.37,71.66,138.52
+test\Kenya\train_8857.png,Kenya,Kenya,True,0.9344,1397.01,165.65,96.25,67.8
+test\Lebanon\test_17888.png,Lebanon,Lebanon,True,0.932,692.47,200.74,75.81,57.15
+test\Lebanon\train_17807.png,Lebanon,Lebanon,True,0.9171,387.85,150.12,78.33,115.28
+test\Lebanon\train_17815.png,Lebanon,Lebanon,True,0.9348,241.91,128.27,68.54,129.41
+test\Lebanon\train_17818.png,Lebanon,Lebanon,True,0.9252,1193.67,101.48,55.73,177.82
+test\Lebanon\train_17819.png,Lebanon,Lebanon,True,0.9294,463.46,142.12,69.07,140.64
+test\Lebanon\train_17831.png,Lebanon,Lebanon,True,0.9073,833.27,187.98,83.49,81.53
+test\Lebanon\train_17858.png,Lebanon,Lebanon,True,0.9204,200.24,110.76,73.37,148.86
+test\Lebanon\train_17869.png,Lebanon,Lebanon,True,0.9195,143.06,140.2,69.08,98.98
+test\Lebanon\train_17873.png,Lebanon,Lebanon,True,0.8747,192.71,50.97,31.47,158.06
+test\Lebanon\train_17878.png,Lebanon,Lebanon,True,0.8313,211.6,168.03,47.95,89.96
+test\Lebanon\train_17892.png,Lebanon,Lebanon,True,0.9124,278.53,110.48,40.38,117.18
+test\Lebanon\train_17896.png,Lebanon,Lebanon,True,0.8005,952.31,232.94,56.06,28.2
+test\Lebanon\train_OIP.XbERPjatcIrmdWdR1S0UbwHaE0.png,Lebanon,Lebanon,True,0.9137,61.41,162.44,76.1,125.31
+test\Malaysia\test_10379.png,Malaysia,Malaysia,True,0.9799,748.78,123.69,51.51,123.43
+test\Malaysia\test_10428.png,Malaysia,Malaysia,True,0.849,609.46,128.07,70.29,155.57
+test\Malaysia\test_10429.png,Malaysia,Malaysia,True,0.8875,568.16,73.71,68.14,175.28
+test\Malaysia\train_10366.png,Malaysia,Malaysia,True,0.9362,904.62,133.96,97.63,155.35
+test\Malaysia\train_10374.png,Malaysia,Malaysia,True,0.9044,481.57,145.28,81.61,134.2
+test\Malaysia\train_10388.png,Malaysia,Malaysia,True,0.8664,1389.68,115.46,68.97,156.34
+test\Malaysia\train_10390.png,Malaysia,Malaysia,True,0.8581,308.34,180.66,75.18,77.16
+test\Malaysia\train_10402.png,Malaysia,Malaysia,True,0.8813,1694.96,176.48,92.62,97.1
+test\Malaysia\train_10414.png,Malaysia,Malaysia,True,0.8636,743.51,136.13,70.55,105.45
+test\Malaysia\train_10433.png,Malaysia,Malaysia,True,0.8906,504.32,137.68,42.75,115.68
+test\Mexico\test_11480.png,Mexico,Mexico,True,0.5484,2450.98,127.96,79.83,134.0
+test\Mexico\test_11502.png,Mexico,Mexico,True,0.8986,655.49,125.96,57.98,147.14
+test\Mexico\test_11507.png,Mexico,Mexico,True,0.926,197.92,37.91,62.36,85.99
+test\Mexico\test_11538.png,Mexico,Mexico,True,0.6937,133.77,98.46,41.25,221.83
+test\Mexico\train_11449.png,Mexico,Mexico,True,0.3591,2648.94,100.99,42.71,146.08
+test\Mexico\train_11452.png,Mexico,Mexico,True,0.9443,842.86,109.04,70.65,129.33
+test\Mexico\train_11453.png,Mexico,Mexico,True,0.8881,407.44,71.07,52.89,175.81
+test\Mexico\train_11460.png,Mexico,Mexico,True,0.71,535.93,138.16,58.75,112.16
+test\Mexico\train_11465.png,Mexico,Mexico,True,0.911,542.94,113.19,42.65,141.25
+test\Mexico\train_11504.png,Mexico,Mexico,True,0.8355,166.82,189.03,84.06,71.11
+test\Mexico\train_11536.png,Mexico,Mexico,True,0.9427,665.99,163.19,79.88,109.59
+test\Mexico\train_11542.png,Mexico,Mexico,True,0.7853,1561.99,205.97,64.2,51.4
+test\Mongolia\test_1745.png,Mongolia,Mongolia,True,0.8692,519.9,151.2,79.71,151.11
+test\Mongolia\train_1687.png,Mongolia,Mongolia,True,0.8871,238.9,82.48,39.17,227.79
+test\Mongolia\train_1688.png,Mongolia,Mongolia,True,0.8579,272.68,142.26,52.7,144.43
+test\Mongolia\train_1689.png,Mongolia,Mongolia,True,0.7831,263.72,106.57,57.88,199.18
+test\Mongolia\train_1701.png,Mongolia,Mongolia,True,0.8692,177.64,88.59,36.54,209.16
+test\Mongolia\train_1711.png,Mongolia,Mongolia,True,0.8425,213.44,136.83,36.61,66.07
+test\Mongolia\train_1714.png,Mongolia,Mongolia,True,0.8518,265.55,174.66,81.74,119.19
+test\Mongolia\train_1716.png,Mongolia,Mongolia,True,0.8023,314.55,200.1,72.78,55.69
+test\Mongolia\train_1747.png,Mongolia,Mongolia,True,0.9067,245.33,70.75,46.18,253.9
+test\Mongolia\train_1754.png,Mongolia,Mongolia,True,0.8716,271.8,135.15,59.43,177.81
+test\Mongolia\train_1755.png,Mongolia,Mongolia,True,0.8901,185.05,69.63,47.23,253.05
+test\Mongolia\train_1769.png,Mongolia,Mongolia,True,0.9006,216.05,87.29,30.48,221.89
+test\Mongolia\train_1775.png,Mongolia,Mongolia,True,0.9043,945.02,62.97,30.33,234.17
+test\Morocco\test_8478.png,Morocco,Morocco,True,0.9595,74.34,70.31,10.57,253.54
+test\Morocco\train_8477.png,Morocco,Morocco,True,0.8254,236.15,163.78,39.57,86.69
+test\Morocco\train_8479.png,Morocco,Morocco,True,0.9257,5.08,84.51,3.51,203.43
+test\Morocco\train_8487.png,Morocco,Morocco,True,0.7939,32.48,82.1,24.58,224.58
+test\Morocco\train_8503.png,Morocco,Morocco,True,0.8021,5.11,73.47,17.94,208.51
+test\Morocco\train_8505.png,Morocco,Morocco,True,0.927,94.54,39.67,10.56,253.15
+test\Morocco\train_8513.png,Morocco,Morocco,True,0.8484,2.88,71.9,13.72,203.84
+test\Morocco\train_8522.png,Morocco,Morocco,True,0.9368,349.4,207.18,73.97,60.75
+test\Morocco\train_8533.png,Morocco,Morocco,True,0.9197,37.31,122.58,3.26,207.88
+test\Morocco\train_8539.png,Morocco,Morocco,True,0.9513,304.79,150.62,76.66,145.04
+test\Nepal\test_22863.png,Nepal,Nepal,True,0.7018,2008.71,103.93,38.38,133.4
+test\Nepal\test_22877.png,Nepal,Nepal,True,0.6065,1409.11,185.93,82.26,88.01
+test\Nepal\test_22882.png,Nepal,Nepal,True,0.9056,1770.02,175.0,86.51,95.34
+test\Nepal\test_22928.png,Nepal,Nepal,True,0.8669,1267.07,183.93,95.09,90.83
+test\Nepal\train_22832.png,Nepal,Nepal,True,0.8352,392.69,213.08,75.61,53.55
+test\Nepal\train_22839.png,Nepal,Nepal,True,0.8047,636.21,136.35,97.29,139.25
+test\Nepal\train_22844.png,Nepal,Nepal,True,0.9591,449.35,162.59,52.51,92.45
+test\Nepal\train_22869.png,Nepal,Nepal,True,0.9027,3286.67,173.31,93.8,90.48
+test\Nepal\train_22872.png,Nepal,Nepal,True,0.8312,443.2,205.59,82.74,60.57
+test\Nepal\train_22873.png,Nepal,Nepal,True,0.5242,500.84,121.71,72.35,137.59
+test\Nepal\train_22890.png,Nepal,Nepal,True,0.8247,284.66,186.83,58.37,41.9
+test\Nepal\train_22900.png,Nepal,Nepal,True,0.8072,1566.35,176.15,95.21,84.7
+test\Nepal\train_22926.png,Nepal,Nepal,True,0.9281,333.85,150.72,40.23,122.45
+test\Netherlands\test_22091.png,Netherlands,Netherlands,True,0.935,111.08,132.51,86.71,111.86
+test\Netherlands\test_22107.png,Netherlands,Netherlands,True,0.7115,108.54,99.93,33.57,121.31
+test\Netherlands\train_22096.png,Netherlands,Netherlands,True,0.8973,531.99,168.67,96.06,108.5
+test\Netherlands\train_22113.png,Netherlands,Netherlands,True,0.8236,373.47,130.56,35.89,121.13
+test\Netherlands\train_22117.png,Netherlands,Netherlands,True,0.8808,94.62,121.36,83.63,142.89
+test\Netherlands\train_22118.png,Netherlands,Netherlands,True,0.7718,428.61,123.17,85.91,125.25
+test\Netherlands\train_22147.png,Netherlands,Netherlands,True,0.7661,34.22,100.35,86.01,132.43
+test\Nigeria\test_5041.png,Nigeria,Nigeria,True,0.9389,374.3,206.26,71.37,53.7
+test\Nigeria\train_4979.png,Nigeria,Nigeria,True,0.9697,265.17,143.69,78.56,169.73
+test\Nigeria\train_4985.png,Nigeria,Nigeria,True,0.9636,297.15,139.12,64.94,162.1
+test\Nigeria\train_4999.png,Nigeria,Nigeria,True,0.9204,166.8,130.12,84.54,168.69
+test\Nigeria\train_5017.png,Nigeria,Nigeria,True,0.9044,463.63,201.68,77.02,79.79
+test\Nigeria\train_5046.png,Nigeria,Nigeria,True,0.9805,146.67,114.71,72.31,164.31
+test\Nigeria\train_5068.png,Nigeria,Nigeria,True,0.9256,133.75,139.47,80.35,170.15
+test\Nigeria\train_5070.png,Nigeria,Nigeria,True,0.967,284.38,120.39,43.86,156.27
+test\Nigeria\train_5076.png,Nigeria,Nigeria,True,0.8893,449.59,202.79,74.03,58.94
+test\Norway\train_16706.png,Norway,Norway,True,0.9587,249.69,61.13,49.04,184.16
+test\Norway\train_16717.png,Norway,Norway,True,0.8002,566.17,102.48,56.26,181.87
+test\Norway\train_16720.png,Norway,Norway,True,0.7726,1080.14,126.85,69.98,136.16
+test\Norway\train_16724.png,Norway,Norway,True,0.831,715.56,143.5,70.75,78.66
+test\Norway\train_16730.png,Norway,Norway,True,0.8899,262.69,69.06,55.92,204.07
+test\Norway\train_16731.png,Norway,Greece,False,0.3393,2235.81,170.65,89.2,113.26
+test\Norway\train_16739.png,Norway,Norway,True,0.8967,449.45,115.72,68.38,179.92
+test\Norway\train_16769.png,Norway,Norway,True,0.9191,1113.44,61.0,61.58,216.04
+test\Norway\train_16800.png,Norway,Norway,True,0.8704,651.43,103.67,71.93,193.49
+test\Pakistan\test_103.png,Pakistan,Pakistan,True,0.9311,400.02,86.2,68.05,180.44
+test\Pakistan\test_110.png,Pakistan,Pakistan,True,0.931,919.26,100.55,79.88,157.45
+test\Pakistan\test_151.png,Pakistan,Pakistan,True,0.926,315.14,153.92,71.2,121.85
+test\Pakistan\test_173.png,Pakistan,Pakistan,True,0.8474,402.91,116.68,68.98,116.91
+test\Pakistan\train_100.png,Pakistan,Pakistan,True,0.8904,410.94,108.95,78.1,160.21
+test\Pakistan\train_104.png,Pakistan,Pakistan,True,0.9151,519.51,141.46,56.81,121.32
+test\Pakistan\train_124.png,Pakistan,Finland,False,0.1203,222.49,170.79,33.74,116.95
+test\Pakistan\train_137.png,Pakistan,Pakistan,True,0.8462,532.67,99.12,91.44,178.93
+test\Pakistan\train_169.png,Pakistan,Pakistan,True,0.9057,520.57,109.42,96.94,171.69
+test\Pakistan\train_180.png,Pakistan,Pakistan,True,0.9493,601.49,86.39,71.28,168.7
+test\Pakistan\train_182.png,Pakistan,Pakistan,True,0.9128,860.87,100.81,98.35,171.91
+test\Panama\test_1588.png,Panama,Panama,True,0.975,284.49,143.81,38.89,105.78
+test\Panama\test_1593.png,Panama,Panama,True,0.7068,231.01,120.69,45.74,127.9
+test\Panama\train_1584.png,Panama,Panama,True,0.8977,278.46,106.36,73.31,121.05
+test\Panama\train_1605.png,Panama,Panama,True,0.9435,404.07,151.83,88.67,125.42
+test\Panama\train_1608.png,Panama,Panama,True,0.8829,503.07,190.98,86.89,84.83
+test\Panama\train_1648.png,Panama,Panama,True,0.784,333.16,121.84,51.2,149.17
+test\Panama\train_1668.png,Panama,Panama,True,0.9322,520.71,154.09,94.47,126.1
+test\Panama\train_1679.png,Panama,Panama,True,0.3056,2040.07,95.79,85.27,169.27
+test\Papua New Guinea\test_10666.png,Papua New Guinea,Papua New Guinea,True,0.916,864.08,86.0,83.92,96.13
+test\Papua New Guinea\train_10647.png,Papua New Guinea,Papua New Guinea,True,0.889,448.65,107.93,46.46,131.95
+test\Papua New Guinea\train_10651.png,Papua New Guinea,Papua New Guinea,True,0.9328,556.04,40.68,50.96,135.6
+test\Papua New Guinea\train_10654.png,Papua New Guinea,Papua New Guinea,True,0.9291,397.68,66.21,53.9,114.62
+test\Papua New Guinea\train_10662.png,Papua New Guinea,Papua New Guinea,True,0.9074,440.73,49.49,57.82,136.25
+test\Papua New Guinea\train_10680.png,Papua New Guinea,Papua New Guinea,True,0.9739,758.72,129.74,73.61,47.44
+test\Papua New Guinea\train_10688.png,Papua New Guinea,Papua New Guinea,True,0.8952,943.59,136.55,102.32,68.03
+test\Papua New Guinea\train_10702.png,Papua New Guinea,Papua New Guinea,True,0.9123,761.52,168.24,107.69,54.21
+test\Papua New Guinea\train_10721.png,Papua New Guinea,Papua New Guinea,True,0.8916,574.17,159.1,90.8,64.33
+test\Papua New Guinea\train_10729.png,Papua New Guinea,Papua New Guinea,True,0.9165,293.14,48.79,57.6,139.19
+test\Papua New Guinea\train_10739.png,Papua New Guinea,Papua New Guinea,True,0.9222,756.79,96.64,95.04,107.12
+test\Papua New Guinea\train_10740.png,Papua New Guinea,Papua New Guinea,True,0.871,295.94,108.95,50.79,108.11
+test\Peru\test_6577.png,Peru,Peru,True,0.8207,500.31,69.33,52.39,183.18
+test\Peru\train_6573.png,Peru,Peru,True,0.9478,357.45,140.07,51.0,113.44
+test\Peru\train_6581.png,Peru,Peru,True,0.9217,1253.88,117.99,84.09,177.18
+test\Peru\train_6588.png,Peru,Peru,True,0.8244,558.86,132.43,47.49,103.79
+test\Peru\train_6593.png,Peru,Peru,True,0.985,1085.68,97.81,77.56,144.0
+test\Peru\train_6633.png,Peru,Peru,True,0.956,1511.28,91.02,72.0,170.94
+test\Peru\train_6637.png,Peru,Mexico,False,0.3312,729.18,192.14,72.73,44.71
+test\Philippines\test_9169.png,Philippines,Philippines,True,0.8959,1747.61,176.97,91.17,101.06
+test\Philippines\test_9171.png,Philippines,Philippines,True,0.9149,808.47,127.24,75.22,137.68
+test\Philippines\train_9178.png,Philippines,Philippines,True,0.9199,147.17,105.09,66.9,162.72
+test\Philippines\train_9179.png,Philippines,Philippines,True,0.9257,310.15,84.69,67.24,197.71
+test\Philippines\train_9185.png,Philippines,Philippines,True,0.622,165.56,81.73,73.43,177.91
+test\Philippines\train_9190.png,Philippines,Philippines,True,0.6057,171.47,110.01,52.26,126.11
+test\Philippines\train_9192.png,Philippines,Philippines,True,0.9113,1422.51,155.65,98.41,100.87
+test\Philippines\train_9197.png,Philippines,Philippines,True,0.9197,305.9,99.15,93.72,197.55
+test\Philippines\train_9207.png,Philippines,Philippines,True,0.8314,664.22,194.29,84.21,66.4
+test\Philippines\train_9212.png,Philippines,Philippines,True,0.9388,166.83,110.76,69.26,175.86
+test\Philippines\train_9218.png,Philippines,Philippines,True,0.9037,30.32,93.41,74.75,184.79
+test\Philippines\train_9260.png,Philippines,Philippines,True,0.8557,1938.16,205.85,84.6,47.76
+test\Poland\test_285.png,Poland,Poland,True,0.9483,663.33,168.84,83.55,114.85
+test\Poland\train_206.png,Poland,Poland,True,0.7304,96.28,164.94,88.84,127.52
+test\Poland\train_209.png,Poland,Poland,True,0.8108,79.19,158.5,81.86,126.75
+test\Poland\train_238.png,Poland,Poland,True,0.8507,363.49,223.56,61.15,42.04
+test\Poland\train_246.png,Poland,Poland,True,0.9013,225.25,153.2,95.1,109.0
+test\Poland\train_279.png,Poland,Poland,True,0.925,320.99,228.67,52.8,27.45
+test\Poland\train_282.png,Poland,Poland,True,0.9032,405.54,154.57,70.14,118.32
+test\Poland\train_286.png,Poland,Poland,True,0.7556,64.04,156.21,97.75,127.49
+test\Poland\train_289.png,Poland,Poland,True,0.8982,159.02,121.16,65.32,115.85
+test\Portugal\test_20476.png,Portugal,Portugal,True,0.8971,514.42,62.16,32.79,248.77
+test\Portugal\test_20489.png,Portugal,Portugal,True,0.938,1055.81,84.79,40.74,232.59
+test\Portugal\test_20537.png,Portugal,Portugal,True,0.7896,574.76,71.06,31.45,210.67
+test\Portugal\train_20482.png,Portugal,Portugal,True,0.9172,1103.36,61.5,28.92,245.73
+test\Portugal\train_20498.png,Portugal,Portugal,True,0.9113,2881.11,142.9,82.63,156.35
+test\Portugal\train_20514.png,Portugal,Portugal,True,0.9098,2464.71,146.55,82.47,163.72
+test\Portugal\train_20518.png,Portugal,Portugal,True,0.9472,2133.44,96.16,45.1,235.96
+test\Portugal\train_20523.png,Portugal,Portugal,True,0.8834,939.53,103.01,73.28,186.58
+test\Portugal\train_20524.png,Portugal,Portugal,True,0.9079,1147.13,98.43,38.77,196.55
+test\Portugal\train_20541.png,Portugal,Portugal,True,0.8694,633.45,85.01,49.01,125.93
+test\Portugal\train_20566.png,Portugal,Portugal,True,0.9608,1061.86,72.83,39.07,233.82
+test\Qatar\test_17338.png,Qatar,Qatar,True,0.9214,202.22,139.49,92.25,124.84
+test\Qatar\train_17306.png,Qatar,Qatar,True,0.9602,249.91,126.99,81.22,134.2
+test\Qatar\train_17312.png,Qatar,Qatar,True,0.9157,232.89,63.12,73.72,191.14
+test\Qatar\train_17316.png,Qatar,Qatar,True,0.9564,720.53,147.15,102.46,131.06
+test\Qatar\train_17318.png,Qatar,Qatar,True,0.9562,138.39,111.73,81.23,132.01
+test\Qatar\train_17324.png,Qatar,Qatar,True,0.9284,296.16,92.78,79.94,161.96
+test\Qatar\train_17350.png,Qatar,Qatar,True,0.8722,193.8,70.29,57.0,180.24
+test\Qatar\train_17380.png,Qatar,Qatar,True,0.9347,83.56,110.47,83.25,137.6
+test\Qatar\train_17393.png,Qatar,Qatar,True,0.8774,280.49,230.22,56.37,20.83
+test\Qatar\train_17402.png,Qatar,Qatar,True,0.8784,120.8,96.1,74.86,136.01
+test\Romania\test_19981.png,Romania,Romania,True,0.8667,59.58,89.03,65.23,249.38
+test\Romania\test_20013.png,Romania,Romania,True,0.5216,225.33,98.33,40.07,181.25
+test\Romania\test_20019.png,Romania,Romania,True,0.727,439.51,218.04,63.47,60.86
+test\Romania\test_20044.png,Romania,Romania,True,0.896,82.54,115.97,62.72,252.34
+test\Romania\train_20001.png,Romania,Romania,True,0.9316,98.63,91.34,61.65,240.62
+test\Romania\train_20007.png,Romania,Romania,True,0.9706,174.29,113.76,67.33,247.12
+test\Romania\train_20008.png,Romania,Romania,True,0.7434,101.32,101.08,59.5,218.7
+test\Romania\train_20022.png,Romania,Romania,True,0.8746,441.8,137.82,39.05,142.79
+test\Romania\train_20050.png,Romania,Romania,True,0.9291,163.9,101.98,63.84,227.09
+test\Russia\test_22220.png,Russia,Russia,True,0.9577,132.02,115.55,62.08,155.07
+test\Russia\test_22249.png,Russia,Russia,True,0.7399,270.63,216.0,62.57,36.4
+test\Russia\train_22187.png,Russia,Russia,True,0.9058,55.3,129.22,74.99,154.68
+test\Russia\train_22197.png,Russia,Russia,True,0.9658,941.48,54.78,42.79,156.97
+test\Russia\train_22231.png,Russia,Russia,True,0.7429,61.54,126.85,81.86,156.52
+test\Russia\train_22234.png,Russia,Switzerland,False,0.1973,324.25,118.37,43.61,81.44
+test\Russia\train_22255.png,Russia,Russia,True,0.7897,298.66,167.93,96.31,96.51
+test\Russia\train_22260.png,Russia,Russia,True,0.9127,383.31,126.53,97.84,160.46
+test\Russia\train_22261.png,Russia,Russia,True,0.9127,28.43,149.88,74.98,157.07
+test\Saudi Arabia\test_13555.png,Saudi Arabia,Saudi Arabia,True,0.971,1522.58,186.5,86.49,71.61
+test\Saudi Arabia\test_13557.png,Saudi Arabia,Saudi Arabia,True,0.9214,388.52,78.72,60.84,99.27
+test\Saudi Arabia\test_13591.png,Saudi Arabia,Saudi Arabia,True,0.9488,1581.03,157.68,80.41,129.46
+test\Saudi Arabia\train_13530.png,Saudi Arabia,Saudi Arabia,True,0.9312,1082.2,39.01,33.01,215.4
+test\Saudi Arabia\train_13532.png,Saudi Arabia,Saudi Arabia,True,0.9161,1174.67,193.29,74.6,84.24
+test\Saudi Arabia\train_13533.png,Saudi Arabia,Saudi Arabia,True,0.9279,532.39,139.51,43.64,108.93
+test\Saudi Arabia\train_13560.png,Saudi Arabia,Saudi Arabia,True,0.789,2037.6,111.79,74.97,191.47
+test\Saudi Arabia\train_13562.png,Saudi Arabia,Saudi Arabia,True,0.8346,893.11,127.67,89.15,144.37
+test\Saudi Arabia\train_13566.png,Saudi Arabia,Saudi Arabia,True,0.8209,2003.85,81.3,49.86,208.31
+test\Saudi Arabia\train_13575.png,Saudi Arabia,Saudi Arabia,True,0.8953,1107.75,80.3,50.87,202.27
+test\Saudi Arabia\train_13598.png,Saudi Arabia,Saudi Arabia,True,0.9331,511.0,69.45,31.58,205.4
+test\Saudi Arabia\train_13599.png,Saudi Arabia,Saudi Arabia,True,0.926,1018.37,77.2,50.64,175.72
+test\Serbia\test_1908.png,Serbia,Serbia,True,0.9281,1026.82,134.83,82.72,129.08
+test\Serbia\test_1923.png,Serbia,Serbia,True,0.9166,1008.15,51.59,45.77,103.64
+test\Serbia\test_1977.png,Serbia,Serbia,True,0.7676,1135.97,146.73,85.85,120.74
+test\Serbia\test_1978.png,Serbia,Serbia,True,0.9236,650.87,98.74,63.02,160.91
+test\Serbia\train_1897.png,Serbia,Serbia,True,0.8918,717.69,93.68,63.66,160.95
+test\Serbia\train_1914.png,Serbia,Serbia,True,0.9651,1223.63,150.72,81.15,122.9
+test\Serbia\train_1931.png,Serbia,Serbia,True,0.938,1348.13,130.98,69.93,107.86
+test\Serbia\train_1949.png,Serbia,Serbia,True,0.8157,1632.11,191.41,87.24,72.12
+test\Serbia\train_1971.png,Serbia,Serbia,True,0.9282,629.88,137.69,85.29,154.09
+test\Serbia\train_1973.png,Serbia,Serbia,True,0.9365,1382.15,110.09,78.3,143.47
+test\South Africa\test_9802.png,South Africa,South Africa,True,0.7658,745.95,214.14,68.1,45.82
+test\South Africa\test_9815.png,South Africa,South Africa,True,0.8218,167.79,167.25,95.89,87.36
+test\South Africa\test_9848.png,South Africa,South Africa,True,0.8572,785.36,169.72,91.82,106.78
+test\South Africa\test_9862.png,South Africa,South Africa,True,0.8105,219.52,148.28,41.6,101.36
+test\South Africa\train_9772.png,South Africa,South Africa,True,0.8512,507.24,73.11,44.05,130.44
+test\South Africa\train_9809.png,South Africa,South Africa,True,0.9357,408.63,108.47,70.54,161.98
+test\South Africa\train_9819.png,South Africa,South Africa,True,0.8765,737.31,118.72,92.19,149.25
+test\South Africa\train_9827.png,South Africa,South Africa,True,0.9073,335.61,92.52,62.17,203.8
+test\South Africa\train_9834.png,South Africa,South Africa,True,0.9683,686.25,105.22,85.54,164.16
+test\South Korea\test_1399.png,South Korea,South Korea,True,0.8748,1212.66,216.35,57.81,17.03
+test\South Korea\test_1464.png,South Korea,South Korea,True,0.895,1050.69,228.65,52.1,13.68
+test\South Korea\train_1383.png,South Korea,South Korea,True,0.9307,1706.35,208.72,88.2,31.9
+test\South Korea\train_1410.png,South Korea,South Korea,True,0.9262,793.6,132.38,58.21,128.16
+test\South Korea\train_1411.png,South Korea,South Korea,True,0.9203,1267.16,176.27,72.72,30.58
+test\South Korea\train_1414.png,South Korea,South Korea,True,0.9254,865.22,143.26,67.89,31.61
+test\South Korea\train_1437.png,South Korea,South Korea,True,0.2714,6016.92,42.43,67.94,30.84
+test\South Korea\train_1446.png,South Korea,South Korea,True,0.9431,819.74,142.94,64.14,32.94
+test\South Korea\train_1449.png,South Korea,South Korea,True,0.8716,1363.92,192.16,85.33,34.74
+test\South Korea\train_1479.png,South Korea,South Korea,True,0.7309,5786.8,126.94,73.9,119.06
+test\Spain\test_10472.png,Spain,Spain,True,0.886,658.43,129.32,61.03,227.32
+test\Spain\train_10468.png,Spain,Spain,True,0.8239,294.9,125.25,43.03,139.02
+test\Spain\train_10470.png,Spain,Spain,True,0.9305,589.56,145.1,55.86,209.05
+test\Spain\train_10476.png,Spain,Spain,True,0.726,903.66,130.48,54.07,223.41
+test\Spain\train_10477.png,Spain,Spain,True,0.8977,677.72,127.3,61.36,239.09
+test\Spain\train_10505.png,Spain,Spain,True,0.866,456.37,112.91,49.62,135.9
+test\Spain\train_10523.png,Spain,Spain,True,0.3132,474.24,220.24,60.79,62.7
+test\Spain\train_10526.png,Spain,Spain,True,0.8703,1191.02,181.4,73.42,126.91
+test\Spain\train_10534.png,Spain,Spain,True,0.3165,278.07,124.38,59.27,245.12
+test\Spain\train_10535.png,Spain,Spain,True,0.8793,1414.69,135.69,53.43,227.88
+test\Spain\train_10539.png,Spain,Spain,True,0.5836,1346.94,154.72,49.31,99.52
+test\Spain\train_10540.png,Spain,Spain,True,0.7768,1003.43,141.2,61.79,178.42
+test\Sri Lanka\test_6474.png,Sri Lanka,Sri Lanka,True,0.8876,1426.38,135.86,80.79,229.02
+test\Sri Lanka\train_6476.png,Sri Lanka,Sri Lanka,True,0.789,894.8,157.17,79.78,131.97
+test\Sri Lanka\train_6489.png,Sri Lanka,Sri Lanka,True,0.896,626.69,181.12,36.53,137.98
+test\Sri Lanka\train_6494.png,Sri Lanka,Sri Lanka,True,0.8618,1101.19,112.92,55.52,206.35
+test\Sri Lanka\train_6514.png,Sri Lanka,Sri Lanka,True,0.943,513.49,144.27,36.74,152.5
+test\Sri Lanka\train_6516.png,Sri Lanka,Sri Lanka,True,0.9165,699.34,102.46,54.73,199.24
+test\Sri Lanka\train_6523.png,Sri Lanka,Sri Lanka,True,0.8812,945.71,181.51,81.48,111.77
+test\Sri Lanka\train_6524.png,Sri Lanka,Sri Lanka,True,0.9403,555.64,197.19,78.58,84.7
+test\Sri Lanka\train_6547.png,Sri Lanka,Sri Lanka,True,0.9249,375.19,108.77,48.29,205.77
+test\Sri Lanka\train_6550.png,Sri Lanka,Sri Lanka,True,0.9876,505.91,176.81,48.92,76.95
+test\Sri Lanka\train_6555.png,Sri Lanka,Sri Lanka,True,0.9083,558.25,63.55,65.6,156.08
+test\Sweden\test_11715.png,Sweden,Sweden,True,0.9353,251.46,85.74,92.31,250.7
+test\Sweden\test_11716.png,Sweden,Sweden,True,0.7279,634.99,168.39,76.36,150.21
+test\Sweden\train_11660.png,Sweden,Sweden,True,0.8453,108.14,103.16,56.47,234.12
+test\Sweden\train_11664.png,Sweden,Sweden,True,0.8,753.56,96.06,29.84,191.56
+test\Sweden\train_11665.png,Sweden,Sweden,True,0.8346,417.85,109.45,60.15,161.89
+test\Sweden\train_11669.png,Sweden,Sweden,True,0.9459,205.33,123.69,42.61,141.38
+test\Sweden\train_11673.png,Sweden,Sweden,True,0.9332,272.45,156.88,41.98,113.34
+test\Sweden\train_11674.png,Sweden,Sweden,True,0.7226,819.03,185.09,70.77,96.65
+test\Sweden\train_11710.png,Sweden,Sweden,True,0.8369,228.26,29.03,51.36,86.04
+test\Sweden\train_11732.png,Sweden,Sweden,True,0.8336,34.97,115.6,51.58,242.93
+test\Switzerland\test_9582.png,Switzerland,Switzerland,True,0.7039,188.46,130.38,50.59,181.7
+test\Switzerland\test_9633.png,Switzerland,Switzerland,True,0.8832,534.79,142.39,43.88,150.36
+test\Switzerland\train_9568.png,Switzerland,Switzerland,True,0.8242,160.07,99.45,57.5,192.47
+test\Switzerland\train_9584.png,Switzerland,Switzerland,True,0.9232,102.58,113.75,48.06,192.58
+test\Switzerland\train_9585.png,Switzerland,Switzerland,True,0.9143,50.15,73.91,47.19,220.56
+test\Switzerland\train_9597.png,Switzerland,Switzerland,True,0.8858,189.4,89.11,53.02,199.56
+test\Switzerland\train_9607.png,Switzerland,Switzerland,True,0.9028,259.46,80.53,55.28,213.36
+test\Switzerland\train_9620.png,Switzerland,Switzerland,True,0.9275,174.68,125.01,37.52,170.46
+test\Switzerland\train_9628.png,Switzerland,Switzerland,True,0.9448,137.9,108.6,51.7,201.31
+test\Switzerland\train_9640.png,Switzerland,Switzerland,True,0.93,279.26,76.04,36.17,232.82
+test\Switzerland\train_9650.png,Switzerland,Switzerland,True,0.5739,88.15,41.42,39.11,213.96
+test\Tanzania\test_7826.png,Tanzania,Tanzania,True,0.8991,2036.6,155.33,107.56,98.26
+test\Tanzania\train_7765.png,Tanzania,Tanzania,True,0.8826,343.56,92.7,61.43,178.36
+test\Tanzania\train_7777.png,Tanzania,Tanzania,True,0.9097,591.58,91.17,67.49,202.26
+test\Tanzania\train_7797.png,Tanzania,Tanzania,True,0.931,176.4,72.25,63.72,194.37
+test\Tanzania\train_7817.png,Tanzania,Tanzania,True,0.922,528.82,77.4,60.53,170.11
+test\Tanzania\train_7818.png,Tanzania,Tanzania,True,0.7499,2340.9,145.19,90.71,124.43
+test\Tanzania\train_7838.png,Tanzania,Tanzania,True,0.8335,298.59,126.92,61.21,113.76
+test\Tanzania\train_7844.png,Tanzania,Tanzania,True,0.8328,762.67,156.29,97.74,112.93
+test\Tanzania\train_7863.png,Tanzania,Tanzania,True,0.9156,216.14,66.15,50.48,148.83
+test\Thailand\test_4003.png,Thailand,Thailand,True,0.8841,291.84,138.49,82.73,158.74
+test\Thailand\train_3980.png,Thailand,Thailand,True,0.8374,682.46,138.21,42.84,114.52
+test\Thailand\train_3996.png,Thailand,Thailand,True,0.9227,423.32,127.43,91.92,129.06
+test\Thailand\train_3997.png,Thailand,Thailand,True,0.9545,559.8,172.34,89.46,110.73
+test\Thailand\train_4021.png,Thailand,Thailand,True,0.9277,231.01,158.34,39.07,82.03
+test\Thailand\train_4036.png,Thailand,Thailand,True,0.7873,177.33,166.53,91.89,84.4
+test\Thailand\train_4067.png,Thailand,Austria,False,0.2019,124.28,91.5,40.39,180.9
+test\Thailand\train_4077.png,Thailand,Thailand,True,0.6525,951.36,92.57,64.62,138.17
+test\Turkey\train_22633.png,Turkey,Turkey,True,0.8742,213.38,67.48,39.86,240.74
+test\Turkey\train_22636.png,Turkey,Turkey,True,0.8789,464.65,81.4,38.56,160.1
+test\Turkey\train_22637.png,Turkey,Turkey,True,0.9199,328.05,160.94,51.28,106.27
+test\Turkey\train_22647.png,Turkey,Turkey,True,0.9637,170.14,68.29,41.18,202.36
+test\Turkey\train_22651.png,Turkey,Turkey,True,0.2074,848.1,101.73,26.12,241.97
+test\Turkey\train_22652.png,Turkey,Turkey,True,0.9287,444.95,104.59,50.41,188.77
+test\Turkey\train_22658.png,Turkey,Turkey,True,0.8959,505.84,211.62,80.99,53.17
+test\Turkey\train_22673.png,Turkey,Turkey,True,0.8969,313.41,182.74,73.48,79.12
+test\Turkey\train_22680.png,Turkey,Turkey,True,0.861,793.29,162.15,90.31,118.56
+test\Turkey\train_22685.png,Turkey,Turkey,True,0.7951,408.46,76.46,49.35,207.9
+test\Turkey\train_22723.png,Turkey,Turkey,True,0.9789,1905.31,130.98,81.22,166.69
+test\Uganda\test_19037.png,Uganda,Uganda,True,0.9185,725.82,107.97,95.42,189.41
+test\Uganda\test_19039.png,Uganda,Uganda,True,0.9428,367.67,112.23,42.07,164.26
+test\Uganda\test_19045.png,Uganda,Uganda,True,0.8686,407.47,105.75,75.19,176.77
+test\Uganda\train_19008.png,Uganda,Uganda,True,0.8894,491.87,112.37,88.44,184.51
+test\Uganda\train_19011.png,Uganda,Uganda,True,0.95,409.29,121.64,71.42,141.75
+test\Uganda\train_19013.png,Uganda,Uganda,True,0.9056,735.0,100.49,79.38,166.99
+test\Uganda\train_19021.png,Uganda,Uganda,True,0.8953,1174.96,134.55,82.7,178.6
+test\Uganda\train_19022.png,Uganda,Uganda,True,0.8388,681.5,126.92,80.33,157.19
+test\Uganda\train_19023.png,Uganda,Uganda,True,0.9161,874.33,99.34,90.9,150.26
+test\Uganda\train_19049.png,Uganda,Uganda,True,0.8581,398.6,174.42,80.88,80.79
+test\Uganda\train_19068.png,Uganda,Uganda,True,0.947,980.52,194.23,91.6,67.73
+test\Uganda\train_19073.png,Uganda,Uganda,True,0.8679,716.9,124.91,81.56,156.46
+test\Ukraine\test_2795.png,Ukraine,Ukraine,True,0.8712,276.11,116.07,54.07,140.71
+test\Ukraine\train_2819.png,Ukraine,Ukraine,True,0.9144,75.88,142.16,59.46,201.96
+test\Ukraine\train_2822.png,Ukraine,Ukraine,True,0.8764,31.51,95.71,55.13,247.52
+test\Ukraine\train_2823.png,Ukraine,Ukraine,True,0.8637,191.7,140.63,64.36,244.15
+test\Ukraine\train_2831.png,Ukraine,Ukraine,True,0.9065,152.76,210.02,45.11,122.97
+test\Ukraine\train_2836.png,Ukraine,Ukraine,True,0.8934,8.19,173.43,41.39,192.76
+test\Ukraine\train_2839.png,Ukraine,Ukraine,True,0.8994,21.78,120.08,47.09,214.3
+test\Ukraine\train_2853.png,Ukraine,Ukraine,True,0.8153,613.06,93.79,49.76,192.17
+test\Ukraine\train_2867.png,Ukraine,Ukraine,True,0.9579,231.13,151.45,49.91,123.79
+test\United Kingdom\test_5204.png,United Kingdom,United Kingdom,True,0.9197,1322.41,110.09,66.13,134.87
+test\United Kingdom\train_5146.png,United Kingdom,United Kingdom,True,0.8367,1078.02,137.64,63.52,117.28
+test\United Kingdom\train_5148.png,United Kingdom,United Kingdom,True,0.8135,849.74,83.79,71.77,158.42
+test\United Kingdom\train_5158.png,United Kingdom,United Kingdom,True,0.5843,499.76,121.97,44.84,206.59
+test\United Kingdom\train_5173.png,United Kingdom,United Kingdom,True,0.79,6130.04,107.42,62.87,126.31
+test\United Kingdom\train_5178.png,United Kingdom,United Kingdom,True,0.7002,3430.08,189.95,85.73,69.93
+test\United Kingdom\train_5196.png,United Kingdom,United Kingdom,True,0.8945,1434.7,113.48,97.87,168.32
+test\United Kingdom\train_5211.png,United Kingdom,United Kingdom,True,0.7842,1865.58,121.44,103.96,152.65
+test\United Kingdom\train_5231.png,United Kingdom,United Kingdom,True,0.9423,2218.33,155.44,81.16,109.07
+test\United Kingdom\train_OIP.XbERPjatcIrmdWdR1S0UbwHaE0.png,United Kingdom,United Kingdom,True,0.9043,1589.54,136.7,83.0,132.88
+test\United States\test_2316.png,United States,United States,True,0.925,1214.06,99.7,67.32,128.6
+test\United States\test_2346.png,United States,United States,True,0.9286,1895.2,128.87,97.6,136.68
+test\United States\train_2293.png,United States,United States,True,0.9422,716.13,80.43,63.86,117.69
+test\United States\train_2299.png,United States,United States,True,0.8985,955.28,108.23,46.51,179.36
+test\United States\train_2300.png,United States,United States,True,0.9462,224.58,124.34,75.24,116.98
+test\United States\train_2302.png,United States,United States,True,0.9606,419.8,126.03,93.05,133.43
+test\United States\train_2304.png,United States,United States,True,0.9023,1146.04,121.15,71.29,140.49
+test\United States\train_2310.png,United States,United States,True,0.8928,1319.73,97.79,68.2,134.73
+test\United States\train_2320.png,United States,United States,True,0.9019,1255.85,138.19,92.19,141.24
+test\United States\train_2330.png,United States,United States,True,0.835,1116.01,111.48,79.48,95.82
+test\United States\train_2342.png,United States,United States,True,0.7206,1147.04,161.87,54.97,41.35
+test\Vietnam\test_21219.png,Vietnam,Sri Lanka,False,0.163,1237.85,135.05,70.61,150.98
+test\Vietnam\train_21183.png,Vietnam,Vietnam,True,0.8983,52.24,76.64,43.64,239.04
+test\Vietnam\train_21186.png,Vietnam,Vietnam,True,0.7801,195.62,112.05,56.75,162.96
+test\Vietnam\train_21197.png,Vietnam,Vietnam,True,0.9522,116.3,86.39,34.1,232.87
+test\Vietnam\train_21230.png,Vietnam,Vietnam,True,0.8103,110.92,68.25,33.76,240.37
+test\Vietnam\train_21231.png,Vietnam,Vietnam,True,0.8935,102.66,78.04,32.53,228.73
+test\Vietnam\train_21235.png,Vietnam,Vietnam,True,0.9028,29.37,69.94,42.21,233.37
+test\Vietnam\train_21248.png,Vietnam,Vietnam,True,0.9115,30.18,76.72,46.18,226.11

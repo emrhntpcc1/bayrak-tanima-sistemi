@@ -1,0 +1,86 @@
+{
+  "model": "efficientnet_b0",
+  "test_images": 691,
+  "accuracy": 0.9899,
+  "top5_accuracy": 0.9971,
+  "macro_precision": 0.9914,
+  "macro_recall": 0.9894,
+  "macro_f1": 0.9899,
+  "micro_average_precision": 0.9986,
+  "errors": 7,
+  "mean_confidence_correct": 0.8917,
+  "mean_confidence_wrong": 0.403,
+  "inference_ms_per_image_gpu": 8.19,
+  "inference_ms_per_image_cpu": 21.26,
+  "top_confusions": [
+    {
+      "true": "Albania",
+      "pred": "United States",
+      "count": 1
+    },
+    {
+      "true": "Canada",
+      "pred": "Switzerland",
+      "count": 1
+    },
+    {
+      "true": "Chile",
+      "pred": "Canada",
+      "count": 1
+    },
+    {
+      "true": "Colombia",
+      "pred": "Russia",
+      "count": 1
+    },
+    {
+      "true": "Finland",
+      "pred": "Argentina",
+      "count": 1
+    },
+    {
+      "true": "Pakistan",
+      "pred": "Greece",
+      "count": 1
+    },
+    {
+      "true": "Thailand",
+      "pred": "Denmark",
+      "count": 1
+    }
+  ],
+  "worst_classes_by_f1": [
+    {
+      "country": "Canada",
+      "f1": 0.923
+    },
+    {
+      "country": "Albania",
+      "f1": 0.933
+    },
+    {
+      "country": "Colombia",
+      "f1": 0.933
+    },
+    {
+      "country": "Thailand",
+      "f1": 0.933
+    },
+    {
+      "country": "Finland",
+      "f1": 0.941
+    },
+    {
+      "country": "Chile",
+      "f1": 0.941
+    },
+    {
+      "country": "Russia",
+      "f1": 0.947
+    },
+    {
+      "country": "Denmark",
+      "f1": 0.952
+    }
+  ]
+}
