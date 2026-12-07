@@ -1,0 +1,23 @@
+{
+  "name": "bayrak-tanima-mobile",
+  "version": "1.0.0",
+  "description": "Bayrak Tanıma - Android APK ve PWA (çevrimdışı)",
+  "scripts": {
+    "assets": "node scripts/copy-assets.mjs",
+    "serve": "node scripts/serve.mjs",
+    "android:sync": "npm run assets && npx cap sync android",
+    "android:apk": "npm run android:sync && cd android && gradlew.bat assembleDebug"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/core": "^9.1.0",
+    "onnxruntime-web": "^1.31.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0"
+  },
+  "private": true
+}

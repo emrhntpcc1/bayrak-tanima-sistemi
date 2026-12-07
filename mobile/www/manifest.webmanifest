@@ -1,0 +1,17 @@
+{
+  "name": "Bayrak Tanıma",
+  "short_name": "Bayrak Tanıma",
+  "description": "Bayrak fotoğrafından ülkeyi tanıyan, çevrimdışı çalışan uygulama",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d62828",
+  "theme_color": "#d62828",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

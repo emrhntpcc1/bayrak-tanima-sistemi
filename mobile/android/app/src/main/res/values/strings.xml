@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bayrak Tanıma</string>
+    <string name="title_activity_main">Bayrak Tanıma</string>
+    <string name="package_name">com.bayraktanima.app</string>
+    <string name="custom_url_scheme">com.bayraktanima.app</string>
+</resources>

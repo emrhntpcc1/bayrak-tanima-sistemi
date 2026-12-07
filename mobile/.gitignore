@@ -1,0 +1,4 @@
+node_modules/
+# app/ klasöründen kopyalanır (npm run assets)
+www/data/
+www/vendor/
