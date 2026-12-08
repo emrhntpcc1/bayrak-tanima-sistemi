@@ -57,11 +57,19 @@ class GradCAM:
     def __init__(self, model):
         self.model = model
         self.activations = None
+        # DenseNet'te model.features BatchNorm ile biter; son ReLU forward() içinde ayrıca
+        # uygulanır. Grad-CAM'in pozitif aktivasyonlarla çalışması için ReLU'yu burada
+        # uygulayıp kopyasını döndürüyoruz (ReLU iki kez uygulansa da sonuç aynı kalır;
+        # kopya, forward()'daki yerinde (inplace) ReLU'nun sakladığımız tensörü bozmaması için).
+        self.apply_relu = type(model).__name__ == "DenseNet"
         model.features.register_forward_hook(self._save)
 
     def _save(self, module, inp, out):
+        if self.apply_relu:
+            out = F.relu(out)
         out.retain_grad()          # geri yayılımda bu tensörün türevini sakla
         self.activations = out
+        return out.clone() if self.apply_relu else out
 
     def __call__(self, x, class_indices):
         """x: (1, 3, H, W). class_indices: haritası istenen sınıflar. (haritalar, olasılıklar) döndürür."""

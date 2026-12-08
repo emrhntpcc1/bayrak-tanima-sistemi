@@ -1,0 +1,21 @@
+{
+  "model": "densenet121",
+  "parameters_million": 7.03,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epochs_run": 30,
+  "best_epoch": 29,
+  "best_val_loss": 0.7906,
+  "best_val_acc": 0.9941,
+  "training_minutes": 18.4,
+  "hyperparameters": {
+    "model": "densenet121",
+    "epochs_head": 5,
+    "epochs_finetune": 25,
+    "batch_size": 16,
+    "lr_head": 0.001,
+    "lr_finetune": 0.0001,
+    "patience": 5,
+    "workers": 4,
+    "seed": 42
+  }
+}

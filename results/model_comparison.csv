@@ -1,4 +1,5 @@
 ﻿Model;Doğruluk;Macro F1;Top-5 doğruluk;Hata (test);Parametre (M);ONNX boyutu (MB);CPU süresi (ms/görsel);GPU süresi (ms/görsel);Eğitim süresi (dk);En iyi epoch;Durum
+densenet121;0.9913;0.9917;0.9971;6;7.03;28.01;27.33;12.66;18.4;29;tamam
 efficientnet_b0;0.9899;0.9899;0.9971;7;4.1;16.19;9.46;8.19;15.6;28;tamam
 mobilenet_v3;0.9841;0.9832;0.9986;11;4.29;16.68;6.3;5.95;6.9;30;tamam
 hog_svm;0.7178;0.7191;0.8307;195;;;14.03;;10.7;;tamam (klasik yöntem, ONNX yok)

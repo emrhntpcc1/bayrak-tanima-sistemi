@@ -1,0 +1,41 @@
+condition,corruption,unit,severity,accuracy_pct
+Işık,Karartma,parlaklık çarpanı,1.0,99.13
+Işık,Karartma,parlaklık çarpanı,0.7,99.13
+Işık,Karartma,parlaklık çarpanı,0.5,99.13
+Işık,Karartma,parlaklık çarpanı,0.35,99.13
+Işık,Karartma,parlaklık çarpanı,0.2,98.84
+Işık,Aşırı pozlama,parlaklık çarpanı,1.0,99.13
+Işık,Aşırı pozlama,parlaklık çarpanı,1.3,98.84
+Işık,Aşırı pozlama,parlaklık çarpanı,1.6,98.99
+Işık,Aşırı pozlama,parlaklık çarpanı,2.0,98.41
+Işık,Aşırı pozlama,parlaklık çarpanı,2.5,97.54
+Açı,Döndürme,derece,0,99.13
+Açı,Döndürme,derece,10,98.99
+Açı,Döndürme,derece,20,98.7
+Açı,Döndürme,derece,30,97.54
+Açı,Döndürme,derece,45,89.87
+Açı,Perspektif,bozulma oranı,0,99.13
+Açı,Perspektif,bozulma oranı,0.1,99.13
+Açı,Perspektif,bozulma oranı,0.2,98.41
+Açı,Perspektif,bozulma oranı,0.3,94.21
+Açı,Perspektif,bozulma oranı,0.4,67.87
+Ölçek,Küçük ölçek,kadrajdaki oran,1.0,99.13
+Ölçek,Küçük ölçek,kadrajdaki oran,0.7,98.41
+Ölçek,Küçük ölçek,kadrajdaki oran,0.5,96.09
+Ölçek,Küçük ölçek,kadrajdaki oran,0.35,86.83
+Ölçek,Küçük ölçek,kadrajdaki oran,0.25,66.86
+Bulanıklık,Bulanıklık,Gauss sigma (px),0,99.13
+Bulanıklık,Bulanıklık,Gauss sigma (px),1,98.84
+Bulanıklık,Bulanıklık,Gauss sigma (px),2,98.7
+Bulanıklık,Bulanıklık,Gauss sigma (px),4,97.4
+Bulanıklık,Bulanıklık,Gauss sigma (px),6,90.88
+Gürültü,Gürültü,gürültü std,0,99.13
+Gürültü,Gürültü,gürültü std,10,98.84
+Gürültü,Gürültü,gürültü std,25,98.7
+Gürültü,Gürültü,gürültü std,40,98.26
+Gürültü,Gürültü,gürültü std,60,98.26
+Örtüşme,Örtme,kapatılan alan oranı,0,99.13
+Örtüşme,Örtme,kapatılan alan oranı,0.1,96.82
+Örtüşme,Örtme,kapatılan alan oranı,0.2,87.84
+Örtüşme,Örtme,kapatılan alan oranı,0.35,59.91
+Örtüşme,Örtme,kapatılan alan oranı,0.5,37.63

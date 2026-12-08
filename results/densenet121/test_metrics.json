@@ -1,0 +1,81 @@
+{
+  "model": "densenet121",
+  "test_images": 691,
+  "accuracy": 0.9913,
+  "top5_accuracy": 0.9971,
+  "macro_precision": 0.9927,
+  "macro_recall": 0.9916,
+  "macro_f1": 0.9917,
+  "micro_average_precision": 0.9987,
+  "errors": 6,
+  "mean_confidence_correct": 0.9103,
+  "mean_confidence_wrong": 0.3542,
+  "inference_ms_per_image_gpu": 12.66,
+  "inference_ms_per_image_cpu": 57.35,
+  "top_confusions": [
+    {
+      "true": "Albania",
+      "pred": "United States",
+      "count": 1
+    },
+    {
+      "true": "Algeria",
+      "pred": "Pakistan",
+      "count": 1
+    },
+    {
+      "true": "Italy",
+      "pred": "Denmark",
+      "count": 1
+    },
+    {
+      "true": "Pakistan",
+      "pred": "Saudi Arabia",
+      "count": 1
+    },
+    {
+      "true": "Spain",
+      "pred": "Germany",
+      "count": 1
+    },
+    {
+      "true": "Thailand",
+      "pred": "Denmark",
+      "count": 1
+    }
+  ],
+  "worst_classes_by_f1": [
+    {
+      "country": "Denmark",
+      "f1": 0.909
+    },
+    {
+      "country": "Pakistan",
+      "f1": 0.909
+    },
+    {
+      "country": "Albania",
+      "f1": 0.933
+    },
+    {
+      "country": "Thailand",
+      "f1": 0.933
+    },
+    {
+      "country": "Germany",
+      "f1": 0.941
+    },
+    {
+      "country": "Italy",
+      "f1": 0.952
+    },
+    {
+      "country": "Algeria",
+      "f1": 0.952
+    },
+    {
+      "country": "Spain",
+      "f1": 0.957
+    }
+  ]
+}

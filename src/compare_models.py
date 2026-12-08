@@ -10,7 +10,7 @@ dosyaları okur:
   results/<model>/export_check.json    ONNX boyutu ve CPU tahmin süresi (export.py)
 
 Tabloya yalnızca eğitilmiş yöntemler girer (results/<model>/train_summary.json olanlar).
-Hiç eğitilmemiş modeller (ör. models.py'de tanımlı olup kullanılmayan densenet121)
+Hiç eğitilmemiş modeller (models.py'de tanımlı olup eğitilmeyenler)
 tabloda görünmez; eğitilip değerlendirilmemiş modeller ise eksik sütunlarla görünür.
 
 Üretilen dosyalar (results/):

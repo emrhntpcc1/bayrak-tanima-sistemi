@@ -1,0 +1,66 @@
+Cihaz: cuda | Model: densenet121
+Eğitim: 3158 görsel | Doğrulama: 674 görsel | Sınıf: 72
+Parametre sayısı: 7.03 M
+
+=== Aşama: head | eğitilen parametre: 0.07 M | lr=0.001 ===
+Epoch  1 [head    ] train loss 3.648 acc 0.236 | val loss 2.913 acc 0.464 | 88 sn *
+Epoch  2 [head    ] train loss 2.552 acc 0.561 | val loss 2.306 acc 0.619 | 15 sn *
+Epoch  3 [head    ] train loss 2.098 acc 0.676 | val loss 2.126 acc 0.684 | 15 sn *
+Epoch  4 [head    ] train loss 1.923 acc 0.724 | val loss 1.997 acc 0.731 | 15 sn *
+Epoch  5 [head    ] train loss 1.836 acc 0.775 | val loss 1.984 acc 0.721 | 15 sn *
+
+=== Aşama: finetune | eğitilen parametre: 7.03 M | lr=0.0001 ===
+Epoch  6 [finetune] train loss 1.247 acc 0.911 | val loss 1.024 acc 0.969 | 39 sn *
+Epoch  7 [finetune] train loss 0.987 acc 0.975 | val loss 0.937 acc 0.981 | 38 sn *
+Epoch  8 [finetune] train loss 0.924 acc 0.988 | val loss 0.896 acc 0.984 | 38 sn *
+Epoch  9 [finetune] train loss 0.890 acc 0.994 | val loss 0.873 acc 0.990 | 38 sn *
+Epoch 10 [finetune] train loss 0.870 acc 0.996 | val loss 0.862 acc 0.988 | 38 sn *
+Epoch 11 [finetune] train loss 0.853 acc 0.998 | val loss 0.865 acc 0.988 | 38 sn 
+Epoch 12 [finetune] train loss 0.845 acc 0.998 | val loss 0.843 acc 0.988 | 38 sn *
+Epoch 13 [finetune] train loss 0.834 acc 0.998 | val loss 0.837 acc 0.993 | 38 sn *
+Epoch 14 [finetune] train loss 0.828 acc 0.999 | val loss 0.828 acc 0.991 | 38 sn *
+Epoch 15 [finetune] train loss 0.821 acc 0.999 | val loss 0.837 acc 0.987 | 38 sn 
+Epoch 16 [finetune] train loss 0.816 acc 0.999 | val loss 0.832 acc 0.988 | 38 sn 
+Epoch 17 [finetune] train loss 0.812 acc 0.999 | val loss 0.817 acc 0.990 | 38 sn *
+Epoch 18 [finetune] train loss 0.809 acc 0.999 | val loss 0.829 acc 0.987 | 38 sn 
+Epoch 19 [finetune] train loss 0.807 acc 0.999 | val loss 0.818 acc 0.990 | 38 sn 
+Epoch 20 [finetune] train loss 0.801 acc 1.000 | val loss 0.809 acc 0.994 | 38 sn *
+Epoch 21 [finetune] train loss 0.798 acc 1.000 | val loss 0.804 acc 0.991 | 38 sn *
+Epoch 22 [finetune] train loss 0.794 acc 1.000 | val loss 0.800 acc 0.991 | 38 sn *
+Epoch 23 [finetune] train loss 0.793 acc 1.000 | val loss 0.794 acc 0.993 | 38 sn *
+Epoch 24 [finetune] train loss 0.793 acc 1.000 | val loss 0.795 acc 0.994 | 38 sn 
+Epoch 25 [finetune] train loss 0.792 acc 0.999 | val loss 0.793 acc 0.994 | 38 sn *
+Epoch 26 [finetune] train loss 0.789 acc 1.000 | val loss 0.794 acc 0.994 | 38 sn 
+Epoch 27 [finetune] train loss 0.788 acc 1.000 | val loss 0.792 acc 0.994 | 38 sn *
+Epoch 28 [finetune] train loss 0.789 acc 1.000 | val loss 0.791 acc 0.994 | 38 sn *
+Epoch 29 [finetune] train loss 0.789 acc 1.000 | val loss 0.791 acc 0.994 | 38 sn *
+Epoch 30 [finetune] train loss 0.786 acc 1.000 | val loss 0.792 acc 0.994 | 38 sn 
+
+Bitti: 18.4 dk | En iyi epoch 29 | val acc 0.994 | Model: models\densenet121\best.pt
+Test görseli     : 691
+Accuracy         : 0.9913
+Top-5 accuracy   : 0.9971
+Macro F1         : 0.9917
+Hata sayısı      : 6
+Tahmin süresi    : GPU 12.7 ms | CPU 57.4 ms (tek görsel)
+En sık karışıklıklar:
+  Albania -> United States: 1
+  Algeria -> Pakistan: 1
+  Italy -> Denmark: 1
+  Pakistan -> Saudi Arabia: 1
+  Spain -> Germany: 1
+  Thailand -> Denmark: 1
+[torch.onnx] Obtain model graph for `DenseNet([...]` with `torch.export.export(..., strict=False)`...
+W1208 13:22:34.909000 11984 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+[torch.onnx] Obtain model graph for `DenseNet([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... ✅
+ONNX modeli: models\densenet121\model.onnx (28.0 MB)
+Doğrulama (674 val görseli):
+  Aynı tahmin oranı          : 674/674 (100.00%)
+  En büyük olasılık farkı    : 0.00000
+  ONNX tahmin süresi (CPU)   : 27.3 ms/görsel (ön işleme dahil)
