@@ -283,6 +283,8 @@ def page_recognize():
             "- Fotoğraf sunucuda yalnızca bellekte işlenir, diske kaydedilmez.\n"
             f"- Modelin güveni %{CONFIDENCE_THRESHOLD * 100:.0f}'nin altındaysa tahmin yerine uyarı gösterilir; "
             f"%{NOT_FLAG_THRESHOLD * 100:.0f}'nin de altındaysa görüntüde bayrak olmadığı söylenir.\n"
+            "- Renk kontrolü: Model \"Kolombiya\" dediği halde görüntüde kırmızı yoksa "
+            "(ör. ters tutulmuş Ukrayna bayrağı) bayrak bulunamadı denir.\n"
             "- Sınırlılık: Model yalnızca listedeki ülkeleri bilir; başka bir bayrak gösterilirse "
             "en çok benzeyen ülkeyi söyler."
         )
@@ -295,7 +297,11 @@ def show_prediction(image):
 
     # Önce sonuç kartı: telefonda kaydırmadan görünsün
     best_name, best_prob = top5[0]
-    confident = best_prob >= CONFIDENCE_THRESHOLD
+    # Model bir ülke söylese de o bayrakta olması gereken renk görüntüde yoksa
+    # (ör. ters çevrilmiş Ukrayna -> "Kolombiya" ama kırmızı yok) bayrak bulunamadı sayılır.
+    no_flag = (best_prob < NOT_FLAG_THRESHOLD
+               or predictor.color_mismatch(image, best_name))
+    confident = best_prob >= CONFIDENCE_THRESHOLD and not no_flag
     if confident:
         c = COUNTRIES.get(best_name, {})
         st.markdown(f"""
@@ -305,7 +311,7 @@ def show_prediction(image):
           <div class="sub">%{best_prob * 100:.0f} eminim · {c.get('continent', '')}</div>
         </div>
         """, unsafe_allow_html=True)
-    elif best_prob < NOT_FLAG_THRESHOLD:
+    elif no_flag:
         st.markdown("""
         <div class="result-card noflag">
           <div class="big">🚫</div>
@@ -341,7 +347,7 @@ def show_prediction(image):
         with col_img:
             sharp_preview(image, "Modelin baktığı görsel")
         with col_top:
-            if best_prob < NOT_FLAG_THRESHOLD:
+            if no_flag:
                 st.markdown("**Yine de en çok neye benzetti?**")
             else:
                 st.markdown("**En olası 5 tahmin**")

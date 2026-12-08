@@ -11,6 +11,22 @@ ort.env.wasm.numThreads = 1;
 // Yalnızca .wasm dosyasının yerini söylüyoruz; JS yapıştırıcı kodu paketin içinde geliyor
 ort.env.wasm.wasmPaths = { wasm: new URL("../vendor/ort-wasm-simd-threaded.wasm", import.meta.url).href };
 
+// Renk doğrulaması (app/onnx_predictor.py ile aynı; gerekçesi orada):
+// Model "Kolombiya" dediği halde görüntüde kırmızı neredeyse yoksa (ör. ters Ukrayna bayrağı)
+// bu tanıdığımız bir bayrak değildir.
+const REQUIRED_RED_RATIO = { Colombia: 0.02 };
+
+// 224x224 RGB baytlarında kırmızı sayılan piksellerin oranı
+function redRatio(rgb) {
+  let red = 0;
+  const n = rgb.length / 3;
+  for (let i = 0; i < rgb.length; i += 3) {
+    const r = rgb[i], g = rgb[i + 1], b = rgb[i + 2];
+    if (r > 1.3 * b && r > 1.3 * g && r > 90) red++;
+  }
+  return red / n;
+}
+
 export class FlagPredictor {
   static async load(baseUrl) {
     const p = new FlagPredictor();
@@ -39,8 +55,12 @@ export class FlagPredictor {
     const sum = exp.reduce((a, b) => a + b, 0);
     const probs = exp.map((v) => v / sum);
     const order = probs.map((p, i) => i).sort((a, b) => probs[b] - probs[a]).slice(0, topK);
+    const best = this.classNames[order[0]];
+    const minRed = REQUIRED_RED_RATIO[best];
     return {
       top: order.map((i) => [this.classNames[i], probs[i]]),
+      // true: en olası ülkenin bayrağında olması gereken renk görüntüde yok
+      colorMismatch: minRed !== undefined && redRatio(rgb) < minRed,
       ms: performance.now() - t0,
     };
   }

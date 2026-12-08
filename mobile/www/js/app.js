@@ -120,6 +120,8 @@ function pageRecognize() {
         <li>Model telefonun içinde çalışır; fotoğraf hiçbir yere gönderilmez, internet gerekmez.</li>
         <li>Modelin güveni %${pct(CONFIDENCE_THRESHOLD)}'nin altındaysa tahmin yerine uyarı gösterilir;
             %${pct(NOT_FLAG_THRESHOLD)}'nin de altındaysa görüntüde bayrak olmadığı söylenir.</li>
+        <li>Renk kontrolü: Model "Kolombiya" dediği halde görüntüde kırmızı yoksa
+            (ör. ters tutulmuş Ukrayna bayrağı) bayrak bulunamadı denir.</li>
         <li>Sınırlılık: Model yalnızca listedeki ülkeleri bilir; başka bir bayrak gösterilirse
             en çok benzeyen ülkeyi söyler.</li>
       </ul>
@@ -139,9 +141,9 @@ function pageRecognize() {
     resultEl.innerHTML = `<div class="loading">🔍 İnceliyorum…</div>`;
     try {
       const predictor = await getPredictor();
-      const { top, ms } = await predictor.predict(canvas, 5);
+      const { top, colorMismatch, ms } = await predictor.predict(canvas, 5);
       if (id !== runId) return;
-      showPrediction(resultEl, canvas, top, ms);
+      showPrediction(resultEl, canvas, top, colorMismatch, ms);
     } catch (err) {
       console.error(err);
       if (id === runId) resultEl.innerHTML = `<div class="notice error">Model çalıştırılamadı: ${esc(err.message || err)}</div>`;
@@ -243,9 +245,12 @@ function setupExamples(root, analyze) {
   });
 }
 
-function showPrediction(root, canvas, top, ms) {
+function showPrediction(root, canvas, top, colorMismatch, ms) {
   const [bestName, bestProb] = top[0];
-  const confident = bestProb >= CONFIDENCE_THRESHOLD;
+  // Model bir ülke söylese de o bayrakta olması gereken renk görüntüde yoksa
+  // (ör. ters çevrilmiş Ukrayna -> "Kolombiya" ama kırmızı yok) bayrak bulunamadı sayılır.
+  const noFlag = bestProb < NOT_FLAG_THRESHOLD || colorMismatch;
+  const confident = bestProb >= CONFIDENCE_THRESHOLD && !noFlag;
   let card;
   if (confident) {
     const c = COUNTRIES[bestName] || {};
@@ -255,7 +260,7 @@ function showPrediction(root, canvas, top, ms) {
         <div class="title">${esc(c.tr || bestName)}</div>
         <div class="sub">%${pct(bestProb)} eminim · ${esc(c.continent || "")}</div>
       </div>`;
-  } else if (bestProb < NOT_FLAG_THRESHOLD) {
+  } else if (noFlag) {
     card = `
       <div class="result-card noflag">
         <div class="big">🚫</div>
@@ -290,7 +295,7 @@ function showPrediction(root, canvas, top, ms) {
       <div class="pred-detail">
         <figure><img class="preview" alt="Modelin baktığı görsel"><figcaption>Modelin baktığı görsel</figcaption></figure>
         <div>
-          <b>${bestProb < NOT_FLAG_THRESHOLD ? "Yine de en çok neye benzetti?" : "En olası 5 tahmin"}</b>
+          <b>${noFlag ? "Yine de en çok neye benzetti?" : "En olası 5 tahmin"}</b>
           ${bars}
           <p class="caption">⏱️ Tahmin süresi: ${Math.round(ms)} ms</p>
         </div>
