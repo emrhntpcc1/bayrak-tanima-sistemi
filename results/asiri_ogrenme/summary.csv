@@ -1,0 +1,5 @@
+run,epochs_run,best_epoch,best_val_loss,best_val_acc,last_train_loss,last_val_loss,last_train_acc,last_val_acc,last_loss_gap,last_acc_gap,min_val_loss_epoch,val_loss_rise_after_min
+mobilenet_v3,30,30,0.8585,0.9911,0.799,0.8585,1.0,0.9911,0.0595,0.0089,30,0.0
+mobilenet_v3_noreg,23,18,0.106,0.9703,0.0004,0.1174,1.0,0.9674,0.117,0.0326,18,0.0114
+efficientnet_b0,30,28,0.83,0.9911,0.804,0.8322,0.9997,0.9896,0.0282,0.0101,28,0.0022
+densenet121,30,29,0.7906,0.9941,0.7859,0.7923,1.0,0.9941,0.0065,0.0059,29,0.0018

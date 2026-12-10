@@ -1,0 +1,30 @@
+{
+  "model": "densenet121",
+  "test_images": 691,
+  "accuracy_check": 0.9913,
+  "micro_auc": 0.99997,
+  "macro_auc": 0.99998,
+  "classes_with_auc_1": 69,
+  "lowest_auc_classes": [
+    {
+      "country": "Thailand",
+      "auc": 0.99908
+    },
+    {
+      "country": "Albania",
+      "auc": 0.99963
+    },
+    {
+      "country": "Pakistan",
+      "auc": 0.99987
+    },
+    {
+      "country": "Algeria",
+      "auc": 1.0
+    },
+    {
+      "country": "Argentina",
+      "auc": 1.0
+    }
+  ]
+}

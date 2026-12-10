@@ -1,0 +1,23 @@
+{
+  "model": "mobilenet_v3",
+  "parameters_million": 4.29,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epochs_run": 23,
+  "best_epoch": 18,
+  "best_val_loss": 0.106,
+  "best_val_acc": 0.9703,
+  "training_minutes": 22.5,
+  "hyperparameters": {
+    "model": "mobilenet_v3",
+    "epochs_head": 5,
+    "epochs_finetune": 25,
+    "batch_size": 32,
+    "lr_head": 0.001,
+    "lr_finetune": 0.0001,
+    "patience": 5,
+    "workers": 4,
+    "seed": 42,
+    "no_reg": true,
+    "run_name": "mobilenet_v3_noreg"
+  }
+}

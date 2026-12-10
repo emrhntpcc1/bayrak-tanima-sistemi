@@ -1,0 +1,73 @@
+country,train,val,test,total
+Lebanon,61,13,13,87
+Canada,57,13,13,83
+Philippines,58,13,12,83
+Saudi Arabia,57,11,12,80
+Nepal,54,12,13,79
+Papua New Guinea,54,11,12,77
+Mexico,52,12,12,76
+Pakistan,53,11,11,75
+Algeria,52,11,11,74
+Mongolia,51,10,13,74
+Switzerland,52,11,11,74
+Sri Lanka,51,11,11,73
+Turkey,51,11,11,73
+Ethiopia,51,13,8,72
+Croatia,51,11,9,71
+Israel,50,10,11,71
+Spain,49,10,12,71
+Azerbaijan,51,9,10,70
+Italy,49,10,11,70
+South Korea,48,12,10,70
+Uganda,48,10,12,70
+China,48,10,11,69
+Denmark,49,10,10,69
+Cuba,47,10,11,68
+United States,50,7,11,68
+Malaysia,48,9,10,67
+Argentina,46,10,10,66
+Brazil,46,10,10,66
+India,46,10,10,66
+Jamaica,47,9,10,66
+Kazakhstan,47,10,9,66
+Portugal,44,11,11,66
+Serbia,47,9,10,66
+Finland,46,10,9,65
+Hungary,47,9,9,65
+Morocco,44,10,10,64
+Sweden,44,10,10,64
+Australia,44,9,9,62
+South Africa,43,10,9,62
+Vietnam,43,10,8,61
+Chile,42,9,9,60
+Qatar,43,7,10,60
+United Kingdom,42,8,10,60
+Japan,41,10,8,59
+Greece,39,9,10,58
+Iran,40,8,10,58
+Panama,41,9,8,58
+Russia,40,9,9,58
+Thailand,41,9,8,58
+Egypt,37,10,9,56
+Ghana,39,8,9,56
+Norway,39,8,9,56
+Austria,38,8,9,55
+Czechia,37,8,10,55
+Iraq,38,9,8,55
+Kenya,38,8,9,55
+Nigeria,38,8,9,55
+Tanzania,38,8,9,55
+Romania,36,9,9,54
+Netherlands,38,8,7,53
+Poland,36,8,9,53
+Bangladesh,35,9,8,52
+Belgium,37,8,7,52
+Ukraine,35,8,9,52
+Colombia,34,7,8,49
+Germany,35,6,8,49
+Peru,35,7,7,49
+France,33,8,6,47
+Albania,31,7,8,46
+Indonesia,32,7,7,46
+Ireland,29,7,5,41
+Georgia,25,4,5,34

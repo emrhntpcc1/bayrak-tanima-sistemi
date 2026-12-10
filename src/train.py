@@ -17,6 +17,12 @@ Aşırı öğrenmeye (overfitting) karşı:
   - Weight decay: Ağırlıkların aşırı büyümesini cezalandırır
   - Erken durdurma: Doğrulama kaybı belli bir süre iyileşmezse eğitim durur
 
+Ablasyon (aşırı öğrenme deneyi):
+  --no-reg bayrağı veri artırmayı, dropout'u, label smoothing'i ve weight decay'i
+  kapatır; sonuçlar --run-name ile ayrı klasöre yazılır (ör. mobilenet_v3_noreg).
+  Bu çalıştırma yalnızca eğitim/doğrulama eğrilerini karşılaştırmak içindir;
+  test kümesinde değerlendirilmez.
+
 Test kümesi burada HİÇ kullanılmaz. Model seçimi doğrulama (val) kümesiyle yapılır;
 test kümesi en sonda evaluate.py ile bir kez kullanılır.
 
@@ -52,6 +58,10 @@ def parse_args():
     p.add_argument("--patience", type=int, default=5, help="erken durdurma sabrı")
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--no-reg", action="store_true",
+                   help="ablasyon: veri artırma, dropout, label smoothing ve weight decay kapalı")
+    p.add_argument("--run-name", default=None,
+                   help="çıktı klasör adı (varsayılan: model adı)")
     return p.parse_args()
 
 
@@ -105,7 +115,7 @@ def main():
     print(f"Cihaz: {device} | Model: {args.model}")
 
     # ------------------------------------------------------------- Veri
-    train_ds = load_split("train", train=True)
+    train_ds = load_split("train", train=not args.no_reg)
     val_ds = load_split("val")
     class_names = train_ds.classes
     assert class_names == val_ds.classes, "train ve val klasörlerindeki ülkeler farklı!"
@@ -119,11 +129,17 @@ def main():
     model = build_model(args.model, num_classes=len(class_names)).to(device)
     n_params = sum(p.numel() for p in model.parameters())
     print(f"Parametre sayısı: {n_params / 1e6:.2f} M")
+    if args.no_reg:
+        for m in model.modules():
+            if isinstance(m, nn.Dropout):
+                m.p = 0.0
+        print("ABLASYON: veri artırma, dropout, label smoothing ve weight decay kapalı")
 
-    loss_fn = nn.CrossEntropyLoss(label_smoothing=0.1)
+    loss_fn = nn.CrossEntropyLoss(label_smoothing=0.0 if args.no_reg else 0.1)
 
-    model_dir = PROJECT / "models" / args.model
-    result_dir = PROJECT / "results" / args.model
+    run_name = args.run_name or args.model
+    model_dir = PROJECT / "models" / run_name
+    result_dir = PROJECT / "results" / run_name
     model_dir.mkdir(parents=True, exist_ok=True)
     result_dir.mkdir(parents=True, exist_ok=True)
     best_path = model_dir / "best.pt"
@@ -144,7 +160,7 @@ def main():
         trainable = [p for p in model.parameters() if p.requires_grad]
         print(f"\n=== Aşama: {stage} | eğitilen parametre: "
               f"{sum(p.numel() for p in trainable) / 1e6:.2f} M | lr={lr} ===")
-        optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=0.01)
+        optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=0.0 if args.no_reg else 0.01)
         # Kosinüs zamanlayıcı: öğrenme oranını aşama boyunca yavaşça sıfıra yaklaştırır
         scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=n_epochs)
 
@@ -192,7 +208,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=history[0].keys())
         w.writeheader()
         w.writerows(history)
-    plot_history(history, result_dir / "training_curves.png", args.model)
+    plot_history(history, result_dir / "training_curves.png", run_name)
 
     best = torch.load(best_path, weights_only=False)
     summary = {

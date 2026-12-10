@@ -1,0 +1,151 @@
+{
+  "n_images": 4523,
+  "n_classes": 72,
+  "per_split": {
+    "train": 3158,
+    "val": 674,
+    "test": 691
+  },
+  "formats": {
+    "PNG": 4523
+  },
+  "modes": {
+    "RGB": 4523
+  },
+  "channels_after_conversion": 3,
+  "with_exif": 0,
+  "width": {
+    "min": 300.0,
+    "median": 300.0,
+    "mean": 300.0,
+    "max": 300.0
+  },
+  "height": {
+    "min": 300.0,
+    "median": 300.0,
+    "mean": 300.0,
+    "max": 300.0
+  },
+  "aspect_ratio": {
+    "min": 1.0,
+    "median": 1.0,
+    "mean": 1.0,
+    "max": 1.0
+  },
+  "megapixels": {
+    "min": 0.09,
+    "median": 0.09,
+    "mean": 0.09,
+    "max": 0.09
+  },
+  "smaller_than_224": 0,
+  "file_kb": {
+    "min": 1.72,
+    "median": 91.54,
+    "mean": 88.16,
+    "max": 240.75
+  },
+  "images_per_class": {
+    "min": 34,
+    "max": 87,
+    "mean": 62.8,
+    "imbalance_ratio_max_min": 2.56,
+    "min_class": "Georgia",
+    "max_class": "Lebanon"
+  },
+  "quality": {
+    "blur": {
+      "min": 1.96,
+      "median": 330.46,
+      "mean": 421.11,
+      "max": 6893.12
+    },
+    "brightness": {
+      "min": 16.64,
+      "median": 126.36,
+      "mean": 130.08,
+      "max": 244.06
+    },
+    "contrast": {
+      "min": 0.96,
+      "median": 66.0,
+      "mean": 64.53,
+      "max": 116.4
+    },
+    "saturation": {
+      "min": 6.54,
+      "median": 136.95,
+      "mean": 139.09,
+      "max": 254.57
+    },
+    "noise": {
+      "min": 0.0,
+      "median": 0.59,
+      "mean": 0.72,
+      "max": 9.86
+    },
+    "clipped": {
+      "min": 0.0,
+      "median": 0.01,
+      "mean": 0.16,
+      "max": 0.96
+    }
+  },
+  "issue_counts": {
+    "blurry": 439,
+    "dark": 93,
+    "overexposed": 239,
+    "low_contrast": 124,
+    "noisy": 12,
+    "clipped": 1437
+  },
+  "images_with_any_issue": 1909,
+  "channel_stats_0_1": {
+    "train": {
+      "mean_rgb": [
+        0.572,
+        0.483,
+        0.484
+      ],
+      "std_rgb": [
+        0.369,
+        0.358,
+        0.371
+      ]
+    },
+    "val": {
+      "mean_rgb": [
+        0.581,
+        0.479,
+        0.478
+      ],
+      "std_rgb": [
+        0.372,
+        0.361,
+        0.369
+      ]
+    },
+    "test": {
+      "mean_rgb": [
+        0.581,
+        0.484,
+        0.481
+      ],
+      "std_rgb": [
+        0.372,
+        0.36,
+        0.374
+      ]
+    }
+  },
+  "imagenet_mean_rgb": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std_rgb": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

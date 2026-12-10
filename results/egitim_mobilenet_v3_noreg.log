@@ -1,0 +1,34 @@
+Cihaz: cuda | Model: mobilenet_v3
+Eğitim: 3158 görsel | Doğrulama: 674 görsel | Sınıf: 72
+Parametre sayısı: 4.29 M
+ABLASYON: veri artırma, dropout, label smoothing ve weight decay kapalı
+
+=== Aşama: head | eğitilen parametre: 1.32 M | lr=0.001 ===
+Epoch  1 [head    ] train loss 2.225 acc 0.520 | val loss 1.095 acc 0.733 | 136 sn *
+Epoch  2 [head    ] train loss 0.550 acc 0.868 | val loss 0.574 acc 0.852 | 39 sn *
+Epoch  3 [head    ] train loss 0.255 acc 0.942 | val loss 0.506 acc 0.853 | 42 sn *
+Epoch  4 [head    ] train loss 0.149 acc 0.974 | val loss 0.446 acc 0.875 | 47 sn *
+Epoch  5 [head    ] train loss 0.107 acc 0.984 | val loss 0.415 acc 0.889 | 48 sn *
+
+=== Aşama: finetune | eğitilen parametre: 4.29 M | lr=0.0001 ===
+Epoch  6 [finetune] train loss 0.059 acc 0.987 | val loss 0.254 acc 0.932 | 61 sn *
+Epoch  7 [finetune] train loss 0.020 acc 0.996 | val loss 0.204 acc 0.947 | 59 sn *
+Epoch  8 [finetune] train loss 0.009 acc 0.999 | val loss 0.164 acc 0.953 | 78 sn *
+Epoch  9 [finetune] train loss 0.005 acc 0.999 | val loss 0.159 acc 0.958 | 57 sn *
+Epoch 10 [finetune] train loss 0.006 acc 0.999 | val loss 0.150 acc 0.960 | 58 sn *
+Epoch 11 [finetune] train loss 0.007 acc 0.997 | val loss 0.138 acc 0.964 | 76 sn *
+Epoch 12 [finetune] train loss 0.002 acc 1.000 | val loss 0.111 acc 0.972 | 64 sn *
+Epoch 13 [finetune] train loss 0.002 acc 1.000 | val loss 0.121 acc 0.967 | 61 sn 
+Epoch 14 [finetune] train loss 0.001 acc 1.000 | val loss 0.108 acc 0.967 | 47 sn *
+Epoch 15 [finetune] train loss 0.001 acc 1.000 | val loss 0.109 acc 0.967 | 61 sn 
+Epoch 16 [finetune] train loss 0.001 acc 1.000 | val loss 0.107 acc 0.969 | 53 sn *
+Epoch 17 [finetune] train loss 0.001 acc 1.000 | val loss 0.107 acc 0.970 | 55 sn 
+Epoch 18 [finetune] train loss 0.001 acc 1.000 | val loss 0.106 acc 0.970 | 49 sn *
+Epoch 19 [finetune] train loss 0.001 acc 1.000 | val loss 0.122 acc 0.969 | 47 sn 
+Epoch 20 [finetune] train loss 0.000 acc 1.000 | val loss 0.124 acc 0.967 | 47 sn 
+Epoch 21 [finetune] train loss 0.000 acc 1.000 | val loss 0.120 acc 0.969 | 46 sn 
+Epoch 22 [finetune] train loss 0.000 acc 1.000 | val loss 0.118 acc 0.969 | 51 sn 
+Epoch 23 [finetune] train loss 0.000 acc 1.000 | val loss 0.117 acc 0.967 | 54 sn 
+Erken durdurma: 5 epoch boyunca doğrulama kaybı iyileşmedi.
+
+Bitti: 22.5 dk | En iyi epoch 18 | val acc 0.970 | Model: models\mobilenet_v3_noreg\best.pt

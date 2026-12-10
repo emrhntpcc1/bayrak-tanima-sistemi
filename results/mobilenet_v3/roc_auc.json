@@ -1,0 +1,30 @@
+{
+  "model": "mobilenet_v3",
+  "test_images": 691,
+  "accuracy_check": 0.9841,
+  "micro_auc": 0.99991,
+  "macro_auc": 0.99992,
+  "classes_with_auc_1": 66,
+  "lowest_auc_classes": [
+    {
+      "country": "Canada",
+      "auc": 0.99637
+    },
+    {
+      "country": "Switzerland",
+      "auc": 0.99866
+    },
+    {
+      "country": "Albania",
+      "auc": 0.99963
+    },
+    {
+      "country": "Peru",
+      "auc": 0.99979
+    },
+    {
+      "country": "Germany",
+      "auc": 0.99982
+    }
+  ]
+}

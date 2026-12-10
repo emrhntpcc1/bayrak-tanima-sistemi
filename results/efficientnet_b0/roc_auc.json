@@ -1,0 +1,30 @@
+{
+  "model": "efficientnet_b0",
+  "test_images": 691,
+  "accuracy_check": 0.9899,
+  "micro_auc": 0.99997,
+  "macro_auc": 0.99997,
+  "classes_with_auc_1": 66,
+  "lowest_auc_classes": [
+    {
+      "country": "Thailand",
+      "auc": 0.99927
+    },
+    {
+      "country": "Chile",
+      "auc": 0.99951
+    },
+    {
+      "country": "Canada",
+      "auc": 0.99966
+    },
+    {
+      "country": "Pakistan",
+      "auc": 0.99973
+    },
+    {
+      "country": "Russia",
+      "auc": 0.99984
+    }
+  ]
+}
