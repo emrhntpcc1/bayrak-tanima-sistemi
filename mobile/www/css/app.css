@@ -224,3 +224,7 @@ a { color: inherit; }
 .fc-note { font-size: 14px; color: var(--muted); }
 .fc-msg { margin-top: 8px; text-align: center; font-size: 14px; color: #e5484d; }
 .fc-msg:empty { display: none; }
+
+/* Kırpma değişince yeni tahmin gelene kadar eski sonuç soluk görünür */
+#result { transition: opacity 0.15s; }
+#result.updating { opacity: 0.45; }

@@ -136,15 +136,24 @@ function pageRecognize() {
   // Modeli arka planda şimdiden yüklemeye başla
   getPredictor().catch(() => {});
 
-  async function analyze(canvas) {
+  // scroll: sonuç gelince sayfa sonuç kartına kaysın mı? Kırpma çerçevesi oynatılırken
+  // kaymamalı; yoksa kullanıcı çerçeveye her dokunduğunda sayfa aşağı atlıyor.
+  async function analyze(canvas, { scroll = true } = {}) {
     const id = ++runId;
-    resultEl.innerHTML = `<div class="loading">🔍 İnceliyorum…</div>`;
+    if (resultEl.childElementCount) {
+      // Önceki sonucu silmek yerine soluklaştırıyoruz: sayfanın boyu değişip kaymasın
+      resultEl.classList.add("updating");
+    } else {
+      resultEl.innerHTML = `<div class="loading">🔍 İnceliyorum…</div>`;
+    }
     try {
       const predictor = await getPredictor();
       const { top, colorMismatch, ms } = await predictor.predict(canvas, 5);
       if (id !== runId) return;
-      showPrediction(resultEl, canvas, top, colorMismatch, ms);
+      resultEl.classList.remove("updating");
+      showPrediction(resultEl, canvas, top, colorMismatch, ms, scroll);
     } catch (err) {
+      resultEl.classList.remove("updating");
       console.error(err);
       if (id === runId) resultEl.innerHTML = `<div class="notice error">Model çalıştırılamadı: ${esc(err.message || err)}</div>`;
     }
@@ -157,6 +166,7 @@ function pageRecognize() {
     runId++;
     sourceEl.innerHTML = "";
     resultEl.innerHTML = "";
+    resultEl.classList.remove("updating");
     if (src === "camera") {
       const cam = setupCamera(sourceEl, analyze);
       sourceCleanup = () => cam.destroy();
@@ -204,7 +214,12 @@ function setupGallery(root, analyze, resultEl) {
     area.appendChild(cropRoot);
 
     const W = bitmap.width, H = bitmap.height;
+    let last = null;
     const run = (rect) => {
+      // Çerçeveye dokunup hiç kaydırmadan bırakınca aynı tahmini yeniden yapmaya gerek yok
+      const key = [rect.x, rect.y, rect.w, rect.h].map((v) => v.toFixed(4)).join();
+      if (key === last) return;
+      last = key;
       // Kırpma Python sürümündekiyle aynı yuvarlamayla, tam çözünürlüklü görsel üzerinde
       let x1 = Math.round(rect.x * W), y1 = Math.round(rect.y * H);
       let x2 = Math.round((rect.x + rect.w) * W), y2 = Math.round((rect.y + rect.h) * H);
@@ -213,7 +228,9 @@ function setupGallery(root, analyze, resultEl) {
       canvas.width = x2 - x1;
       canvas.height = y2 - y1;
       canvas.getContext("2d").drawImage(bitmap, x1, y1, x2 - x1, y2 - y1, 0, 0, x2 - x1, y2 - y1);
-      analyze(canvas);
+      // Galeride sayfa kendiliğinden kaymaz: kullanıcı kırpma çerçevesiyle uğraşıyor olabilir,
+      // sonuç çerçevenin hemen altında güncellenir
+      analyze(canvas, { scroll: false });
     };
     crop = setupCrop(cropRoot, url, run);
     run({ x: 0, y: 0, w: 1, h: 1 });
@@ -245,7 +262,7 @@ function setupExamples(root, analyze) {
   });
 }
 
-function showPrediction(root, canvas, top, colorMismatch, ms) {
+function showPrediction(root, canvas, top, colorMismatch, ms, scroll = true) {
   const [bestName, bestProb] = top[0];
   // Model bir ülke söylese de o bayrakta olması gereken renk görüntüde yoksa
   // (ör. ters çevrilmiş Ukrayna -> "Kolombiya" ama kırmızı yok) bayrak bulunamadı sayılır.
@@ -302,7 +319,7 @@ function showPrediction(root, canvas, top, colorMismatch, ms) {
       </div>
     </details>`;
   root.querySelector(".preview").src = canvas.toDataURL("image/jpeg", 0.88);
-  root.firstElementChild.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (scroll) root.firstElementChild.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 // ================================================================== Ülke listesi
