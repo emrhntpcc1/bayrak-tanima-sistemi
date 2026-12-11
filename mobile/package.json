@@ -6,7 +6,7 @@
     "assets": "node scripts/copy-assets.mjs",
     "serve": "node scripts/serve.mjs",
     "android:sync": "npm run assets && npx cap sync android",
-    "android:apk": "npm run android:sync && cd android && gradlew.bat assembleDebug"
+    "android:apk": "npm run android:sync && cd android && .\\gradlew.bat assembleDebug"
   },
   "author": "",
   "license": "ISC",

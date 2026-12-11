@@ -29,6 +29,8 @@ export function setupCamera(root, onPhoto) {
   video.setAttribute("playsinline", "");   // iOS: tam ekrana geçmeden sayfada oynat
   video.muted = true;
   video.autoplay = true;
+  // Android WebView'in varsayılan oynat simgesi yerine saydam bir kapak görseli
+  video.poster = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
   const frame = el("div", "fc-frame", stage);
   addCorners(frame);
   el("div", "fc-hint", root, "Bayrağı çerçevenin içine oturt, sadece çerçevenin içi kullanılır.");

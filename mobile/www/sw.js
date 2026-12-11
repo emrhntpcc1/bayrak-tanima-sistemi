@@ -2,7 +2,7 @@
 // uygulamanın tüm dosyalarını ilk açılışta önbelleğe alır. APK içinde kullanılmaz.
 // Model veya kod değişince VERSION'ı artır; eski önbellek silinir ve yenisi indirilir.
 
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = `bayrak-${VERSION}`;
 const FILES = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
